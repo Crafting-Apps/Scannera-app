@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Are Document Scanner Apps Safe? Where Your Scans Go | Scannera</title>
+<meta name="description" content="Do scanner apps upload your documents? Where scans are processed and stored, what went wrong with CamScanner, and how to check any app in five minutes.">
+<link rel="canonical" href="https://scannera.in/blog/do-scanner-apps-upload-documents/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="Scannera Team">
+<meta name="theme-color" content="#FAF6EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A1022" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/assets/icon.png">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Scannera">
+<meta property="og:url" content="https://scannera.in/blog/do-scanner-apps-upload-documents/">
+<meta property="og:title" content="Are Document Scanner Apps Safe? What Happens to Your Scans">
+<meta property="og:description" content="Where your scans really go, what has gone wrong with scanner apps before, and a five-minute check you can run on any app.">
+<meta property="og:image" content="https://scannera.in/assets/icon.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="The Scannera app icon">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="2026-12-13">
+<meta property="article:modified_time" content="2026-12-13">
+<meta property="article:author" content="Scannera Team">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Are Document Scanner Apps Safe? What Happens to Your Scans">
+<meta name="twitter:description" content="Where your scans really go, what has gone wrong with scanner apps before, and a five-minute check you can run on any app.">
+<meta name="twitter:image" content="https://scannera.in/assets/icon.png">
+<meta name="twitter:image:alt" content="The Scannera app icon">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/icon-64.png" alt="" width="30" height="30">Scannera</a>
+    <nav>
+      <a href="/#how" class="hide-sm">Features</a>
+      <a href="/#privacy" class="hide-sm">Privacy</a>
+      <a href="/#pricing" class="hide-sm">Pricing</a>
+      <a class="hide-sm" href="/blog/" aria-current="page">Blog</a>
+      <a class="btn sm" href="https://play.google.com/store/apps/details?id=com.craftingapps.scannera">Get the app</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <nav class="wrap crumbs" aria-label="Breadcrumb">
+    <a href="/">Scannera</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a><span aria-hidden="true">/</span>Are scanner apps safe?
+  </nav>
+
+  <article>
+    <header class="wrap post-head">
+      <div class="eyebrow">Privacy</div>
+      <h1>Are Document Scanner Apps Safe? What Happens to Your Scans</h1>
+      <p class="dek">Your scanner app sees your ID cards, bank papers and medical reports. Here's where those pages can end up, and how to check.</p>
+      <p class="post-meta">
+        <span>By Scannera Team</span>
+        <span>Published <time datetime="2026-12-13">13 December 2026</time></span>
+        <span>8 min read</span>
+      </p>
+    </header>
+
+    <div class="post">
+      <div class="answer">
+        <p><strong>Short answer:</strong> most well-known scanner apps are safe to install, but many of them do send your pages off your phone, to read the text, to store the PDF, or to sync it to your other devices. Whether that is "safe" depends on what you scan. For ID cards, bank papers and medical reports, pick an app that processes and stores scans on your phone, and check its Play Store <em>Data safety</em> section before you install.</p>
+      </div>
+
+      <p>Scanner apps see some of the most personal paper we own: Aadhaar and PAN cards, passports, salary slips, property papers, prescriptions. This guide explains where a scan can go after you tap the shutter, what has gone wrong with scanner apps in the past, and a five-minute check you can run on any app.</p>
+
+      <h2 id="where-scans-go">Where does your scan actually go?</h2>
+      <p>Every scan passes through three stages, and each one can happen on your phone or on someone else's computer:</p>
+      <ol class="steps">
+        <li><strong>Capture.</strong> The camera takes the picture. This always happens on your phone.</li>
+        <li><strong>Processing.</strong> The app finds the page edges, straightens it, cleans it up and, if it offers OCR (text recognition), reads the words. Some apps do this on the phone; others upload the image to their servers to do it.</li>
+        <li><strong>Storage.</strong> The finished PDF is saved somewhere: on your phone, in the app maker's cloud, or in a cloud account of your own, such as your Google Drive.</li>
+      </ol>
+      <p>These two questions, <em>where is it processed?</em> and <em>where is it stored?</em>, have different answers in different apps. A few examples from the makers' own documentation:</p>
+      <ul>
+        <li><strong>Google Drive's scanner</strong> uses Google's ML Kit document scanner, which, according to the <a href="https://android-developers.googleblog.com/2024/02/ml-kit-document-scanner-api.html">Android Developers Blog</a>, processes the page on the device. But the result is then saved to your Google Drive, online.</li>
+        <li><strong>Adobe Scan</strong> saves each scan to Adobe's cloud storage, Adobe Document Cloud, according to <a href="https://www.adobe.com/devnet-docs/adobescan/android/en/export.html">Adobe's documentation for the Android app</a>. You can save a copy to your device as well.</li>
+        <li><strong>Microsoft's OneDrive scanner</strong>, which Microsoft now recommends in place of the retired Lens app, does not support saving scans locally on your device, according to <a href="https://support.microsoft.com/en-us/lens/retirement-of-microsoft-lens">Microsoft's support page</a>.</li>
+      </ul>
+      <p>None of this makes those apps unsafe. Google, Adobe and Microsoft run large, well-secured clouds, and plenty of people want their scans backed up online. But it does mean a copy of your document lives on a server, tied to an account, and it is worth choosing that on purpose.</p>
+
+      <h2 id="cloud-risks">Is uploading scans risky?</h2>
+      <p>Uploading is a trade-off, not a disaster. The upside is real: you can reach your files from a laptop, and they survive a lost phone. The downsides are worth knowing:</p>
+      <ul>
+        <li><strong>Your account becomes the lock.</strong> If someone gets into your email or cloud account, every scan in it is exposed.</li>
+        <li><strong>You depend on the company's rules.</strong> Storage limits, retention policies and terms can change after you have uploaded years of documents.</li>
+        <li><strong>More copies, more places.</strong> A scan that exists on your phone, a server and its backups is harder to fully delete.</li>
+      </ul>
+      <p>For a takeaway menu, none of this matters. For a passport or an Aadhaar card, it is a good reason to prefer an app that keeps the file on your phone.</p>
+
+      <h2 id="what-went-wrong">When scanner apps went wrong</h2>
+      <p>The best-known case is CamScanner. In August 2019, researchers at Kaspersky <a href="https://www.kaspersky.com/blog/camscanner-malicious-android-app/28156/">found a malicious module</a> in a version of the Android app, which had more than 100 million downloads on Google Play. The module could download and run other malicious code. Google removed the app from Play; the developer removed the module, blamed a third-party advertising library, and the app returned to the store in September 2019.</p>
+      <p>In India, CamScanner was one of 59 apps the government blocked on 29 June 2020 under Section 69A of the IT Act, citing concerns about the security of the state and public order (<a href="https://www.business-standard.com/article/technology/chinese-apps-banned-in-india-know-apps-status-alternative-apps-and-more-120063000199_1.html">Business Standard</a>). It has not been available on Indian app stores since; <a href="https://restofworld.org/2024/india-banned-camscanner-government-agencies/">Rest of World reported in 2024</a> that it remained banned.</p>
+      <p>The lesson is broader than one app: a scanner can be well made and still pick up a problem through an advertising or analytics component it bundles. Fewer third-party components, and fewer places your pages travel, mean fewer things that can go wrong.</p>
+
+      <h2 id="check-an-app">How to check any scanner app in five minutes</h2>
+      <ol class="steps">
+        <li><strong>Read the Data safety section.</strong> On the app's Google Play page, tap <em>Data safety</em> (<a href="https://support.google.com/googleplay/answer/11416267">Google explains the section here</a>). Look at what is <em>collected</em> and <em>shared</em>, especially "Photos and videos" and "Files and docs". Under <a href="https://support.google.com/googleplay/android-developer/answer/10787469">Google's rules for developers</a>, data that never leaves your phone does not count as collected, so an app that keeps scans on the device won't list them.</li>
+        <li><strong>Search the privacy policy.</strong> Open it from the same page and search for words like "upload", "server", "cloud" and "retain". A clear policy says plainly where your documents go and for how long.</li>
+        <li><strong>Notice whether it wants an account.</strong> An app that asks you to sign in before your first scan often stores your scans in its cloud. Check which it is.</li>
+        <li><strong>Try it in airplane mode.</strong> Turn on airplane mode and scan a test page, including text recognition if the app has it. If everything works, the processing happens on your phone. (It could still upload later, so combine this with steps 1 and 2.)</li>
+        <li><strong>Check permissions.</strong> In Settings, then Apps, look at what the app can access. A scanner needs the camera; it has no obvious reason to need your contacts or location.</li>
+      </ol>
+
+      <h2 id="habits">Good habits for sensitive documents</h2>
+      <ul>
+        <li><strong>Watermark copies you send.</strong> Add a line such as "Copy for bank KYC only, 9 Dec 2026" so a leaked copy is harder to reuse.</li>
+        <li><strong>Lock the app.</strong> Use an app lock so someone who borrows your unlocked phone can't browse your documents.</li>
+        <li><strong>Delete what you no longer need.</strong> Old copies of IDs in chats and downloads are the ones that get forgotten.</li>
+        <li><strong>Send by the channel the recipient asked for.</strong> Don't upload your documents to random "free PDF converter" websites to merge or compress them.</li>
+      </ul>
+
+      <h2 id="scannera">How Scannera handles your scans</h2>
+      <p>We built <a href="/">Scannera</a> so that the answer to both questions is "your phone". Here is exactly what happens:</p>
+      <ul>
+        <li><strong>Processing on the phone.</strong> Edge detection, perspective correction, filters, OCR and PDF export all run on your device.</li>
+        <li><strong>Storage on the phone.</strong> Your documents stay in the app's library on your device.</li>
+        <li><strong>No account.</strong> You can scan from the first launch without signing up.</li>
+        <li><strong>Backup only if you want it.</strong> Google Drive backup is optional and off by default. When you turn it on, files go to your own Google Drive, not to us.</li>
+        <li><strong>App Lock</strong> uses your phone's screen lock, and custom watermarks (Pro) let you label copies before you send them.</li>
+      </ul>
+      <p>To be complete: the app sends anonymous crash reports and usage analytics, which help us fix bugs. Those never include your documents or their text. The <a href="/private-document-scanner/">private document scanner</a> page explains what runs locally, and our <a href="/privacy/">privacy policy</a> has the full detail.</p>
+      <figure class="shot">
+        <div class="phone"><img src="/assets/ui/privacy.webp" alt="Scannera onboarding explaining that scanning, OCR and PDF export all run on your device" width="731" height="1463" loading="lazy" decoding="async"></div>
+        <figcaption>Scannera explains where your documents are processed on first launch.</figcaption>
+      </figure>
+
+      <section class="post-cta" aria-labelledby="cta-title">
+        <h2 id="cta-title">Keep your scans on your phone</h2>
+        <p>Scannera is free to use, needs no account, and processes and stores your documents on your device. Pro is a one-time US$9.99, not a subscription.</p>
+        <div class="cta">
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.craftingapps.scannera">Get it on Google Play</a>
+          <a class="btn ghost" href="/private-document-scanner/">How Scannera keeps scans private</a>
+        </div>
+      </section>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq">
+        <details>
+          <summary>Are document scanner apps safe?</summary>
+          <p>Most well-known scanner apps are safe to install, but many upload your pages to the cloud for text recognition, storage or sync. For sensitive documents, choose an app that processes and stores scans on your phone, and check its Google Play Data safety section first.</p>
+        </details>
+        <details>
+          <summary>Do scanner apps upload your documents?</summary>
+          <p>Some do and some don't. Apps such as Adobe Scan and Microsoft's OneDrive scanner save scans to the company's cloud, Google Drive's scanner saves to your Drive, and apps like Files by Google and Scannera keep scans on your phone.</p>
+        </details>
+        <details>
+          <summary>Is CamScanner safe?</summary>
+          <p>In August 2019, Kaspersky found a malicious module in a version of CamScanner's Android app; the developer removed it and the app returned to Google Play. In India, CamScanner has been blocked since 29 June 2020, when the government blocked 59 apps under Section 69A of the IT Act.</p>
+        </details>
+        <details>
+          <summary>How can I tell if a scanner app uploads my documents?</summary>
+          <p>Read the Data safety section and privacy policy on its Google Play page, notice whether it requires an account, and try scanning in airplane mode. If scanning and text recognition work offline, processing happens on your phone, though the app could still upload later.</p>
+        </details>
+        <details>
+          <summary>Is it safe to scan my Aadhaar or PAN card with a phone app?</summary>
+          <p>It can be, if the app keeps the scan on your phone and you protect it: use an app lock, add a watermark saying who the copy is for, and delete copies you no longer need.</p>
+        </details>
+        <details>
+          <summary>Does Scannera upload my scans?</summary>
+          <p>No. Scannera processes and stores your documents on your phone. Google Drive backup is optional, off by default, and goes to your own Drive. Anonymous crash reports and usage analytics are sent, but never your documents or their text.</p>
+        </details>
+      </div>
+
+      <h2 id="related">Keep reading</h2>
+      <ul class="related">
+        <li><a href="/private-document-scanner/">Private document scanner<span>What Scannera runs on your phone, and what it doesn't.</span></a></li>
+        <li><a href="/blog/microsoft-lens-alternative-android/">Microsoft Lens alternatives for Android<span>Replacements that keep scans on your phone.</span></a></li>
+        <li><a href="/blog/scan-documents-android-phone/">How to scan documents on an Android phone<span>Free built-in options and a step-by-step guide.</span></a></li>
+      </ul>
+
+      <section class="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">Sources</h2>
+        <ol>
+          <li><a href="https://www.kaspersky.com/blog/camscanner-malicious-android-app/28156/">Malicious Android app had more than 100 million downloads in Google Play</a>, Kaspersky, August 2019. Checked 6 December 2026.</li>
+          <li><a href="https://www.business-standard.com/article/technology/chinese-apps-banned-in-india-know-apps-status-alternative-apps-and-more-120063000199_1.html">Chinese apps banned in India: Know apps status, alternative apps, and more</a>, Business Standard, June 2020. Checked 6 December 2026.</li>
+          <li><a href="https://restofworld.org/2024/india-banned-camscanner-government-agencies/">India banned CamScanner, but government agencies never stopped using it</a>, Rest of World, 2024. Checked 6 December 2026.</li>
+          <li><a href="https://android-developers.googleblog.com/2024/02/ml-kit-document-scanner-api.html">ML Kit Document Scanner API</a>, Android Developers Blog, February 2024. Checked 6 December 2026.</li>
+          <li><a href="https://www.adobe.com/devnet-docs/adobescan/android/en/export.html">Upload and Export Scans: Adobe Scan for Android</a>, Adobe. Checked 6 December 2026.</li>
+          <li><a href="https://support.microsoft.com/en-us/lens/retirement-of-microsoft-lens">Retirement of Microsoft Lens</a>, Microsoft Support. Checked 6 December 2026.</li>
+          <li><a href="https://support.google.com/googleplay/answer/11416267">Understand app privacy and security practices with Google Play's Data safety section</a>, Google Play Help. Checked 6 December 2026.</li>
+          <li><a href="https://support.google.com/googleplay/android-developer/answer/10787469">Provide information for Google Play's Data safety section</a>, Play Console Help. Checked 6 December 2026.</li>
+        </ol>
+      </section>
+    </div>
+  </article>
+
+  <div class="post-end"></div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Crafting Apps · Scannera · document scanner for Android</div>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/#how">Features</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/compare/">Compare</a>
+      <a href="/blog/">Blog</a>
+      <a href="/pdf-scanner-android/">PDF scanner</a>
+      <a href="/ocr-scanner-android/">OCR scanner</a>
+      <a href="/private-document-scanner/">Private scanner</a>
+      <a href="/offline-document-scanner-android/">Offline scanning</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="https://play.google.com/store/apps/details?id=com.craftingapps.scannera">Google Play</a>
+      <a href="https://www.youtube.com/@ScanneraApp">YouTube</a>
+      <a href="mailto:scannera.support@gmail.com">Email support</a>
+    </nav>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://scannera.in/blog/do-scanner-apps-upload-documents/#article",
+      "mainEntityOfPage": "https://scannera.in/blog/do-scanner-apps-upload-documents/",
+      "url": "https://scannera.in/blog/do-scanner-apps-upload-documents/",
+      "headline": "Are Document Scanner Apps Safe? What Happens to Your Scans",
+      "description": "Do scanner apps upload your documents? Where scans are processed and stored, what went wrong with CamScanner, and how to check any app in five minutes.",
+      "image": "https://scannera.in/assets/screenshots/8_en-US_privacy.png",
+      "datePublished": "2026-12-13",
+      "dateModified": "2026-12-13",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Organization",
+        "name": "Scannera Team",
+        "url": "https://scannera.in/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Crafting Apps",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://scannera.in/assets/icon.png"
+        }
+      },
+      "isPartOf": {
+        "@id": "https://scannera.in/blog/#blog"
+      },
+      "about": {
+        "@id": "https://scannera.in/#app"
+      },
+      "breadcrumb": {
+        "@id": "https://scannera.in/blog/do-scanner-apps-upload-documents/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://scannera.in/blog/do-scanner-apps-upload-documents/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Scannera",
+          "item": "https://scannera.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://scannera.in/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Are scanner apps safe?"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://scannera.in/blog/do-scanner-apps-upload-documents/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are document scanner apps safe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most well-known scanner apps are safe to install, but many upload your pages to the cloud for text recognition, storage or sync. For sensitive documents, choose an app that processes and stores scans on your phone, and check its Google Play Data safety section first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do scanner apps upload your documents?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Some do and some don't. Apps such as Adobe Scan and Microsoft's OneDrive scanner save scans to the company's cloud, Google Drive's scanner saves to your Drive, and apps like Files by Google and Scannera keep scans on your phone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is CamScanner safe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In August 2019, Kaspersky found a malicious module in a version of CamScanner's Android app; the developer removed it and the app returned to Google Play. In India, CamScanner has been blocked since 29 June 2020, when the government blocked 59 apps under Section 69A of the IT Act."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I tell if a scanner app uploads my documents?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Read the Data safety section and privacy policy on its Google Play page, notice whether it requires an account, and try scanning in airplane mode. If scanning and text recognition work offline, processing happens on your phone, though the app could still upload later."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it safe to scan my Aadhaar or PAN card with a phone app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can be, if the app keeps the scan on your phone and you protect it: use an app lock, add a watermark saying who the copy is for, and delete copies you no longer need."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Scannera upload my scans?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Scannera processes and stores your documents on your phone. Google Drive backup is optional, off by default, and goes to your own Drive. Anonymous crash reports and usage analytics are sent, but never your documents or their text."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
