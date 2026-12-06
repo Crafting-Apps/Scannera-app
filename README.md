@@ -46,6 +46,8 @@ Posts live at `docs/blog/<slug>/index.html` and use the shared stylesheet
 Checklist for each new post:
 
 1. Copy the template to `docs/blog/<slug>/index.html` and replace every `{{...}}`.
+   Make a 1200×630 share image at `docs/assets/blog/<slug>.jpg` (navy card,
+   headline, one app screen), used for Open Graph, X and the JSON-LD image.
    Keep the visible FAQ and the `FAQPage` JSON-LD word for word the same.
 2. Set `datePublished`/`dateModified`, the `article:*` meta tags and the
    visible `<time>` to the publish date. On a later edit, change only the
