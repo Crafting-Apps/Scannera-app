@@ -572,6 +572,9 @@ table.compare tbody th{color:var(--title);font-weight:600;width:26%}
 .post .related a{text-decoration:none}
 .related a:hover{border-color:color-mix(in srgb, var(--brand) 40%, var(--border))}
 .related a span{display:block;margin-top:4px;font-weight:400;font-size:15px;color:var(--hint)}
+.author-note{margin:48px 0 0;padding:20px 24px;border-radius:16px;background:var(--surface);border:1px solid var(--border);font-size:15.5px;color:var(--body)}
+.post .author-note{font-size:15.5px;line-height:1.6}
+.author-note + .sources{margin-top:32px}
 .sources{margin-top:56px;padding-top:24px;border-top:1px solid var(--border);font-size:15px;color:var(--hint)}
 .sources h2{margin:0;font-family:inherit;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--hint)}
 .post .sources ol{padding-left:20px}
