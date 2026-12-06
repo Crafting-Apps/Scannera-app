@@ -36,3 +36,26 @@ menu; every page still reads fully with JavaScript off.
   reachable at that exact URL or Bing rejects every submission. To ping Bing
   after publishing new or changed pages:
   `curl -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json' -d @indexnow.json`
+
+## Blog
+
+Posts live at `docs/blog/<slug>/index.html` and use the shared stylesheet
+(the `blog` block near the end of `site.css`). Start every post from
+`templates/blog-post.html`, which sits outside `docs/` so it is never served.
+
+Checklist for each new post:
+
+1. Copy the template to `docs/blog/<slug>/index.html` and replace every `{{...}}`.
+   Make a 1200×630 share image at `docs/assets/blog/<slug>.jpg` (navy card,
+   headline, one app screen), used for Open Graph, X and the JSON-LD image.
+   Keep the visible FAQ and the `FAQPage` JSON-LD word for word the same.
+2. Set `datePublished`/`dateModified`, the `article:*` meta tags and the
+   visible `<time>` to the publish date. On a later edit, change only the
+   modified date and add an "Updated" line to the post meta.
+3. Add a card at the top of the list in `docs/blog/index.html`, and the post to
+   its `blogPost` JSON-LD.
+4. Add the URL to `docs/sitemap.xml`, `docs/llms.txt` and `indexnow.json`, and
+   bump the `/blog/` `lastmod` in the sitemap.
+5. Link the post to its landing page and 1–2 related posts; go back and add
+   a link to it from older posts where it fits.
+6. After merging, ping IndexNow (command above).

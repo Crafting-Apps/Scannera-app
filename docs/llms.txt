@@ -17,6 +17,8 @@ Get the app: https://play.google.com/store/apps/details?id=com.craftingapps.scan
 - [OCR scanner](https://scannera.in/ocr-scanner-android/): on-device text recognition and its language coverage and limits
 - [Private document scanner](https://scannera.in/private-document-scanner/): what runs locally and what does not
 - [Offline document scanner](https://scannera.in/offline-document-scanner-android/): using the app with no connection
+- [Blog](https://scannera.in/blog/): plain-English guides to scanning, PDFs, OCR and document privacy on Android
+  - [How to scan documents on an Android phone and save them as PDF](https://scannera.in/blog/scan-documents-android-phone/): free built-in scanners (Google Drive, Files by Google, Samsung camera) and Scannera, step by step
 - [Privacy policy](https://scannera.in/privacy/)
 
 ## Notes
