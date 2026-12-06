@@ -19,6 +19,7 @@ Get the app: https://play.google.com/store/apps/details?id=com.craftingapps.scan
 - [Offline document scanner](https://scannera.in/offline-document-scanner-android/): using the app with no connection
 - [Blog](https://scannera.in/blog/): plain-English guides to scanning, PDFs, OCR and document privacy on Android
   - [How to scan documents on an Android phone and save them as PDF](https://scannera.in/blog/scan-documents-android-phone/): free built-in scanners (Google Drive, Files by Google, Samsung camera) and Scannera, step by step
+  - [Microsoft Lens alternatives for Android](https://scannera.in/blog/microsoft-lens-alternative-android/): the Lens retirement timeline, rescuing old scans, and replacements that save scans on the phone
 - [Privacy policy](https://scannera.in/privacy/)
 
 ## Notes
