@@ -21,6 +21,7 @@ Get the app: https://play.google.com/store/apps/details?id=com.craftingapps.scan
   - [How to scan documents on an Android phone and save them as PDF](https://scannera.in/blog/scan-documents-android-phone/): free built-in scanners (Google Drive, Files by Google, Samsung camera) and Scannera, step by step
   - [Microsoft Lens alternatives for Android](https://scannera.in/blog/microsoft-lens-alternative-android/): the Lens retirement timeline, rescuing old scans, and replacements that save scans on the phone
   - [Are document scanner apps safe?](https://scannera.in/blog/do-scanner-apps-upload-documents/): where scanner apps process and store scans, the CamScanner incidents, and how to check an app's Data safety section
+  - [How to scan multiple pages into one PDF on Android](https://scannera.in/blog/scan-multiple-pages-one-pdf/): Google Drive, Files by Google, Samsung Multi-Scan and Scannera batch mode, plus keeping multi-page PDFs small
 - [Privacy policy](https://scannera.in/privacy/)
 
 ## Notes
