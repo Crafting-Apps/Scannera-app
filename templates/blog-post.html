@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<!-- Blog post template. Copy to docs/blog/<slug>/index.html, replace every {{...}},
+     then follow the checklist in README.md (Blog section). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{SEO_TITLE, max ~60 chars}} | Scannera</title>
+<meta name="description" content="{{META_DESCRIPTION, 140-160 chars}}">
+<link rel="canonical" href="https://scannera.in/blog/{{SLUG}}/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="Scannera Team">
+<meta name="theme-color" content="#FAF6EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A1022" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/assets/icon.png">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Scannera">
+<meta property="og:url" content="https://scannera.in/blog/{{SLUG}}/">
+<meta property="og:title" content="{{HEADLINE}}">
+<meta property="og:description" content="{{SOCIAL_DESCRIPTION}}">
+<meta property="og:image" content="https://scannera.in/assets/icon.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="The Scannera app icon">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="{{YYYY-MM-DD}}">
+<meta property="article:modified_time" content="{{YYYY-MM-DD}}">
+<meta property="article:author" content="Scannera Team">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{{HEADLINE}}">
+<meta name="twitter:description" content="{{SOCIAL_DESCRIPTION}}">
+<meta name="twitter:image" content="https://scannera.in/assets/icon.png">
+<meta name="twitter:image:alt" content="The Scannera app icon">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/icon-64.png" alt="" width="30" height="30">Scannera</a>
+    <nav>
+      <a href="/#how" class="hide-sm">Features</a>
+      <a href="/#privacy" class="hide-sm">Privacy</a>
+      <a href="/#pricing" class="hide-sm">Pricing</a>
+      <a class="hide-sm" href="/blog/" aria-current="page">Blog</a>
+      <a class="btn sm" href="https://play.google.com/store/apps/details?id=com.craftingapps.scannera">Get the app</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <nav class="wrap crumbs" aria-label="Breadcrumb">
+    <a href="/">Scannera</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a><span aria-hidden="true">/</span>{{SHORT_CRUMB}}
+  </nav>
+
+  <article>
+    <header class="wrap post-head">
+      <div class="eyebrow">{{How-to | Guide | Privacy | Story}}</div>
+      <h1>{{HEADLINE}}</h1>
+      <p class="dek">{{One-sentence standfirst}}</p>
+      <p class="post-meta">
+        <span>By Scannera Team</span>
+        <span>Published <time datetime="{{YYYY-MM-DD}}">{{D Month YYYY}}</time></span>
+        <span>{{N}} min read</span>
+      </p>
+    </header>
+
+    <div class="post">
+      <div class="answer">
+        <p><strong>Short answer:</strong> {{Answer the search question in 2-3 sentences.}}</p>
+      </div>
+
+      <p>{{What the rest of the post covers.}}</p>
+
+      <h2 id="{{section-id}}">{{Section heading}}</h2>
+      <p>{{Body. Mention free or built-in alternatives honestly, with a cited source.}}</p>
+
+      <h2 id="how-to">{{How to ... with Scannera}}</h2>
+      <ol class="steps">
+        <li><strong>{{Step}}.</strong> {{Detail.}}</li>
+      </ol>
+      <figure class="shot">
+        <div class="phone"><img src="/assets/ui/{{scan}}.webp" alt="{{Describe the screen}}" width="731" height="1463" loading="lazy" decoding="async"></div>
+        <figcaption>{{Caption}}</figcaption>
+      </figure>
+      <p>{{Link the matching landing page, e.g. <a href="/pdf-scanner-android/">PDF scanner for Android</a>.}}</p>
+
+      <div class="note">
+        <p><strong>{{Side note title}}</strong></p>
+        <p>{{Side note}}</p>
+      </div>
+
+      <section class="post-cta" aria-labelledby="cta-title">
+        <h2 id="cta-title">{{CTA heading}}</h2>
+        <p>Free to use, no account, and everything stays on your phone. Pro is a one-time purchase of US$9.99, not a subscription.</p>
+        <div class="cta">
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.craftingapps.scannera">Get it on Google Play</a>
+          <a class="btn ghost" href="/{{landing-page}}/">{{See the landing page}}</a>
+        </div>
+      </section>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq">
+        <details>
+          <summary>{{Question?}}</summary>
+          <p>{{Answer. Must match the FAQPage JSON-LD word for word.}}</p>
+        </details>
+      </div>
+
+      <h2 id="related">Keep reading</h2>
+      <ul class="related">
+        <li><a href="/blog/{{related-post}}/">{{Related post title}}<span>{{One line}}</span></a></li>
+        <li><a href="/{{landing-page}}/">{{Landing page title}}<span>{{One line}}</span></a></li>
+      </ul>
+
+      <section class="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">Sources</h2>
+        <ol>
+          <li><a href="{{URL}}">{{Page title}}</a>, {{Publisher}}. Checked {{D Month YYYY}}.</li>
+        </ol>
+      </section>
+    </div>
+  </article>
+
+  <div class="post-end"></div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Crafting Apps · Scannera · document scanner for Android</div>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/#how">Features</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/compare/">Compare</a>
+      <a href="/blog/">Blog</a>
+      <a href="/pdf-scanner-android/">PDF scanner</a>
+      <a href="/ocr-scanner-android/">OCR scanner</a>
+      <a href="/private-document-scanner/">Private scanner</a>
+      <a href="/offline-document-scanner-android/">Offline scanning</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="https://play.google.com/store/apps/details?id=com.craftingapps.scannera">Google Play</a>
+      <a href="https://www.youtube.com/@ScanneraApp">YouTube</a>
+      <a href="mailto:scannera.support@gmail.com">Email support</a>
+    </nav>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://scannera.in/blog/{{SLUG}}/#article",
+      "mainEntityOfPage": "https://scannera.in/blog/{{SLUG}}/",
+      "url": "https://scannera.in/blog/{{SLUG}}/",
+      "headline": "{{HEADLINE}}",
+      "description": "{{META_DESCRIPTION, 140-160 chars}}",
+      "image": "https://scannera.in/assets/screenshots/{{SCREENSHOT}}.png",
+      "datePublished": "{{YYYY-MM-DD}}",
+      "dateModified": "{{YYYY-MM-DD}}",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Organization",
+        "name": "Scannera Team",
+        "url": "https://scannera.in/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Crafting Apps",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://scannera.in/assets/icon.png"
+        }
+      },
+      "isPartOf": {
+        "@id": "https://scannera.in/blog/#blog"
+      },
+      "about": {
+        "@id": "https://scannera.in/#app"
+      },
+      "breadcrumb": {
+        "@id": "https://scannera.in/blog/{{SLUG}}/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://scannera.in/blog/{{SLUG}}/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Scannera",
+          "item": "https://scannera.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://scannera.in/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "{{SHORT_CRUMB}}"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://scannera.in/blog/{{SLUG}}/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "{{Question?}}",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "{{Answer}}"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>

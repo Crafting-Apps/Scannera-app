@@ -494,6 +494,95 @@ table.compare tbody th{color:var(--title);font-weight:600;width:26%}
 .gallery-btn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 @media (pointer:coarse){.gallery-nav{display:none}}
 
+/* ================= blog ================= */
+
+/* ---------- blog index ---------- */
+.blog-hero{padding-top:64px;padding-bottom:8px;text-align:center}
+.blog-hero h1{margin:14px auto 0;font-size:clamp(40px,6vw,64px);font-weight:700;letter-spacing:-.02em}
+.blog-hero .lede{margin:18px auto 0;max-width:52ch;font-size:clamp(17px,2vw,19px)}
+.post-list{list-style:none;margin:0 auto;padding:0;max-width:760px;display:grid;gap:20px}
+.post-card{
+  display:block;background:var(--surface);border:1px solid var(--border);
+  border-radius:var(--radius);padding:28px 30px;box-shadow:var(--shadow);
+  color:var(--body);transition:transform .25s var(--ease), border-color .25s var(--ease);
+}
+.post-card:hover{transform:translateY(-2px);border-color:color-mix(in srgb, var(--brand) 40%, var(--border))}
+.post-card h2{margin-top:8px;font-size:clamp(23px,3vw,28px);font-weight:700;letter-spacing:-.01em}
+.post-card p{margin:10px 0 0;font-size:16px}
+.post-card .more{display:inline-block;margin-top:14px;font-weight:600;color:var(--brand);font-size:15px}
+
+/* Date, author and reading time: shared by the index cards and the post header. */
+.post-meta{font-size:14px;color:var(--hint)}
+.post-meta span + span::before{content:"·";padding:0 8px}
+
+/* ---------- post ---------- */
+/* One readable column, about 70 characters wide. Headings stay in the site's
+   display face; body text is a touch larger than on the landing pages. */
+.post-head{max-width:760px;margin:0 auto;padding-top:44px;text-align:left}
+.post-head h1{margin-top:14px;font-size:clamp(34px,5vw,52px);font-weight:700;letter-spacing:-.018em;line-height:1.12}
+.post-head .dek{margin:18px 0 0;font-size:clamp(18px,2.1vw,20px);color:var(--body)}
+.post-head .post-meta{margin-top:20px;padding-top:18px;border-top:1px solid var(--border)}
+.post{max-width:760px;margin:0 auto;padding:36px 24px 0}
+.post > p,.post li{font-size:17.5px;line-height:1.72}
+.post > p{margin:18px 0 0}
+.post h2{margin-top:56px;font-size:clamp(26px,3.4vw,32px);font-weight:700;letter-spacing:-.012em;scroll-margin-top:84px}
+.post h3{margin-top:34px;font-size:20px;font-weight:700;letter-spacing:-.015em}
+.post h2 + p,.post h3 + p{margin-top:12px}
+.post ul,.post ol:not(.steps){margin:16px 0 0;padding-left:24px}
+.post li{margin:8px 0}
+.post a:not(.btn){text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.post strong{color:var(--title)}
+.post .steps{margin-top:22px}
+.post .steps li{font-size:17px}
+.post .shot{margin:40px auto 8px}
+.post .two-up{margin:40px auto 8px}
+
+/* The short answer up front, and side notes further down. */
+.answer,.note{
+  margin:28px 0 0;padding:22px 26px;border-radius:18px;
+  background:var(--surface);border:1px solid var(--border);
+}
+.answer{border-left:4px solid var(--brand)}
+.answer p,.note p{margin:0;font-size:17px}
+.answer p + p,.note p + p{margin-top:10px}
+.note{background:var(--surface-2);border-color:transparent}
+.note strong:first-child{display:block;margin-bottom:6px}
+
+/* In-article call to action. */
+.post-cta{
+  margin:56px 0 0;padding:34px 32px;border-radius:24px;text-align:center;
+  background:var(--navy);color:rgba(247,239,228,.72);
+}
+.post-cta h2{margin:0;color:#F7EFE4;font-size:clamp(24px,3vw,30px)}
+.post-cta p{margin:12px auto 0;max-width:48ch;font-size:16.5px}
+.post-cta .cta{margin-top:24px}
+.post-cta .btn.ghost{color:#F7EFE4;border-color:rgba(247,239,228,.28)}
+.post-cta .meta{color:rgba(247,239,228,.45);margin-top:14px}
+.post .post-cta a:not(.btn){color:#F7EFE4}
+
+/* FAQ and related reading sit in the same column as the article. */
+.post .faq{margin-top:20px}
+.related{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:12px}
+.post .related li{margin:0}
+.related a{
+  display:block;padding:18px 22px;border-radius:16px;
+  background:var(--surface);border:1px solid var(--border);color:var(--title);
+  font-weight:600;font-size:16.5px;
+}
+.post .related a{text-decoration:none}
+.related a:hover{border-color:color-mix(in srgb, var(--brand) 40%, var(--border))}
+.related a span{display:block;margin-top:4px;font-weight:400;font-size:15px;color:var(--hint)}
+.sources{margin-top:56px;padding-top:24px;border-top:1px solid var(--border);font-size:15px;color:var(--hint)}
+.sources h2{margin:0;font-family:inherit;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--hint)}
+.post .sources ol{padding-left:20px}
+.post .sources li{font-size:15px;line-height:1.55}
+.post-end{padding-bottom:88px}
+@media (max-width:720px){
+  .post-head{padding-top:28px}
+  .post-cta{padding:28px 20px}
+  .post-end{padding-bottom:56px}
+}
+
 /* ================= motion ================= */
 
 /* Scroll reveal. site.js adds .reveal only to things still below the fold

@@ -11,7 +11,8 @@
   var REVEAL = [
     '.head', '.pillar-copy', '.pillar-art', '.strip', '.grid .card', '.tier',
     '.tgrid > div', '.thesis .caveat', '.faq', '.final', '.band', '.shot',
-    '.two-up figure', '.table-scroll', '.tags', '.prose > *', '.steps li'
+    '.two-up figure', '.table-scroll', '.tags', '.prose > *', '.steps li',
+    '.post-card', '.post-cta', '.related'
   ].join(',');
 
   if (canObserve && !reduceMotion) {
