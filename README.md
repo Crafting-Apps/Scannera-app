@@ -52,8 +52,13 @@ Checklist for each new post:
 2. Set `datePublished`/`dateModified`, the `article:*` meta tags and the
    visible `<time>` to the publish date. On a later edit, change only the
    modified date and add an "Updated" line to the post meta.
-3. Add a card at the top of the list in `docs/blog/index.html`, and the post to
-   its `blogPost` JSON-LD.
+3. Run `python3 marketing/banners/thumbs.py` to make the light WebP copies of
+   the banner (`<slug>-640.webp`, `<slug>-1200.webp`) that the blog cards use.
+   Then add a card at the top of the list in `docs/blog/index.html` (copy the
+   current first card, with a topic tag such as How-to, Privacy or Comparison)
+   and the post to its `blogPost` JSON-LD. The first card is always shown large
+   as the featured post; give it `loading="eager" fetchpriority="high"` and set
+   the card it replaces back to `loading="lazy"`.
 4. Add the URL to `docs/sitemap.xml`, `docs/llms.txt` and `indexnow.json`, and
    bump the `/blog/` `lastmod` in the sitemap.
 5. Link the post to its landing page and 1–2 related posts; go back and add
