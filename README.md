@@ -55,7 +55,8 @@ Checklist for each new post:
 3. Run `python3 marketing/banners/thumbs.py` to make the light WebP copies of
    the banner (`<slug>-640.webp`, `<slug>-1200.webp`) that the blog cards use.
    Then add a card at the top of the list in `docs/blog/index.html` (copy the
-   current first card, with a topic tag such as How-to, Privacy or Comparison)
+   current first card, with a topic tag such as How-to, Privacy or Comparison,
+   and a short alt text describing the banner; Bing flags empty alt text)
    and the post to its `blogPost` JSON-LD. The first card is always shown large
    as the featured post; give it `loading="eager" fetchpriority="high"` and set
    the card it replaces back to `loading="lazy"`.
