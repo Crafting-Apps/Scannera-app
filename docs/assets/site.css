@@ -346,6 +346,7 @@ details > p{margin:14px 0 0;font-size:15.5px}
 
 /* ---------- final cta ---------- */
 .final{text-align:center}
+.final .app-icon{width:88px;height:88px;margin:0 auto 24px;border-radius:22px;box-shadow:var(--shadow)}
 .final h2{font-size:clamp(32px,5vw,50px);font-weight:700;letter-spacing:-.015em}
 .final p{margin:16px auto 0;max-width:48ch}
 
