@@ -80,7 +80,16 @@
       "url": "https://scannera.in/",
       "installUrl": "https://play.google.com/store/apps/details?id=com.craftingapps.scannera",
       "downloadUrl": "https://play.google.com/store/apps/details?id=com.craftingapps.scannera",
-      "image": "https://scannera.in/assets/icon.png",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://scannera.in/assets/icon.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Scannera app icon"
+      },
+      "sameAs": [
+        "https://play.google.com/store/apps/details?id=com.craftingapps.scannera"
+      ],
       "screenshot": [
         "https://scannera.in/assets/screenshots/1_en-US_hero.png",
         "https://scannera.in/assets/screenshots/2_en-US_document_scanning.png",
@@ -533,6 +542,7 @@
   </section>
 
   <section class="wrap final">
+    <img class="app-icon" src="/assets/icon.png" alt="Scannera app icon" width="88" height="88" loading="lazy" decoding="async">
     <h2>Your documents, your device.</h2>
     <p>Turn your phone into a private, offline scanner. No account, no upload, no subscription.</p>
     <div class="cta">
