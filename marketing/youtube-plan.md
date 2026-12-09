@@ -3,8 +3,8 @@
 ## What we make
 | Type | Size | Length | How often |
 |---|---|---|---|
-| Main video (feature tour or a how-to) | 1920×1080 | 1–3 min | 1 per month |
-| Shorts (one tip each) | 1080×1920 | 15–30 s | 2 per week, on blog post days |
+| Main video (feature tour or a how-to) | 1920×1080 | 1.5–3 min | 1 per month |
+| Shorts (one tip each) | 1080×1920 | 30–40 s | 2 per week, on blog post days |
 | Community / Instagram / WhatsApp images | 1080×1080 | n/a | 1 per week |
 
 Each blog article gives **1 Short + 1 square image**. The Short teaches the tip and the end card points to the article.
@@ -16,7 +16,8 @@ Everything is in `marketing/video/`. The scenes are HTML and CSS animations, so 
 - `images.html` + `node shoot-images.js`: the thumbnail, the channel banner and the square posts
 - Render: `node render.js <file>.html out/<name>.mp4 <width> <height> <seconds>`
 
-The videos are silent. Add music in **YouTube Studio → Editor → Audio** (YouTube Audio Library, free with no copyright claims). For Shorts, tap **Add sound** in the YouTube app when uploading.
+Voiceover: `narration.json` holds the script for every scene. `tts.py` speaks it with the free Kokoro voice (af_heart). `retime.py` and `shorts.py` stretch the scenes to fit the voice. `mix.py` adds an original generated music bed (no copyright claims) and writes SRT captions. `mux.sh` joins audio and video at YouTube's −14 LUFS.
+Upload each `.srt` under **Subtitles** in YouTube Studio: captions help viewers who watch muted, and help search.
 
 ## Upload 1: main video
 **Title:** Scannera: a Private Document Scanner for Android (No Account, Works Offline)

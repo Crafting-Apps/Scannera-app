@@ -27,28 +27,36 @@ SHORTS = {
    end="Try it free", url="scannera.in"),
 }
 HEAD = open('short-head.html').read()
+import json, os
+DUR = json.load(open('vo/durations.json')) if os.path.exists('vo/durations.json') else {}
+LEAD, TAIL = 0.5, 0.8
+TL = {}
 for name, d in SHORTS.items():
-    t = 0.0; parts = []
-    parts.append(f'''<section class="scene" style="--s:0s;--e:{3.4}s"><div class="wrap">
+    n = len(d["items"]); base = [3.6] + [3.2 if n == 4 else 2.8] * n + [3.2, 3.5]
+    narr = DUR.get(name, [0] * len(base))
+    L = [max(b, LEAD + x + TAIL) for b, x in zip(base, narr)]
+    st = [0.0]
+    for x in L[:-1]: st.append(round(st[-1] + x, 2))
+    total = round(st[-1] + L[-1], 2)
+    TL[name] = {"vo_starts": [round(x + LEAD, 2) for x in st], "total": total}
+    parts = [f'''<section class="scene" style="--s:0s;--e:{st[1]-.2:.2f}s"><div class="wrap">
 <div class="brandrow fade" style="--d:.1s"><img src="../../docs/assets/icon.png" width="72" height="72" alt="">Scannera</div>
-<div class="kicker fu" style="--d:.3s">{d["kicker"]}</div><h1 class="fu" style="--d:.5s">{d["hook"]}</h1></div></section>''')
-    t = 3.6; n = len(d["items"]); step = 3.2 if n == 4 else 2.8
+<div class="kicker fu" style="--d:.3s">{d["kicker"]}</div><h1 class="fu" style="--d:.5s">{d["hook"]}</h1></div></section>''']
     for i, (ic, h, p) in enumerate(d["items"]):
-        s, e = t, t + step - .2
-        parts.append(f'''<section class="scene" style="--s:{s-.2:.1f}s;--e:{e:.1f}s"><div class="wrap">
-<div class="num pop" style="--d:{s:.1f}s">{i+1}<small>/{n}</small></div>
-<div class="ic pop" style="--d:{s+.2:.1f}s;{"font-size:100px" if ic.startswith("txt:") else ""}">{ic.removeprefix("txt:")}</div>
-<h2 class="fu" style="--d:{s+.4:.1f}s">{h}</h2><p class="fu" style="--d:{s+.7:.1f}s">{p}</p></div></section>''')
-        t += step
-    s = t
-    parts.append(f'''<section class="scene" style="--s:{s-.2:.1f}s;--e:{s+3:.1f}s"><div class="wrap">
-<div class="tipbox pop" style="--d:{s:.1f}s">{d["tip"]}</div></div></section>''')
-    s += 3.2
-    parts.append(f'''<section class="scene last" style="--s:{s-.2:.1f}s"><div class="wrap">
-<img class="bigicon pop" style="--d:{s:.1f}s" src="../../docs/assets/icon.png" alt="">
-<h1 class="fu" style="--d:{s+.4:.1f}s">Scannera</h1><p class="fu" style="--d:{s+.7:.1f}s">{d["end"]}</p>
-<div class="urlpill pop" style="--d:{s+1:.1f}s">{d["url"]}</div></div></section>''')
-    total = s + 3.5
+        s, e = st[i+1], st[i+2] - .2
+        parts.append(f'''<section class="scene" style="--s:{s:.2f}s;--e:{e:.2f}s"><div class="wrap">
+<div class="num pop" style="--d:{s+.1:.2f}s">{i+1}<small>/{n}</small></div>
+<div class="ic pop" style="--d:{s+.3:.2f}s;{"font-size:100px" if ic.startswith("txt:") else ""}">{ic.removeprefix("txt:")}</div>
+<h2 class="fu" style="--d:{s+.5:.2f}s">{h}</h2><p class="fu" style="--d:{s+.9:.2f}s">{p}</p></div></section>''')
+    s = st[-2]
+    parts.append(f'''<section class="scene" style="--s:{s:.2f}s;--e:{st[-1]-.2:.2f}s"><div class="wrap">
+<div class="tipbox pop" style="--d:{s+.2:.2f}s">{d["tip"]}</div></div></section>''')
+    s = st[-1]
+    parts.append(f'''<section class="scene last" style="--s:{s:.2f}s"><div class="wrap">
+<img class="bigicon pop" style="--d:{s+.2:.2f}s" src="../../docs/assets/icon.png" alt="">
+<h1 class="fu" style="--d:{s+.6:.2f}s">Scannera</h1><p class="fu" style="--d:{s+.9:.2f}s">{d["end"]}</p>
+<div class="urlpill pop" style="--d:{s+1.2:.2f}s">{d["url"]}</div></div></section>''')
     bar = f'<div class="bar"><i style="animation-duration:{total}s"></i></div>'
     open(f'{name}.html', 'w').write(HEAD + bar + "\n".join(parts) + "</body></html>")
-    print(name, round(total, 1))
+    print(name, total)
+os.makedirs('vo', exist_ok=True); json.dump(TL, open('vo/shorts-timeline.json', 'w'))

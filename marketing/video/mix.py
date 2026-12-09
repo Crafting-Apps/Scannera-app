@@ -1,0 +1,53 @@
+# Build voice + generated music track for each video, and SRT captions.
+# run with the kokoro-onnx venv (numpy, soundfile): python mix.py
+import json, re, numpy as np, soundfile as sf
+SR = 48000
+narr = json.load(open('narration.json'))
+tl = {'main': json.load(open('vo/main-timeline.json')), **json.load(open('vo/shorts-timeline.json'))}
+
+def note(m): return 440 * 2 ** ((m - 69) / 12)
+CHORDS = [[48, 55, 64, 71, 74], [45, 52, 60, 67, 71], [41, 48, 57, 64, 67], [43, 50, 59, 62, 69]]  # Cmaj9 Am9 Fmaj9 G6/9
+
+def music(total, seed=1):
+    n = int(total * SR); t = np.arange(n) / SR; out = np.zeros(n)
+    bar = 2.4; rng = np.random.default_rng(seed)
+    for k in range(int(total / bar) + 2):
+        ch = CHORDS[k % 4]; s0 = int(k * bar * SR); L = int((bar + 1.2) * SR)
+        if s0 >= n: break
+        L = min(L, n - s0); tt = np.arange(L) / SR
+        env = np.minimum(tt / 0.8, 1) * np.exp(-np.maximum(tt - bar, 0) / 0.4)
+        pad = sum(np.sin(2 * np.pi * note(m + 12) * tt * (1 + d)) for m in ch[1:] for d in (-.0015, .0015)) / 8
+        bass = np.sin(2 * np.pi * note(ch[0] - 12) * tt) * np.minimum(tt / .05, 1) * np.exp(-tt / 1.5)
+        out[s0:s0 + L] += .18 * pad * env + .22 * bass
+        for j in range(8):  # eighth-note arpeggio
+            a0 = s0 + int(j * bar / 8 * SR)
+            if a0 >= n: break
+            m = ch[[1, 2, 3, 4, 3, 2, 4, 3][j]] + 24; Lp = min(int(1.0 * SR), n - a0); tp = np.arange(Lp) / SR
+            pl = (np.sin(2 * np.pi * note(m) * tp) + .3 * np.sin(4 * np.pi * note(m) * tp)) * np.exp(-tp / .25) * np.minimum(tp / .004, 1)
+            out[a0:a0 + Lp] += .07 * pl * (0.8 + 0.4 * rng.random())
+    # simple stereo-ish smoothing + fades
+    out = np.convolve(out, np.ones(6) / 6, 'same')
+    f = np.minimum(1, np.minimum(t / 1.5, (total - t) / 2.5)); return out * np.clip(f, 0, 1)
+
+def srt_time(x):
+    h, r = divmod(x, 3600); m, s = divmod(r, 60); return f"{int(h):02}:{int(m):02}:{int(s):02},{int(round((s % 1) * 1000)):03}"
+
+for vid, segs in narr.items():
+    total = tl[vid]['total']; starts = tl[vid]['vo_starts']; n = int(total * SR)
+    voice = np.zeros(n); cues = []
+    for i, txt in enumerate(segs):
+        a, sr = sf.read(f'vo/{vid}-{i}.wav'); a = np.interp(np.arange(int(len(a) * SR / sr)) * sr / SR, np.arange(len(a)), a)
+        s0 = int(starts[i] * SR); a = a[:n - s0]; voice[s0:s0 + len(a)] += a
+        # captions: split on sentences, time by character share
+        parts = [p for p in re.split(r'(?<=[.?!])\s+', txt) if p]; d = len(a) / SR; c = starts[i]; tot = sum(map(len, parts))
+        for p in parts:
+            e = c + d * len(p) / tot; cues.append((c, e, p.replace(' dot in', '.in').replace('scannera.in, slash blog', 'scannera.in/blog'))); c = e
+    voice /= max(1e-6, np.abs(voice).max()) / 0.85
+    mus = music(total); mus /= np.abs(mus).max()
+    env = np.convolve(np.abs(voice) > 0.02, np.ones(int(.35 * SR)) / int(.35 * SR), 'same'); duck = 1 - 0.55 * np.clip(env * 3, 0, 1)
+    mix = voice + 0.22 * mus * duck
+    mix /= max(1, np.abs(mix).max() / 0.95)
+    sf.write(f'vo/{vid}-mix.wav', np.stack([mix, mix], 1), SR)
+    with open(f'out/{vid if vid != "main" else "scannera-main"}.srt', 'w') as fh:
+        for k, (a, b, p) in enumerate(cues, 1): fh.write(f"{k}\n{srt_time(a)} --> {srt_time(b)}\n{p}\n\n")
+    print(vid, total, len(cues), 'cues')

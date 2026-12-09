@@ -1,0 +1,40 @@
+{
+ "main": [
+  "Meet Scannera. The document scanner for Android that keeps your papers private.",
+  "Your ID card. Bank statements. Medical reports. You scan them all the time. But some scanner apps upload those scans to a server you've never seen. So where do your scans really go?",
+  "Scannera scans in seconds. It finds the edges of the page, straightens angled shots, and cleans them up with five filters. There are special modes for ID cards, passports and business cards, too.",
+  "Got a long document? Scan every page in one go, and get a single PDF. Reorder, retake or crop any page, and add photos or PDFs you already have.",
+  "Need the words, not just the picture? Scannera reads the text right on your phone, so you can copy it. It works with English, Hindi, Marathi, Chinese, Japanese and Korean. And you can search inside every scan.",
+  "With Scannera Pro, you can sign, fill and annotate your PDFs. Draw, type or photograph your signature. Add highlights, text and dates, and stamp your own watermark.",
+  "And it's private by design. There's no account, and no sign-up. Everything works offline, so your scans stay on your phone. Google Drive backup is there if you want it, but it's off by default.",
+  "Scannera is free to use. Pro is a one-time purchase, with no subscription. Get it on Google Play, and find more tips at scannera dot in."
+ ],
+ "short-1-photo-to-pdf": [
+  "Want to turn a photo into a PDF? You don't need an app.",
+  "Open the photo in Google Photos, or your gallery app.",
+  "Find Print. It's in the three-dot menu, or under Share. No printer needed.",
+  "Choose Save as PDF, from the printer list at the top.",
+  "Tap the PDF button, pick a folder, and you're done.",
+  "Got lots of pages? A scanner app puts them all in one PDF, much faster.",
+  "Read the full guide at scannera dot in, slash blog."
+ ],
+ "short-2-scanner-uploads": [
+  "Is your scanner app uploading your ID? Here are four quick checks.",
+  "Open the app's Play Store page, and read the Data safety section. Does it collect or share your files?",
+  "Turn on airplane mode, and scan a page. If it fails, the app likely uses a server.",
+  "Check its permissions. A scanner needs your camera. Not your contacts, or your location.",
+  "Does it force you to sign up? That can mean your files sync to a cloud.",
+  "Scannera works fully offline, with no account.",
+  "Read the full check at scannera dot in, slash blog."
+ ],
+ "short-3-sharp-scan-tips": [
+  "Five quick tips for a sharp scan with your phone.",
+  "One. Use daylight, and skip the flash. It causes glare.",
+  "Two. Put white paper on a dark surface, for clean edges.",
+  "Three. Hold your phone flat, parallel to the page.",
+  "Four. Wipe the lens. Pocket smudges blur everything.",
+  "Five. Use black and white, for sharper text and smaller files.",
+  "Scannera finds the edges, and straightens the page for you.",
+  "Try it free. Search Scannera on Google Play."
+ ]
+}
