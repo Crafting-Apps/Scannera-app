@@ -1,0 +1,46 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@700;800&display=block" rel="stylesheet">
+<link rel="stylesheet" href="common.css"><style>
+:root{--w:1080px;--h:1920px}
+body{background:radial-gradient(900px 900px at 80% 10%,#1B2550,transparent 60%),radial-gradient(800px 800px at 0% 100%,#2A1A1A,transparent 60%),var(--navy)}
+.wrap{position:absolute;left:90px;right:90px;top:300px;bottom:420px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:40px}
+h1{font-family:"Playfair Display";font-size:112px;line-height:1.05;font-weight:800}
+h1 em,h2 em{font-style:normal;color:var(--orange2)}
+.kicker{font-size:36px}
+.brandrow{display:flex;align-items:center;gap:20px;font:700 48px "Playfair Display"}.brandrow img{border-radius:18px}
+.num{font:800 64px Inter;color:var(--orange2)}.num small{font-size:36px;color:var(--muted)}
+.ic{width:300px;height:300px;border-radius:50%;background:rgba(250,246,239,.07);border:3px solid rgba(232,80,15,.6);display:grid;place-items:center;font-size:150px;font-weight:800;color:var(--cream)}
+h2{font-family:"Playfair Display";font-size:96px;line-height:1.08}
+p{font-size:48px;line-height:1.35;color:#D8D3CA;font-weight:600}
+.tipbox{font:700 72px/1.2 "Playfair Display";background:var(--orange);color:#fff;padding:70px 60px;border-radius:44px;box-shadow:0 30px 80px rgba(232,80,15,.35)}
+.bigicon{width:260px;height:260px;border-radius:60px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.urlpill{font:800 60px Inter;padding:30px 60px;border-radius:999px;background:var(--cream);color:var(--navy)}
+.bar{position:absolute;left:90px;right:90px;top:120px;height:10px;border-radius:5px;background:rgba(250,246,239,.15);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--orange);transform-origin:left;animation:barg linear both}
+@keyframes barg{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+</style></head><body>
+<div class="bar"><i style="animation-duration:23.099999999999998s"></i></div><section class="scene" style="--s:0s;--e:3.4s"><div class="wrap">
+<div class="brandrow fade" style="--d:.1s"><img src="../../docs/assets/icon.png" width="72" height="72" alt="">Scannera</div>
+<div class="kicker fu" style="--d:.3s">Privacy check</div><h1 class="fu" style="--d:.5s">Is your scanner app<br><em>uploading your ID?</em></h1></div></section>
+<section class="scene" style="--s:3.4s;--e:6.6s"><div class="wrap">
+<div class="num pop" style="--d:3.6s">1<small>/4</small></div>
+<div class="ic pop" style="--d:3.8s;">🛡️</div>
+<h2 class="fu" style="--d:4.0s">Read “Data safety”</h2><p class="fu" style="--d:4.3s">On the app's Play Store page: does it collect or share files?</p></div></section>
+<section class="scene" style="--s:6.6s;--e:9.8s"><div class="wrap">
+<div class="num pop" style="--d:6.8s">2<small>/4</small></div>
+<div class="ic pop" style="--d:7.0s;">✈️</div>
+<h2 class="fu" style="--d:7.2s">Try airplane mode</h2><p class="fu" style="--d:7.5s">Scan a page offline. If it fails, it likely uses a server.</p></div></section>
+<section class="scene" style="--s:9.8s;--e:13.0s"><div class="wrap">
+<div class="num pop" style="--d:10.0s">3<small>/4</small></div>
+<div class="ic pop" style="--d:10.2s;">📷</div>
+<h2 class="fu" style="--d:10.4s">Check permissions</h2><p class="fu" style="--d:10.7s">A scanner needs the camera. Not your contacts or location.</p></div></section>
+<section class="scene" style="--s:13.0s;--e:16.2s"><div class="wrap">
+<div class="num pop" style="--d:13.2s">4<small>/4</small></div>
+<div class="ic pop" style="--d:13.4s;">👤</div>
+<h2 class="fu" style="--d:13.6s">Account required?</h2><p class="fu" style="--d:13.9s">Forced sign-up can mean your files sync to a cloud.</p></div></section>
+<section class="scene" style="--s:16.2s;--e:19.4s"><div class="wrap">
+<div class="tipbox pop" style="--d:16.4s">Scannera works offline, with no account.</div></div></section>
+<section class="scene last" style="--s:19.4s"><div class="wrap">
+<img class="bigicon pop" style="--d:19.6s" src="../../docs/assets/icon.png" alt="">
+<h1 class="fu" style="--d:20.0s">Scannera</h1><p class="fu" style="--d:20.3s">Read the full check</p>
+<div class="urlpill pop" style="--d:20.6s">scannera.in/blog</div></div></section></body></html>
