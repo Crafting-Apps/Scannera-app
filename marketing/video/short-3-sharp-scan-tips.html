@@ -18,6 +18,9 @@ p{font-size:48px;line-height:1.35;color:#D8D3CA;font-weight:600}
 .bar{position:absolute;left:90px;right:90px;top:120px;height:10px;border-radius:5px;background:rgba(250,246,239,.15);overflow:hidden}
 .bar i{display:block;height:100%;background:var(--orange);transform-origin:left;animation:barg linear both}
 @keyframes barg{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.shot{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:kb 6s ease-out var(--d) both}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
+.shottip{position:absolute;left:70px;right:70px;bottom:150px;font-size:60px;padding:50px 50px;text-align:center}
 </style></head><body>
 <div class="bar"><i style="animation-duration:35.78s"></i></div><section class="scene" style="--s:0s;--e:3.70s"><div class="wrap">
 <div class="brandrow fade" style="--d:.1s"><img src="../../docs/assets/icon.png" width="72" height="72" alt="">Scannera</div>
@@ -42,8 +45,9 @@ p{font-size:48px;line-height:1.35;color:#D8D3CA;font-weight:600}
 <div class="num pop" style="--d:22.34s">5<small>/5</small></div>
 <div class="ic pop" style="--d:22.54s;font-size:100px">B&amp;W</div>
 <h2 class="fu" style="--d:22.74s">Black &amp; white</h2><p class="fu" style="--d:23.14s">Sharper text and smaller files</p></div></section>
-<section class="scene" style="--s:27.25s;--e:31.57s"><div class="wrap">
-<div class="tipbox pop" style="--d:27.45s">Scannera finds the edges and straightens it for you.</div></div></section>
+<section class="scene" style="--s:27.25s;--e:31.57s">
+<img class="shot" style="--d:27.25s" src="../../docs/assets/screenshots/3_en-US_auto_crop.png" alt="">
+<div class="tipbox shottip fu" style="--d:27.85s">Scannera finds the edges and straightens it for you.</div></section>
 <section class="scene last" style="--s:31.77s"><div class="wrap">
 <img class="bigicon pop" style="--d:31.97s" src="../../docs/assets/icon.png" alt="">
 <h1 class="fu" style="--d:32.37s">Scannera</h1><p class="fu" style="--d:32.67s">Try it free</p>

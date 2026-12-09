@@ -3,7 +3,7 @@ import re,json
 LEAD,TAIL=0.7,1.1
 html=open('main.html').read();narr=json.load(open('vo/durations.json'))['main']
 parts=re.split(r'(?=<!-- S\d)',html);head,secs=parts[0],parts[1:]
-starts=[float(re.search(r'--s:([\d.]+)s',s).group(1)) for s in secs];ORIG_END=72.0
+starts=[float(re.search(r'--s:([\d.]+)s',s).group(1)) for s in secs];ORIG_END=81.0
 L=[(starts[i+1] if i+1<len(starts) else ORIG_END)-starts[i] for i in range(len(starts))]
 newL=[max(L[i],LEAD+narr[i]+TAIL) for i in range(len(L))]
 ns=[0.0]

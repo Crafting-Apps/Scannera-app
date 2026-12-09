@@ -3,7 +3,7 @@
 ## What we make
 | Type | Size | Length | How often |
 |---|---|---|---|
-| Main video (feature tour or a how-to) | 1920×1080 | 1.5–3 min | 1 per month |
+| Main video (feature tour or a how-to) | 1920×1080 | about 2 min | 1 per month |
 | Shorts (one tip each) | 1080×1920 | 30–40 s | 2 per week, on blog post days |
 | Community / Instagram / WhatsApp images | 1080×1080 | n/a | 1 per week |
 

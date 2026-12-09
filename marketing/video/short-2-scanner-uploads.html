@@ -18,8 +18,11 @@ p{font-size:48px;line-height:1.35;color:#D8D3CA;font-weight:600}
 .bar{position:absolute;left:90px;right:90px;top:120px;height:10px;border-radius:5px;background:rgba(250,246,239,.15);overflow:hidden}
 .bar i{display:block;height:100%;background:var(--orange);transform-origin:left;animation:barg linear both}
 @keyframes barg{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.shot{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:kb 6s ease-out var(--d) both}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
+.shottip{position:absolute;left:70px;right:70px;bottom:150px;font-size:60px;padding:50px 50px;text-align:center}
 </style></head><body>
-<div class="bar"><i style="animation-duration:37.79s"></i></div><section class="scene" style="--s:0s;--e:4.77s"><div class="wrap">
+<div class="bar"><i style="animation-duration:38.22s"></i></div><section class="scene" style="--s:0s;--e:4.77s"><div class="wrap">
 <div class="brandrow fade" style="--d:.1s"><img src="../../docs/assets/icon.png" width="72" height="72" alt="">Scannera</div>
 <div class="kicker fu" style="--d:.3s">Privacy check</div><h1 class="fu" style="--d:.5s">Is your scanner app<br><em>uploading your ID?</em></h1></div></section>
 <section class="scene" style="--s:4.97s;--e:12.11s"><div class="wrap">
@@ -38,9 +41,10 @@ p{font-size:48px;line-height:1.35;color:#D8D3CA;font-weight:600}
 <div class="num pop" style="--d:25.08s">4<small>/4</small></div>
 <div class="ic pop" style="--d:25.28s;">👤</div>
 <h2 class="fu" style="--d:25.48s">Account required?</h2><p class="fu" style="--d:25.88s">Forced sign-up can mean your files sync to a cloud.</p></div></section>
-<section class="scene" style="--s:29.69s;--e:33.56s"><div class="wrap">
-<div class="tipbox pop" style="--d:29.89s">Scannera works offline, with no account.</div></div></section>
-<section class="scene last" style="--s:33.76s"><div class="wrap">
-<img class="bigicon pop" style="--d:33.96s" src="../../docs/assets/icon.png" alt="">
-<h1 class="fu" style="--d:34.36s">Scannera</h1><p class="fu" style="--d:34.66s">Read the full check</p>
-<div class="urlpill pop" style="--d:34.96s">scannera.in/blog</div></div></section></body></html>
+<section class="scene" style="--s:29.69s;--e:33.99s">
+<img class="shot" style="--d:29.69s" src="../../docs/assets/screenshots/8_en-US_privacy.png" alt="">
+<div class="tipbox shottip fu" style="--d:30.29s">Scannera works offline, with no account.</div></section>
+<section class="scene last" style="--s:34.19s"><div class="wrap">
+<img class="bigicon pop" style="--d:34.39s" src="../../docs/assets/icon.png" alt="">
+<h1 class="fu" style="--d:34.79s">Scannera</h1><p class="fu" style="--d:35.09s">Read the full check</p>
+<div class="urlpill pop" style="--d:35.39s">scannera.in/blog</div></div></section></body></html>

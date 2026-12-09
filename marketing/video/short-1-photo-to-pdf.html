@@ -18,6 +18,9 @@ p{font-size:48px;line-height:1.35;color:#D8D3CA;font-weight:600}
 .bar{position:absolute;left:90px;right:90px;top:120px;height:10px;border-radius:5px;background:rgba(250,246,239,.15);overflow:hidden}
 .bar i{display:block;height:100%;background:var(--orange);transform-origin:left;animation:barg linear both}
 @keyframes barg{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.shot{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:kb 6s ease-out var(--d) both}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
+.shottip{position:absolute;left:70px;right:70px;bottom:150px;font-size:60px;padding:50px 50px;text-align:center}
 </style></head><body>
 <div class="bar"><i style="animation-duration:33.61s"></i></div><section class="scene" style="--s:0s;--e:4.30s"><div class="wrap">
 <div class="brandrow fade" style="--d:.1s"><img src="../../docs/assets/icon.png" width="72" height="72" alt="">Scannera</div>
@@ -38,8 +41,9 @@ p{font-size:48px;line-height:1.35;color:#D8D3CA;font-weight:600}
 <div class="num pop" style="--d:19.21s">4<small>/4</small></div>
 <div class="ic pop" style="--d:19.41s;">⬇️</div>
 <h2 class="fu" style="--d:19.61s">Tap the PDF button</h2><p class="fu" style="--d:20.01s">Choose a folder. Done!</p></div></section>
-<section class="scene" style="--s:23.14s;--e:29.21s"><div class="wrap">
-<div class="tipbox pop" style="--d:23.34s">Many pages in one PDF? A scanner app does it faster.</div></div></section>
+<section class="scene" style="--s:23.14s;--e:29.21s">
+<img class="shot" style="--d:23.14s" src="../../docs/assets/screenshots/2_en-US_document_scanning.png" alt="">
+<div class="tipbox shottip fu" style="--d:23.74s">Many pages in one PDF? A scanner app does it faster.</div></section>
 <section class="scene last" style="--s:29.41s"><div class="wrap">
 <img class="bigicon pop" style="--d:29.61s" src="../../docs/assets/icon.png" alt="">
 <h1 class="fu" style="--d:30.01s">Scannera</h1><p class="fu" style="--d:30.31s">Full guide</p>
