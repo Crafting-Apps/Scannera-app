@@ -16,6 +16,18 @@ em{font-style:normal;color:var(--orange2)}
 #thumb .phone{right:90px;top:70px;width:330px;transform:rotate(6deg);border-radius:44px;padding:12px}
 #thumb .phone img{border-radius:34px}
 #thumb .badge{position:absolute;right:340px;top:470px;width:170px;height:170px;border-radius:50%;background:var(--orange);display:grid;place-items:center;box-shadow:0 20px 50px rgba(0,0,0,.5);transform:rotate(-8deg)}
+#thumb2{width:1280px;height:720px}
+#thumb2 .brand{position:absolute;left:64px;top:52px;font-size:40px}
+#thumb2 .brand img{width:60px;height:60px;border-radius:14px}
+#thumb2 h1{position:absolute;left:64px;top:140px;font-size:128px;line-height:.98;width:700px;text-shadow:0 6px 30px rgba(0,0,0,.5)}
+#thumb2 .row{position:absolute;left:64px;bottom:58px;display:flex;gap:14px}
+#thumb2 .chip{font-size:30px;padding:14px 22px;background:rgba(10,16,34,.85)}
+#thumb2 .phone{width:300px;border-radius:40px;padding:11px}
+#thumb2 .phone img{border-radius:30px}
+#thumb2 .p1{right:300px;top:120px;transform:rotate(-7deg)}
+#thumb2 .p2{right:50px;top:60px;transform:rotate(6deg)}
+#thumb2 .lock{position:absolute;right:250px;top:440px;width:180px;height:180px;border-radius:50%;background:var(--orange);display:grid;place-items:center;box-shadow:0 0 0 10px rgba(232,80,15,.25),0 24px 60px rgba(0,0,0,.6)}
+#thumb2 .glowo{position:absolute;right:120px;top:120px;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(232,80,15,.35),transparent 65%)}
 /* banner */
 #banner{width:2560px;height:1440px}
 #banner .safe{position:absolute;left:507px;top:508px;width:1546px;height:423px;display:flex;align-items:center;gap:56px}
@@ -42,6 +54,15 @@ em{font-style:normal;color:var(--orange2)}
   <div class="row"><span class="chip"><span class="tick"><svg><use href="#tk"/></svg></span>No account</span><span class="chip"><span class="tick"><svg><use href="#tk"/></svg></span>Works offline</span></div>
   <div class="phone"><img src="../../docs/assets/ui/scan.png" alt=""></div>
   <div class="badge"><svg width="96" height="110" viewBox="0 0 500 600"><rect x="130" y="270" width="240" height="210" rx="30" fill="#FAF6EF"/><path d="M175 270v-60a75 75 0 0 1 150 0v60" fill="none" stroke="#FAF6EF" stroke-width="40"/><circle cx="250" cy="360" r="28" fill="#C2410C"/></svg></div>
+</div>
+
+<div class="card" id="thumb2"><div class="gridbg"></div><div class="glowo"></div>
+  <div class="phone p1"><img src="../../docs/assets/ui/ocr.png" alt=""></div>
+  <div class="phone p2"><img src="../../docs/assets/ui/organize.png" alt=""></div>
+  <div class="lock"><svg width="92" height="110" viewBox="0 0 500 600"><rect x="110" y="260" width="280" height="240" rx="34" fill="#FAF6EF"/><path d="M165 260v-70a85 85 0 0 1 170 0v70" fill="none" stroke="#FAF6EF" stroke-width="46"/><circle cx="250" cy="365" r="32" fill="#C2410C"/><rect x="236" y="380" width="28" height="60" rx="12" fill="#C2410C"/></svg></div>
+  <div class="brand"><img src="../../docs/assets/icon.png" alt="">Scannera</div>
+  <h1>Scan it.<br><em>Keep it</em><br>private.</h1>
+  <div class="row"><span class="chip"><span class="tick"><svg><use href="#tk"/></svg></span>On-device</span><span class="chip"><span class="tick"><svg><use href="#tk"/></svg></span>No account</span><span class="chip"><span class="tick"><svg><use href="#tk"/></svg></span>Offline</span></div>
 </div>
 
 <div class="card" id="banner"><div class="gridbg"></div>
