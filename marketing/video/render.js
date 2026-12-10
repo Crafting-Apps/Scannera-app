@@ -8,7 +8,7 @@ const path = require('path');
   const w = +W, h = +H, dur = +secs, fps = +(fpsArg || 30);
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: w, height: h } });
-  await p.goto('file://' + path.resolve(file), { waitUntil: 'networkidle' });
+  await p.goto('file://' + path.resolve(file) + (process.env.Q || ''), { waitUntil: 'networkidle' });
   await p.evaluate(() => document.fonts.ready);
   await p.evaluate(() => document.getAnimations().forEach(a => a.pause()));
   const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-i', '-',
