@@ -1,0 +1,18 @@
+<svg width="740" height="714" viewBox="0 0 580 560" font-family="Inter">
+  <defs><filter id="s" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#7A2200" flood-opacity=".35"/></filter>
+  <g id="pg"><rect width="150" height="196" rx="9" fill="#FFFDF9"/><g fill="#E7DDD1"><rect x="20" y="58" width="110" height="8" rx="4"/><rect x="20" y="76" width="96" height="8" rx="4"/><rect x="20" y="94" width="110" height="8" rx="4"/><rect x="20" y="112" width="80" height="8" rx="4"/><rect x="20" y="130" width="104" height="8" rx="4"/></g></g></defs>
+  <g filter="url(#s)">
+    <g transform="translate(20 60) rotate(-16 75 98)"><use href="#pg"/><text x="20" y="40" font-size="24" font-weight="800" fill="#E8500F">1</text></g>
+    <g transform="translate(60 150) rotate(-6 75 98)"><use href="#pg"/><text x="20" y="40" font-size="24" font-weight="800" fill="#E8500F">2</text></g>
+    <g transform="translate(40 260) rotate(8 75 98)"><use href="#pg"/><text x="20" y="40" font-size="24" font-weight="800" fill="#E8500F">3</text></g>
+    <g transform="translate(120 320) rotate(-3 75 98)"><use href="#pg"/><text x="20" y="40" font-size="24" font-weight="800" fill="#E8500F">4</text></g>
+  </g>
+  <g transform="translate(300 280)"><circle r="34" fill="#0A1022"/><path d="M-13 0h26m-11-11 11 11-11 11" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(362 150)" filter="url(#s)">
+    <rect x="16" y="-16" width="180" height="248" rx="12" fill="#1D2A4A"/>
+    <rect x="8" y="-8" width="180" height="248" rx="12" fill="#141C33"/>
+    <path d="M0 0h132l48 48v192H0z" fill="#0A1022"/><path d="M132 0v48h48" fill="#1D2A4A"/>
+    <text x="90" y="128" text-anchor="middle" font-size="48" font-weight="800" fill="#fff">PDF</text>
+    <text x="90" y="168" text-anchor="middle" font-size="19" font-weight="700" fill="#FF9A5C">4 pages · 1 file</text>
+  </g>
+</svg>
