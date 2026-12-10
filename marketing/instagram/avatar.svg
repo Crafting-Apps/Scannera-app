@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1B2547"/><stop offset="1" stop-color="#0A1022"/>
+    </linearGradient>
+    <linearGradient id="or" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF7A33"/><stop offset="1" stop-color="#FF4A12"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-400%" width="140%" height="900%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <clipPath id="doc">
+      <path d="M380 250 Q380 210 420 210 L610 210 L710 310 L710 830 Q710 870 670 870 L420 870 Q380 870 380 830 Z"/>
+    </clipPath>
+  </defs>
+  <rect width="1080" height="1080" fill="url(#bg)"/>
+  <g clip-path="url(#doc)">
+    <rect x="370" y="200" width="350" height="320" fill="#F6EEE3"/>
+    <rect x="370" y="520" width="350" height="360" fill="url(#or)"/>
+  </g>
+  <path d="M610 210 L610 280 Q610 310 640 310 L710 310 Z" fill="#D3C8BA"/>
+  <rect x="445" y="378" width="190" height="20" rx="10" fill="#C2BCB4"/>
+  <rect x="445" y="436" width="135" height="20" rx="10" fill="#C2BCB4"/>
+  <rect x="445" y="612" width="200" height="20" rx="10" fill="#FBE9DD"/>
+  <rect x="445" y="672" width="155" height="20" rx="10" fill="#FBE9DD"/>
+  <rect x="445" y="732" width="180" height="20" rx="10" fill="#FBE9DD"/>
+  <rect x="300" y="508" width="480" height="24" rx="12" fill="#FFB27A" opacity="0.8" filter="url(#glow)"/>
+  <rect x="300" y="514" width="480" height="12" rx="6" fill="#FFF4E6"/>
+</svg>
