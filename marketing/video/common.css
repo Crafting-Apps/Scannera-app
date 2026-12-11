@@ -1,0 +1,29 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#0A1022;--navy2:#141B36;--cream:#FAF6EF;--orange:#E8500F;--orange2:#FF7A33;--ink:#0A1022;--muted:#8A91A5;--green:#22C55E}
+html,body{width:var(--w);height:var(--h);overflow:hidden}
+body{font-family:Inter,sans-serif;background:var(--navy);color:var(--cream);position:relative}
+.serif{font-family:"Playfair Display",Georgia,serif}
+.dv{font-family:"Noto Sans Devanagari",Inter,sans-serif}
+.scene{position:absolute;inset:0;opacity:0;animation:sIn .6s var(--s) both,sOut .6s var(--e) forwards}
+.scene.last{animation:sIn .6s var(--s) both}
+@keyframes sIn{from{opacity:0}to{opacity:1}}
+@keyframes sOut{from{opacity:1}to{opacity:0}}
+.fu{animation:fu .7s cubic-bezier(.22,.61,.36,1) var(--d,0s) both}
+@keyframes fu{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.fl{animation:fl .7s cubic-bezier(.22,.61,.36,1) var(--d,0s) both}
+@keyframes fl{from{opacity:0;transform:translateX(-60px)}to{opacity:1;transform:none}}
+.fr{animation:fr .8s cubic-bezier(.22,.61,.36,1) var(--d,0s) both}
+@keyframes fr{from{opacity:0;transform:translateX(80px)}to{opacity:1;transform:none}}
+.pop{animation:pop .6s cubic-bezier(.34,1.56,.64,1) var(--d,0s) both}
+@keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+.fade{animation:sIn .8s ease var(--d,0s) both}
+.glow{position:absolute;border-radius:50%;filter:blur(40px);opacity:.5}
+.phone{position:absolute;border-radius:56px;background:#05070F;padding:16px;box-shadow:0 40px 90px rgba(0,0,0,.55),0 0 0 2px #2A3356}
+.phone img{display:block;width:100%;border-radius:42px}
+.chip{display:inline-flex;align-items:center;gap:12px;padding:14px 24px;border-radius:999px;background:rgba(250,246,239,.08);border:1px solid rgba(250,246,239,.16);font-weight:600}
+.tick{width:30px;height:30px;border-radius:50%;background:var(--orange);display:inline-grid;place-items:center;flex:none}
+.tick svg{width:18px;height:18px}
+.kicker{font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--orange2)}
+.brand{display:flex;align-items:center;gap:16px;font-family:"Playfair Display";font-weight:700}
+.brand img{border-radius:22%}
+.btn{display:inline-flex;align-items:center;gap:14px;padding:22px 40px;border-radius:999px;background:var(--orange);color:#fff;font-weight:700}

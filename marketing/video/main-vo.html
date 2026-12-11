@@ -1,0 +1,198 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@700;800&family=Noto+Sans+Devanagari:wght@600;700&family=Noto+Sans+SC:wght@600&family=Noto+Sans+JP:wght@600&family=Noto+Sans+KR:wght@600&display=block" rel="stylesheet">
+<link rel="stylesheet" href="common.css">
+<style>
+:root{--w:1920px;--h:1080px}
+.bg{position:absolute;inset:0;background:radial-gradient(1200px 700px at 85% 20%,#1B2550 0%,transparent 60%),radial-gradient(900px 600px at 10% 100%,#2A1A1A 0%,transparent 60%),var(--navy)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(250,246,239,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(250,246,239,.035) 1px,transparent 1px);background-size:80px 80px}
+.left{position:absolute;left:150px;top:0;bottom:0;width:900px;display:flex;flex-direction:column;justify-content:center;gap:34px}
+h1{font-family:"Playfair Display";font-size:96px;line-height:1.02;font-weight:800;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--orange2)}
+.kicker{font-size:26px}
+.pts{display:flex;flex-direction:column;gap:22px;font-size:34px;font-weight:600}
+.pts div{display:flex;align-items:center;gap:20px}
+.pts .tick{width:40px;height:40px}.pts .tick svg{width:24px;height:24px}
+.ph{right:220px;top:50%;width:440px;margin-top:-460px}
+.scan{position:absolute;left:16px;right:16px;height:6px;top:16px;background:linear-gradient(90deg,transparent,var(--orange2),transparent);box-shadow:0 0 30px 8px rgba(232,80,15,.6);animation:scan 2.4s ease-in-out infinite alternate}
+@keyframes scan{from{top:70px}to{top:calc(100% - 70px)}}
+.chips{display:flex;flex-wrap:wrap;gap:16px;font-size:30px}
+.pro{display:inline-block;background:var(--orange);color:#fff;font-size:22px;font-weight:800;padding:6px 16px;border-radius:10px;vertical-align:middle;margin-left:14px;letter-spacing:.06em}
+.note{font-size:26px;color:var(--muted)}
+/* S1 */
+.center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:30px}
+.s1 .icon{width:220px;height:220px;border-radius:50px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.s1 h1{font-size:150px}
+.s1 p{font-size:46px;color:#D8D3CA}
+.ring{position:absolute;left:50%;top:50%;border:2px solid rgba(232,80,15,.5);border-radius:50%;animation:ring 3s ease-out var(--d) infinite;opacity:0}
+@keyframes ring{from{width:200px;height:200px;margin:-100px;opacity:.8}to{width:1400px;height:1400px;margin:-700px;opacity:0}}
+/* S2 docs */
+.doc{position:absolute;width:300px;height:390px;border-radius:22px;background:var(--cream);color:var(--ink);padding:30px;box-shadow:0 30px 60px rgba(0,0,0,.4)}
+.doc b{display:block;font-size:30px;margin-bottom:22px}
+.doc i{display:block;height:14px;border-radius:7px;background:#D9D2C5;margin:14px 0}
+.doc .av{width:90px;height:110px;border-radius:12px;background:#C9C0B0;float:right;margin-left:14px}
+.drift{animation:drift 6s ease-in-out var(--d) infinite alternate}
+@keyframes drift{from{transform:translateY(0) rotate(var(--r))}to{transform:translateY(-30px) rotate(calc(var(--r) * -1))}}
+.cloud{position:absolute;right:230px;top:170px;width:420px}
+.qm{position:absolute;right:378px;top:230px;font:800 140px "Playfair Display";color:var(--orange2)}
+.dash{position:absolute;height:4px;background:repeating-linear-gradient(90deg,var(--orange2) 0 18px,transparent 18px 32px);transform-origin:left;animation:grow 1s ease var(--d) both}
+@keyframes grow{from{transform:scaleX(0) rotate(var(--r))}to{transform:scaleX(1) rotate(var(--r))}}
+/* S4 pages */
+.pg{position:absolute;width:280px;height:370px;border-radius:18px;background:var(--cream);color:var(--ink);padding:26px;box-shadow:0 20px 50px rgba(0,0,0,.45);font-weight:800;font-size:28px}
+.pg i{display:block;height:12px;border-radius:6px;background:#D9D2C5;margin:16px 0}
+.pg .n{position:absolute;right:20px;bottom:16px;font-size:22px;color:#9A927F}
+.merge{animation:merge 1.2s cubic-bezier(.6,0,.3,1) var(--d) both}
+@keyframes merge{from{transform:translate(var(--x),var(--y)) rotate(var(--r))}to{transform:translate(var(--fx,0),var(--fy,0)) rotate(0)}}
+.pdf{position:absolute;right:300px;top:640px;background:var(--orange);color:#fff;font-weight:800;font-size:44px;padding:16px 34px;border-radius:16px;box-shadow:0 20px 40px rgba(232,80,15,.4)}
+/* S7 */
+.shield{position:absolute;right:300px;top:50%;margin-top:-300px;width:500px;height:600px}
+.offline{position:absolute;right:300px;top:930px;font-size:28px;background:rgba(10,16,34,.92)}
+.back{transform-origin:bottom left;right:40px !important;margin-top:-400px !important;rotate:9deg;opacity:.92;filter:brightness(.8)}
+/* S8 */
+.s8 .icon{width:180px;height:180px;border-radius:40px}
+.s8 h1{font-size:110px}
+.price{font-size:40px;color:#D8D3CA}
+.price b{color:var(--cream)}
+.s8 .btn{font-size:40px;padding:28px 54px}
+.url{font-size:34px;color:var(--orange2);font-weight:700;letter-spacing:.02em}
+</style></head><body>
+<div class="bg"></div><div class="grid"></div>
+<svg width="0" height="0" style="position:absolute"><defs><symbol id="tk" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></symbol></defs></svg>
+
+<!-- S1 0-6 -->
+<section class="scene s1" style="--s:0.00s;--e:6.04s">
+  <div class="ring" style="--d:0.22s"></div><div class="ring" style="--d:1.89s"></div>
+  <div class="center">
+    <img class="icon pop" style="--d:0.22s" src="../../docs/assets/icon.png" alt="">
+    <h1 class="fu" style="--d:0.89s">Scannera</h1>
+    <p class="fu" style="--d:1.56s">Scan smarter. Stay private.</p>
+  </div>
+</section>
+
+<!-- S2 6-14 -->
+<section class="scene" style="--s:6.24s;--e:19.51s">
+  <div class="left" style="width:820px">
+    <div class="kicker fu" style="--d:6.84s">The problem</div>
+    <h1 class="fu" style="--d:7.29s">Your ID, bank and medical papers…</h1>
+    <h1 class="fu" style="--d:9.24s;font-size:76px"><em>where do your scans really go?</em></h1>
+  </div>
+  <div class="dash" style="--d:11.34s;--r:-28deg;left:1180px;top:560px;width:330px"></div>
+  <div class="dash" style="--d:11.79s;--r:-50deg;left:1420px;top:700px;width:240px"></div>
+  <div class="doc fr drift" style="--d:7.74s;--r:-6deg;left:1050px;top:520px"><span class="av"></span><b>ID card</b><i></i><i style="width:60%"></i><i style="width:80%"></i><i style="width:50%"></i></div>
+  <div class="doc fr drift" style="--d:8.34s;--r:4deg;left:1360px;top:600px;transform:rotate(4deg)"><b>Bank statement</b><i></i><i></i><i style="width:70%"></i><i></i><i style="width:40%"></i><i></i></div>
+  <svg class="cloud fade" style="--d:10.74s" viewBox="0 0 420 260"><path d="M110 230h220a80 80 0 0 0 6-160 110 110 0 0 0-210-10A90 90 0 0 0 110 230z" fill="#1E2852" stroke="#3A4680" stroke-width="4"/></svg>
+  <div class="qm pop" style="--d:11.94s">?</div>
+</section>
+
+<!-- S3 14-24 -->
+<section class="scene" style="--s:19.71s;--e:33.62s">
+  <div class="left">
+    <div class="kicker fu" style="--d:20.27s">Scan</div>
+    <h1 class="fu" style="--d:20.56s">Scan in <em>seconds</em></h1>
+    <div class="pts">
+      <div class="fl" style="--d:21.97s"><span class="tick"><svg><use href="#tk"/></svg></span>Finds the page edges for you</div>
+      <div class="fl" style="--d:23.10s"><span class="tick"><svg><use href="#tk"/></svg></span>Straightens angled shots</div>
+      <div class="fl" style="--d:24.23s"><span class="tick"><svg><use href="#tk"/></svg></span>5 filters, from colour to black &amp; white</div>
+      <div class="fl" style="--d:25.35s"><span class="tick"><svg><use href="#tk"/></svg></span>Modes for ID cards, passports &amp; business cards</div>
+    </div>
+  </div>
+  <div class="phone ph fr" style="--d:20.84s"><img src="../../docs/assets/ui/scan.png" alt=""><div class="scan"></div></div>
+</section>
+
+<!-- S4 24-33 -->
+<section class="scene" style="--s:33.82s;--e:45.77s">
+  <div class="left" style="width:860px">
+    <div class="kicker fu" style="--d:34.36s">Batch scan</div>
+    <h1 class="fu" style="--d:34.63s">Many pages.<br><em>One PDF.</em></h1>
+    <div class="pts">
+      <div class="fl" style="--d:35.98s"><span class="tick"><svg><use href="#tk"/></svg></span>Reorder, retake or crop any page</div>
+      <div class="fl" style="--d:37.06s"><span class="tick"><svg><use href="#tk"/></svg></span>Add photos and PDFs you already have</div>
+    </div>
+  </div>
+  <div style="position:absolute;left:1260px;top:270px">
+    <div class="pg merge" style="--d:37.60s;--x:-60px;--y:-40px;--r:-14deg;--fx:36px;--fy:-36px">Page 1<i></i><i style="width:70%"></i><i></i><i style="width:50%"></i><span class="n">1</span></div>
+    <div class="pg merge" style="--d:38.14s;--x:260px;--y:-80px;--r:12deg;--fx:18px;--fy:-18px">Page 2<i></i><i></i><i style="width:60%"></i><i></i><span class="n">2</span></div>
+    <div class="pg merge" style="--d:38.68s;--x:120px;--y:240px;--r:-6deg">Page 3<i style="width:80%"></i><i></i><i></i><i style="width:40%"></i><span class="n">3</span></div>
+  </div>
+  <div class="pdf pop" style="--d:40.57s">PDF · 3 pages</div>
+</section>
+
+<!-- S5 33-43 -->
+<section class="scene" style="--s:45.97s;--e:61.14s">
+  <div class="left" style="width:980px">
+    <div class="kicker fu" style="--d:46.57s">Text recognition</div>
+    <h1 class="fu" style="--d:46.87s">Copy the text.<br><em>Even in <span class="dv">हिंदी</span>.</em></h1>
+    <div class="chips">
+      <span class="chip pop" style="--d:48.67s">English</span>
+      <span class="chip pop dv" style="--d:48.97s">हिंदी</span>
+      <span class="chip pop dv" style="--d:49.27s">मराठी</span>
+      <span class="chip pop" style="--d:49.57s;font-family:'Noto Sans SC'">中文</span>
+      <span class="chip pop" style="--d:49.87s;font-family:'Noto Sans JP'">日本語</span>
+      <span class="chip pop" style="--d:50.17s;font-family:'Noto Sans KR'">한국어</span>
+    </div>
+    <div class="pts">
+      <div class="fl" style="--d:51.37s"><span class="tick"><svg><use href="#tk"/></svg></span>Runs on your phone, not a server</div>
+      <div class="fl" style="--d:52.57s"><span class="tick"><svg><use href="#tk"/></svg></span>Search inside every scan</div>
+    </div>
+  </div>
+  <div class="phone ph fr" style="--d:47.17s"><img src="../../docs/assets/ui/ocr.png" alt=""></div>
+</section>
+
+<!-- S5b 42.6-51.6 -->
+<section class="scene" style="--s:61.34s;--e:73.37s">
+  <div class="left" style="width:900px">
+    <div class="kicker fu" style="--d:61.88s">Organise &amp; find</div>
+    <h1 class="fu" style="--d:62.16s">Everything<br><em>in its place</em></h1>
+    <div class="pts">
+      <div class="fl" style="--d:63.51s"><span class="tick"><svg><use href="#tk"/></svg></span>Folders for work, travel, receipts…</div>
+      <div class="fl" style="--d:64.60s"><span class="tick"><svg><use href="#tk"/></svg></span>Find any document by the words inside</div>
+      <div class="fl" style="--d:65.69s"><span class="tick"><svg><use href="#tk"/></svg></span>Scan QR codes and barcodes</div>
+      <div class="fl" style="--d:66.78s"><span class="tick"><svg><use href="#tk"/></svg></span>App Lock with your screen lock</div>
+    </div>
+  </div>
+  <div class="phone ph fr" style="--d:62.43s"><img src="../../docs/assets/ui/organize.png" alt=""></div>
+</section>
+
+<!-- S6 43-52 -->
+<section class="scene" style="--s:73.57s;--e:85.77s">
+  <div class="left">
+    <div class="kicker fu" style="--d:74.12s">Edit PDFs <span class="pro">PRO</span></div>
+    <h1 class="fu" style="--d:74.40s">Sign, fill<br><em>and annotate</em></h1>
+    <div class="pts">
+      <div class="fl" style="--d:75.77s"><span class="tick"><svg><use href="#tk"/></svg></span>Draw, type or photograph your signature</div>
+      <div class="fl" style="--d:76.88s"><span class="tick"><svg><use href="#tk"/></svg></span>Add highlights, text and dates</div>
+      <div class="fl" style="--d:77.98s"><span class="tick"><svg><use href="#tk"/></svg></span>Stamp your own watermark</div>
+    </div>
+  </div>
+  <div class="phone ph back fr" style="--d:77.70s"><img src="../../docs/assets/ui/watermark.png" alt=""></div>
+  <div class="phone ph fr" style="--d:74.67s"><img src="../../docs/assets/ui/pdf-edit.png" alt=""></div>
+</section>
+
+<!-- S7 52-62 -->
+<section class="scene" style="--s:85.97s;--e:98.98s">
+  <div class="left" style="width:900px">
+    <div class="kicker fu" style="--d:86.50s">Privacy</div>
+    <h1 class="fu" style="--d:86.76s">Private<br><em>by design</em></h1>
+    <div class="pts">
+      <div class="fl" style="--d:88.08s"><span class="tick"><svg><use href="#tk"/></svg></span>No account. No sign-up.</div>
+      <div class="fl" style="--d:89.14s"><span class="tick"><svg><use href="#tk"/></svg></span>Works fully offline</div>
+      <div class="fl" style="--d:90.20s"><span class="tick"><svg><use href="#tk"/></svg></span>Your scans stay on your phone</div>
+    </div>
+    <p class="note fu" style="--d:91.78s">Google Drive backup is optional and off by default.</p>
+  </div>
+  <div class="phone ph back fr" style="--d:90.99s"><img src="../../docs/assets/ui/backup.png" alt=""></div>
+  <div class="phone ph fr" style="--d:87.29s"><img src="../../docs/assets/ui/privacy.png" alt=""></div>
+  <div class="offline chip pop" style="--d:90.99s">✈️ Works in airplane mode</div>
+</section>
+
+<!-- S8 62-72 -->
+<section class="scene s8 last" style="--s:99.18s">
+  <div class="ring" style="--d:99.58s"></div><div class="ring" style="--d:101.10s"></div>
+  <div class="center" style="gap:34px">
+    <img class="icon pop" style="--d:99.58s" src="../../docs/assets/icon.png" alt="">
+    <h1 class="fu" style="--d:100.09s">Scannera</h1>
+    <p class="price fu" style="--d:100.80s"><b>Free to use</b> · Pro is a one-time US$9.99 · <b>No subscription</b></p>
+    <span class="btn pop" style="--d:101.81s"><svg width="38" height="38" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#fff"/></svg>Get it on Google Play</span>
+    <p class="url fu" style="--d:102.61s">scannera.in</p>
+  </div>
+</section>
+</body></html>

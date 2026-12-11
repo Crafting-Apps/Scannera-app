@@ -1,0 +1,66 @@
+# Scannera on YouTube: a small plan
+
+## What we make
+| Type | Size | Length | How often |
+|---|---|---|---|
+| Main video (feature tour or a how-to) | 1920×1080 | about 2 min | 1 per month |
+| Shorts (one tip each) | 1080×1920 | 30–40 s | 2 per week, on blog post days |
+| Community / Instagram / WhatsApp images | 1080×1080 | n/a | 1 per week |
+
+Each blog article gives **1 Short + 1 square image**. The Short teaches the tip and the end card points to the article.
+
+## How the videos are made
+Everything is in `marketing/video/`. The scenes are HTML and CSS animations, so editing text is the same as editing a web page.
+- `main.html`: the 72-second feature tour
+- `shorts.py`: change the `SHORTS` list (hook, 4–5 steps, tip, end card), then run `python3 shorts.py`
+- `images.html` + `node shoot-images.js`: the thumbnail, the channel banner and the square posts
+- Render: `node render.js <file>.html out/<name>.mp4 <width> <height> <seconds>`
+
+Voiceover: `narration.json` holds the script for every scene. `tts.py` speaks it with the free Kokoro voice (af_heart). `retime.py` and `shorts.py` stretch the scenes to fit the voice. `mix.py` adds an original generated music bed (no copyright claims) and writes SRT captions. `mux.sh` joins audio and video at YouTube's −14 LUFS.
+Upload each `.srt` under **Subtitles** in YouTube Studio: captions help viewers who watch muted, and help search.
+
+## Upload 1: main video
+**Title:** Scannera: a Private Document Scanner for Android (No Account, Works Offline)
+
+**Description:**
+```
+Scannera is a document scanner for Android that keeps your scans on your phone. No account, no uploads, and it works offline.
+
+What it does:
+• Scans with automatic edge detection and straightening
+• Batch scans many pages into one PDF
+• Copies text from scans, including Hindi, Marathi, Chinese, Japanese and Korean
+• Signs, fills and annotates PDFs (Pro)
+• Optional Google Drive backup, off by default
+
+Free to use. Pro is a one-time US$9.99 purchase, with no subscription.
+
+Get it on Google Play: https://play.google.com/store/apps/details?id=com.craftingapps.scannera
+Website: https://scannera.in/?utm_source=youtube&utm_medium=video&utm_campaign=tour
+Guides: https://scannera.in/blog/?utm_source=youtube&utm_medium=video&utm_campaign=tour
+
+```
+**Tags:** document scanner, pdf scanner android, offline scanner, scanner app without ads, camscanner alternative, scan to pdf, ocr app, hindi ocr, scannera
+
+**Thumbnail:** `out/youtube-thumbnail-1280x720.png`. **Category:** Science & Technology. **Audience:** Not made for kids.
+
+## Shorts
+| File | Title | Link in description | Post on |
+|---|---|---|---|
+| short-1-photo-to-pdf.mp4 | Photo to PDF on Android, no app needed #shorts | /blog/convert-photos-to-pdf-android/ | now |
+| short-2-scanner-uploads.mp4 | Is your scanner app uploading your ID? #shorts | /blog/do-scanner-apps-upload-documents/ | 3–4 days later |
+| short-3-sharp-scan-tips.mp4 | 5 tips for a sharp phone scan #shorts | /blog/scan-documents-android-phone/ | 3–4 days later |
+
+Add to the description: `Full guide: https://scannera.in<link>?utm_source=youtube&utm_medium=shorts&utm_campaign=blog`. Links in Shorts descriptions aren't clickable, so also **pin a comment** with the link and link the Short to the main video (the "Related video" field).
+
+## Channel setup (once)
+1. Banner: `out/channel-banner-2560x1440.png` (the text sits inside the 1546×423 area that shows on phones)
+2. Profile picture: `docs/assets/icon.png`
+3. Links: Website (scannera.in), Google Play
+4. Feature the main video as the channel trailer
+
+## Next Shorts (one per article)
+- Copy text from a photo (after 10 Dec): Lens, Keep, then Hindi OCR in Scannera
+- Sign a PDF (after 13 Dec): free ways vs DSC / Aadhaar eSign
+- Multiple pages in one PDF
+- Microsoft Lens has retired: what to use now

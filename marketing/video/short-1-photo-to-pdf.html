@@ -1,0 +1,50 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@700;800&display=block" rel="stylesheet">
+<link rel="stylesheet" href="common.css"><style>
+:root{--w:1080px;--h:1920px}
+body{background:radial-gradient(900px 900px at 80% 10%,#1B2550,transparent 60%),radial-gradient(800px 800px at 0% 100%,#2A1A1A,transparent 60%),var(--navy)}
+.wrap{position:absolute;left:90px;right:90px;top:300px;bottom:420px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:40px}
+h1{font-family:"Playfair Display";font-size:112px;line-height:1.05;font-weight:800}
+h1 em,h2 em{font-style:normal;color:var(--orange2)}
+.kicker{font-size:36px}
+.brandrow{display:flex;align-items:center;gap:20px;font:700 48px "Playfair Display"}.brandrow img{border-radius:18px}
+.num{font:800 64px Inter;color:var(--orange2)}.num small{font-size:36px;color:var(--muted)}
+.ic{width:300px;height:300px;border-radius:50%;background:rgba(250,246,239,.07);border:3px solid rgba(232,80,15,.6);display:grid;place-items:center;font-size:150px;font-weight:800;color:var(--cream)}
+h2{font-family:"Playfair Display";font-size:96px;line-height:1.08}
+p{font-size:48px;line-height:1.35;color:#D8D3CA;font-weight:600}
+.tipbox{font:700 72px/1.2 "Playfair Display";background:var(--orange);color:#fff;padding:70px 60px;border-radius:44px;box-shadow:0 30px 80px rgba(232,80,15,.35)}
+.bigicon{width:260px;height:260px;border-radius:60px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.urlpill{font:800 60px Inter;padding:30px 60px;border-radius:999px;background:var(--cream);color:var(--navy)}
+.bar{position:absolute;left:90px;right:90px;top:120px;height:10px;border-radius:5px;background:rgba(250,246,239,.15);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--orange);transform-origin:left;animation:barg linear both}
+@keyframes barg{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.shot{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:kb 6s ease-out var(--d) both}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
+.shottip{position:absolute;left:70px;right:70px;bottom:150px;font-size:60px;padding:50px 50px;text-align:center}
+</style></head><body>
+<div class="bar"><i style="animation-duration:33.61s"></i></div><section class="scene" style="--s:0s;--e:4.30s"><div class="wrap">
+<div class="brandrow fade" style="--d:.1s"><img src="../../docs/assets/icon.png" width="72" height="72" alt="">Scannera</div>
+<div class="kicker fu" style="--d:.3s">Android tip</div><h1 class="fu" style="--d:.5s">Turn a photo into a PDF.<br><em>No app needed.</em></h1></div></section>
+<section class="scene" style="--s:4.50s;--e:8.76s"><div class="wrap">
+<div class="num pop" style="--d:4.60s">1<small>/4</small></div>
+<div class="ic pop" style="--d:4.80s;">🖼️</div>
+<h2 class="fu" style="--d:5.00s">Open the photo</h2><p class="fu" style="--d:5.40s">In Google Photos or your Gallery app</p></div></section>
+<section class="scene" style="--s:8.96s;--e:14.39s"><div class="wrap">
+<div class="num pop" style="--d:9.06s">2<small>/4</small></div>
+<div class="ic pop" style="--d:9.26s;">⋮</div>
+<h2 class="fu" style="--d:9.46s">Find Print</h2><p class="fu" style="--d:9.86s">In the ⋮ menu or under Share. No printer needed.</p></div></section>
+<section class="scene" style="--s:14.59s;--e:18.91s"><div class="wrap">
+<div class="num pop" style="--d:14.69s">3<small>/4</small></div>
+<div class="ic pop" style="--d:14.89s;">📄</div>
+<h2 class="fu" style="--d:15.09s">Choose “Save as PDF”</h2><p class="fu" style="--d:15.49s">Pick it from the printer list at the top</p></div></section>
+<section class="scene" style="--s:19.11s;--e:22.94s"><div class="wrap">
+<div class="num pop" style="--d:19.21s">4<small>/4</small></div>
+<div class="ic pop" style="--d:19.41s;">⬇️</div>
+<h2 class="fu" style="--d:19.61s">Tap the PDF button</h2><p class="fu" style="--d:20.01s">Choose a folder. Done!</p></div></section>
+<section class="scene" style="--s:23.14s;--e:29.21s">
+<img class="shot" style="--d:23.14s" src="../../docs/assets/screenshots/2_en-US_document_scanning.png" alt="">
+<div class="tipbox shottip fu" style="--d:23.74s">Many pages in one PDF? A scanner app does it faster.</div></section>
+<section class="scene last" style="--s:29.41s"><div class="wrap">
+<img class="bigicon pop" style="--d:29.61s" src="../../docs/assets/icon.png" alt="">
+<h1 class="fu" style="--d:30.01s">Scannera</h1><p class="fu" style="--d:30.31s">Full guide</p>
+<div class="urlpill pop" style="--d:30.61s">scannera.in/blog</div></div></section></body></html>

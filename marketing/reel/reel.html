@@ -1,0 +1,153 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800;900&family=Playfair+Display:wght@700;800;900&display=block" rel="stylesheet">
+<link rel="stylesheet" href="../video/common.css"><style>
+:root{--w:1080px;--h:1920px;--red:#E5484D;--grn:#22C55E}
+body{background:var(--navy)}
+.rs{position:absolute;inset:0;opacity:0;overflow:hidden;animation:rin .14s var(--s) both,rout .14s calc(var(--e) - .14s) forwards}
+.rs.last{animation:rin .14s var(--s) both}
+@keyframes rin{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:none}}
+@keyframes rout{to{opacity:0}}
+.navy{background:radial-gradient(900px 900px at 80% 10%,#1D2858,transparent 60%),radial-gradient(800px 800px at 0% 100%,#3A1A10,transparent 60%),var(--navy)}
+.redbg{background:radial-gradient(1000px 900px at 50% 30%,#3A0F16,transparent 70%),#12070B}
+.cream{background:radial-gradient(900px 900px at 50% 30%,#FFFFFF,transparent 70%),var(--cream);color:var(--navy)}
+.cut{background:#000}
+em{font-style:normal;color:var(--orange2)}
+.flash{position:absolute;inset:0;background:var(--orange);animation:flash .5s ease-out var(--d) both}
+@keyframes flash{from{opacity:1}to{opacity:0}}
+.stop{position:absolute;left:0;right:0;top:250px;text-align:center;font:900 240px/1 Inter;letter-spacing:-.03em;color:#fff;text-shadow:0 14px 50px rgba(232,80,15,.6)}
+.stop span{font-size:190px}
+.headline{position:absolute;left:60px;right:60px;text-align:center;font:800 84px/1.08 "Playfair Display"}
+.idcard{position:absolute;left:190px;width:700px;height:420px;border-radius:30px;background:var(--cream);color:var(--navy);padding:0 40px 40px;box-shadow:0 30px 80px rgba(0,0,0,.6);overflow:hidden}
+.idh{margin:0 -40px 30px;padding:20px 40px;background:var(--orange);color:#fff;font:800 34px Inter;letter-spacing:.12em}
+.idcard .av{float:left;width:150px;height:180px;border-radius:16px;background:#CFC6B5;margin-right:34px}
+.idcard i{display:block;height:20px;border-radius:10px;background:#D9D2C5;margin:18px 0}
+.num{display:block;clear:both;padding-top:22px;font:800 44px Inter;letter-spacing:.08em}
+.wob{animation:fu .7s cubic-bezier(.22,.61,.36,1) var(--d) both,wob 1.6s ease-in-out calc(var(--d) + .7s) infinite alternate}
+@keyframes wob{from{rotate:-3deg}to{rotate:3deg}}
+.pill{position:absolute;padding:20px 34px;border-radius:999px;background:#fff;color:var(--navy);font:800 42px Inter;box-shadow:0 16px 40px rgba(0,0,0,.4);white-space:nowrap}
+.pill.ok{background:var(--grn);color:#fff}
+.step{position:absolute;left:0;right:0;top:250px;text-align:center;font:900 44px Inter;letter-spacing:.2em;color:var(--orange2)}
+.tile{position:absolute;left:340px;top:330px;width:400px;height:360px;border-radius:70px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:#2A3152;animation:tile .3s ease var(--d) both}
+.tile span{font-size:150px}.tile small{font:800 40px Inter;color:#fff}
+@keyframes tile{from{background:#2A3152;transform:scale(.92)}to{background:var(--orange);transform:scale(1)}}
+.phoneo{position:absolute;left:270px;top:860px;width:540px;height:720px;border-radius:70px;background:#05070F;border:4px solid #2A3356;box-shadow:0 30px 80px rgba(0,0,0,.6);overflow:hidden}
+.phoneo .page{position:absolute;left:110px;top:110px;right:110px;bottom:150px;background:var(--cream);border-radius:10px;padding:30px;rotate:-4deg}
+.phoneo .page i{display:block;height:16px;border-radius:8px;background:#D9D2C5;margin:22px 0}
+.brk{position:absolute;left:90px;top:90px;right:90px;bottom:130px;border:6px solid var(--orange2);border-radius:14px;animation:pop .4s cubic-bezier(.34,1.56,.64,1) var(--d) both}
+.scanl{position:absolute;left:90px;right:90px;height:6px;background:var(--orange2);box-shadow:0 0 30px 10px rgba(232,80,15,.6);animation:scl 1.2s ease-in-out infinite alternate}
+@keyframes scl{from{top:100px}to{top:580px}}
+.phoneo.red{height:900px;border-color:#5A2030}
+.err{position:absolute;left:50px;right:50px;top:300px;padding:40px;border-radius:30px;background:#1C1F2E;text-align:center;font:800 48px/1.3 Inter;color:#fff}
+.err b{display:block;font-size:90px}.err small{display:block;font:500 32px/1.4 Inter;color:#AAB;margin-top:14px}
+.bigx{position:absolute;left:390px;top:860px;width:300px;height:300px;border-radius:50%;background:var(--red);color:#fff;font:900 200px/300px Inter;text-align:center;box-shadow:0 20px 60px rgba(229,72,77,.6)}
+.cloud2{position:absolute;left:640px;top:240px;width:360px}
+.idmini{position:absolute;left:120px;top:1000px;width:240px;height:150px;border-radius:16px;background:var(--cream);padding:0 18px;overflow:hidden;animation:fly 1.4s cubic-bezier(.5,0,.3,1) var(--d) both}
+.idmini .idh{margin:0 -18px 12px;padding:8px 18px;font-size:22px}.idmini i{display:block;height:12px;border-radius:6px;background:#D9D2C5;margin:12px 0}
+@keyframes fly{from{opacity:0;transform:none}15%{opacity:1}to{opacity:.9;transform:translate(560px,-760px) scale(.45) rotate(18deg)}}
+.burst{position:absolute;left:50%;top:50%;width:1600px;height:1600px;margin:-800px;background:radial-gradient(circle,rgba(34,197,94,.35),transparent 60%);animation:sIn .6s var(--d) both}
+.brand2{position:absolute;left:0;right:0;top:250px;display:flex;justify-content:center;align-items:center;gap:24px;font:800 76px "Playfair Display"}
+.brand2 img{width:110px;height:110px;border-radius:26px}
+.phone.rv{left:300px;top:390px;width:480px}
+.full{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.punch{animation:punch 2.2s cubic-bezier(.2,.7,.2,1) var(--d) both}
+@keyframes punch{from{transform:scale(1.18)}to{transform:scale(1.02)}}
+.cnt{position:absolute;right:150px;top:1200px;padding:14px 26px;border-radius:999px;background:var(--orange);color:#fff;font:900 40px Inter}
+.sub{position:absolute;left:0;right:0;top:330px;text-align:center;font:800 64px Inter;color:#8A8F9E}
+.sub{display:flex;justify-content:center}
+.strike{position:absolute;left:150px;right:150px;top:50%;height:10px;background:var(--red);border-radius:5px;transform-origin:left;animation:grow0 .35s ease var(--d) both}
+@keyframes grow0{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.payonce{position:absolute;left:0;right:0;top:470px;text-align:center;font:900 200px/1 "Playfair Display";color:var(--orange)}
+.free{position:absolute;left:0;right:0;top:250px;text-align:center;font:900 44px Inter;letter-spacing:.16em;text-transform:uppercase;color:var(--grn)}
+.free2{position:absolute;left:0;right:0;top:720px;text-align:center;font:700 56px Inter}
+.bigicon{position:absolute;left:390px;top:280px;width:300px;height:300px;border-radius:70px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.word{position:absolute;left:0;right:0;top:610px;text-align:center;font:900 130px "Playfair Display"}
+.search{position:absolute;left:140px;right:140px;top:820px;height:120px;border-radius:60px;background:#fff;color:var(--navy);display:flex;align-items:center;padding:0 44px;gap:22px;font:700 56px Inter}
+.typed{display:inline-block;overflow:hidden;white-space:nowrap;width:0;animation:typed .8s steps(8) var(--d) forwards}
+@keyframes typed{to{width:8.1ch}}
+.caret{width:5px;height:62px;background:var(--orange)}
+.gp{position:absolute;left:190px;right:190px;top:990px;text-align:center;padding:34px 0;border-radius:999px;background:var(--orange);color:#fff;font:800 54px Inter}
+.again{position:absolute;left:0;right:0;top:1150px;text-align:center;font:700 46px Inter;color:#D8D3CA}
+/* captions */
+.caps{position:absolute;left:60px;right:140px;top:1290px;height:200px}
+.chunk{position:absolute;inset:0;display:flex;flex-wrap:wrap;justify-content:center;align-content:center;gap:0 30px;opacity:0;animation-name:cap;animation-timing-function:linear;animation-fill-mode:none;font:900 84px/1.12 Inter;color:#fff;text-transform:uppercase;letter-spacing:-.01em;-webkit-text-stroke:14px #000;paint-order:stroke fill;text-shadow:0 8px 0 #000}
+@keyframes cap{0%{opacity:1;transform:scale(.88)}10%{opacity:1;transform:scale(1)}100%{opacity:1}}
+.chunk span{animation-name:hl;animation-timing-function:linear;animation-fill-mode:forwards;display:inline-block}
+@keyframes hl{0%{color:#FFC233;transform:scale(1.05)}99%{color:#FFC233;transform:scale(1.05)}100%{color:#fff;transform:none}}
+body.clean .caps{display:none}
+.pbar{position:absolute;left:0;right:0;bottom:0;height:8px;background:rgba(255,255,255,.12)}
+.pbar i{display:block;height:100%;background:var(--orange);transform-origin:left;animation:barg linear both}
+@keyframes barg{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+</style></head><body>
+<script>if(location.search.includes('clean'))document.body.classList.add('clean')</script>
+<section class="rs navy " style="--s:0.00s;--e:5.53s"><div class="flash" style="--d:0.00s"></div>
+<div class="stop pop" style="--d:0.05s">STOP <span>✋</span></div>
+<div class="headline fu" style="--d:1.40s;top:560px">Does your scanner app<br><em>pass this test?</em></div>
+<div class="idcard wob fu" style="--d:0.60s;top:830px"><div class="idh">IDENTITY CARD</div><div class="av"></div><i></i><i style="width:55%"></i><i style="width:70%"></i><b class="num">XXXX XXXX 1234</b></div>
+<div class="pill pop" style="--d:2.40s;top:1040px;left:640px">⏱️ 5-second test</div></section>
+<section class="rs navy " style="--s:5.53s;--e:8.43s"><div class="step fu" style="--d:5.53s">STEP 1</div>
+<div class="tile" style="--d:5.88s"><span>✈️</span><small>Airplane mode</small></div>
+<div class="step fu" style="--d:6.63s;top:780px">STEP 2</div>
+<div class="phoneo fu" style="--d:6.73s"><div class="page"><i></i><i style="width:70%"></i><i></i><i style="width:50%"></i></div><div class="brk" style="--d:7.03s"></div><div class="scanl"></div></div></section>
+<section class="rs redbg " style="--s:8.43s;--e:13.68s"><div class="phoneo red fu" style="--d:8.43s;top:300px"><div class="err"><b>⚠️</b>No connection<br><small>Couldn't process your scan. Try again later.</small></div></div>
+<div class="bigx pop" style="--d:9.13s">✕</div>
+<svg class="cloud2 fade" style="--d:10.83s" viewBox="0 0 420 260"><path d="M110 230h220a80 80 0 0 0 6-160 110 110 0 0 0-210-10A90 90 0 0 0 110 230z" fill="#2A1620" stroke="#E5484D" stroke-width="6"/><text x="210" y="175" font-size="90" text-anchor="middle" fill="#E5484D" font-family="Inter" font-weight="900">?</text></svg>
+<div class="idmini fly" style="--d:11.23s"><div class="idh">ID</div><i></i><i style="width:60%"></i></div></section>
+<section class="rs navy " style="--s:13.68s;--e:16.94s"><div class="burst" style="--d:13.68s"></div>
+<div class="brand2 pop" style="--d:13.68s"><img src="../../docs/assets/icon.png" alt="">Scannera</div>
+<div class="phone rv fu" style="--d:13.83s"><img src="../../docs/assets/ui/scan.png" alt=""></div>
+<div class="pill pop" style="--d:14.28s;top:420px;left:90px">✈️ Airplane mode ON</div>
+<div class="pill ok pop" style="--d:14.78s;top:1010px;left:520px">✓ Saved on your phone</div></section>
+<section class="rs cut " style="--s:16.94s;--e:18.70s"><img class="full punch" style="--d:16.94s" src="../../docs/assets/screenshots/1_en-US_hero.png" alt=""><div class="cnt pop" style="--d:16.99s">1/5</div></section>
+<section class="rs cut " style="--s:18.70s;--e:20.22s"><img class="full punch" style="--d:18.70s" src="../../docs/assets/screenshots/3_en-US_auto_crop.png" alt=""><div class="cnt pop" style="--d:18.75s">2/5</div></section>
+<section class="rs cut " style="--s:20.22s;--e:22.22s"><img class="full punch" style="--d:20.22s" src="../../docs/assets/screenshots/2_en-US_document_scanning.png" alt=""><div class="cnt pop" style="--d:20.27s">3/5</div></section>
+<section class="rs cut " style="--s:22.22s;--e:24.16s"><img class="full punch" style="--d:22.22s" src="../../docs/assets/screenshots/4_en-US_ocr.png" alt=""><div class="cnt pop" style="--d:22.27s">4/5</div></section>
+<section class="rs cut " style="--s:24.16s;--e:25.80s"><img class="full punch" style="--d:24.16s" src="../../docs/assets/screenshots/6_en-US_sign_annotate.png" alt=""><div class="cnt pop" style="--d:24.21s">5/5</div></section>
+<section class="rs cream " style="--s:25.80s;--e:30.07s"><div class="sub fu" style="--d:25.80s"><span class="strike" style="--d:27.60s"></span>Monthly subscription</div>
+<div class="payonce pop" style="--d:27.70s">Pay once.</div>
+<div class="free fu" style="--d:25.90s">Free to use</div>
+<div class="free2 fu" style="--d:28.10s">Pro is a one-time payment</div></section>
+<section class="rs navy last" style="--s:30.07s"><img class="bigicon pop" style="--d:30.07s" src="../../docs/assets/icon.png" alt="">
+<div class="word fu" style="--d:30.27s">Scannera</div>
+<div class="search fu" style="--d:30.47s">🔍 <span class="typed" style="--d:30.77s">Scannera</span><i class="caret"></i></div>
+<div class="gp pop" style="--d:31.67s">▶ Get it on Google Play</div>
+<div class="again fu" style="--d:32.47s">Take the test yourself ✈️</div></section>
+<div class="caps"><div class="chunk" style="animation-delay:0.20s;animation-duration:0.32s"><span style="animation-delay:0.20s;animation-duration:0.32s">Stop.</span></div>
+<div class="chunk" style="animation-delay:0.52s;animation-duration:0.92s"><span style="animation-delay:0.52s;animation-duration:0.37s">Before</span> <span style="animation-delay:0.89s;animation-duration:0.28s">your</span> <span style="animation-delay:1.17s;animation-duration:0.28s">next</span></div>
+<div class="chunk" style="animation-delay:1.45s;animation-duration:0.74s"><span style="animation-delay:1.45s;animation-duration:0.42s">Aadhaar</span> <span style="animation-delay:1.86s;animation-duration:0.32s">scan,</span></div>
+<div class="chunk" style="animation-delay:2.19s;animation-duration:1.11s"><span style="animation-delay:2.19s;animation-duration:0.23s">try</span> <span style="animation-delay:2.42s;animation-duration:0.28s">this</span> <span style="animation-delay:2.70s;animation-duration:0.60s">five-second</span></div>
+<div class="chunk" style="animation-delay:3.30s;animation-duration:0.32s"><span style="animation-delay:3.30s;animation-duration:0.32s">test.</span></div>
+<div class="chunk" style="animation-delay:3.62s;animation-duration:0.97s"><span style="animation-delay:3.62s;animation-duration:0.28s">Does</span> <span style="animation-delay:3.90s;animation-duration:0.28s">your</span> <span style="animation-delay:4.17s;animation-duration:0.42s">scanner</span></div>
+<div class="chunk" style="animation-delay:4.59s;animation-duration:0.89s"><span style="animation-delay:4.59s;animation-duration:0.23s">app</span> <span style="animation-delay:4.82s;animation-duration:0.28s">fail</span> <span style="animation-delay:5.10s;animation-duration:0.23s">it?</span></div>
+<div class="chunk" style="animation-delay:5.68s;animation-duration:1.02s"><span style="animation-delay:5.68s;animation-duration:0.31s">Turn</span> <span style="animation-delay:5.99s;animation-duration:0.20s">on</span> <span style="animation-delay:6.19s;animation-duration:0.51s">airplane</span></div>
+<div class="chunk" style="animation-delay:6.70s;animation-duration:0.36s"><span style="animation-delay:6.70s;animation-duration:0.36s">mode.</span></div>
+<div class="chunk" style="animation-delay:7.06s;animation-duration:0.31s"><span style="animation-delay:7.06s;animation-duration:0.31s">Now,</span></div>
+<div class="chunk" style="animation-delay:7.36s;animation-duration:1.07s"><span style="animation-delay:7.36s;animation-duration:0.31s">scan</span> <span style="animation-delay:7.67s;animation-duration:0.25s">any</span> <span style="animation-delay:7.92s;animation-duration:0.36s">page.</span></div>
+<div class="chunk" style="animation-delay:8.58s;animation-duration:0.67s"><span style="animation-delay:8.58s;animation-duration:0.18s">If</span> <span style="animation-delay:8.76s;animation-duration:0.27s">your</span> <span style="animation-delay:9.03s;animation-duration:0.22s">app</span></div>
+<div class="chunk" style="animation-delay:9.25s;animation-duration:0.76s"><span style="animation-delay:9.25s;animation-duration:0.31s">can't</span> <span style="animation-delay:9.57s;animation-duration:0.27s">scan</span> <span style="animation-delay:9.84s;animation-duration:0.18s">or</span></div>
+<div class="chunk" style="animation-delay:10.02s;animation-duration:0.49s"><span style="animation-delay:10.02s;animation-duration:0.27s">save</span> <span style="animation-delay:10.29s;animation-duration:0.22s">it,</span></div>
+<div class="chunk" style="animation-delay:10.51s;animation-duration:0.94s"><span style="animation-delay:10.51s;animation-duration:0.18s">it</span> <span style="animation-delay:10.69s;animation-duration:0.45s">probably</span> <span style="animation-delay:11.14s;animation-duration:0.31s">needs</span></div>
+<div class="chunk" style="animation-delay:11.46s;animation-duration:0.54s"><span style="animation-delay:11.46s;animation-duration:0.13s">a</span> <span style="animation-delay:11.59s;animation-duration:0.40s">server.</span></div>
+<div class="chunk" style="animation-delay:12.00s;animation-duration:0.67s"><span style="animation-delay:12.00s;animation-duration:0.22s">And</span> <span style="animation-delay:12.22s;animation-duration:0.27s">your</span> <span style="animation-delay:12.49s;animation-duration:0.18s">ID</span></div>
+<div class="chunk" style="animation-delay:12.67s;animation-duration:1.00s"><span style="animation-delay:12.67s;animation-duration:0.27s">goes</span> <span style="animation-delay:12.94s;animation-duration:0.31s">there</span> <span style="animation-delay:13.26s;animation-duration:0.27s">too.</span></div>
+<div class="chunk" style="animation-delay:13.83s;animation-duration:0.85s"><span style="animation-delay:13.83s;animation-duration:0.45s">Scannera</span> <span style="animation-delay:14.28s;animation-duration:0.40s">passes.</span></div>
+<div class="chunk" style="animation-delay:14.68s;animation-duration:1.25s"><span style="animation-delay:14.68s;animation-duration:0.54s">Everything</span> <span style="animation-delay:15.22s;animation-duration:0.40s">happens</span> <span style="animation-delay:15.62s;animation-duration:0.31s">right</span></div>
+<div class="chunk" style="animation-delay:15.93s;animation-duration:0.96s"><span style="animation-delay:15.93s;animation-duration:0.18s">on</span> <span style="animation-delay:16.11s;animation-duration:0.27s">your</span> <span style="animation-delay:16.38s;animation-duration:0.36s">phone.</span></div>
+<div class="chunk" style="animation-delay:17.09s;animation-duration:0.82s"><span style="animation-delay:17.09s;animation-duration:0.23s">No</span> <span style="animation-delay:17.32s;animation-duration:0.59s">account.</span></div>
+<div class="chunk" style="animation-delay:17.91s;animation-duration:0.97s"><span style="animation-delay:17.91s;animation-duration:0.23s">No</span> <span style="animation-delay:18.14s;animation-duration:0.59s">sign-up.</span></div>
+<div class="chunk" style="animation-delay:18.85s;animation-duration:0.66s"><span style="animation-delay:18.85s;animation-duration:0.16s">It</span> <span style="animation-delay:19.01s;animation-duration:0.29s">finds</span> <span style="animation-delay:19.30s;animation-duration:0.21s">the</span></div>
+<div class="chunk" style="animation-delay:19.51s;animation-duration:0.89s"><span style="animation-delay:19.51s;animation-duration:0.29s">edges</span> <span style="animation-delay:19.80s;animation-duration:0.21s">for</span> <span style="animation-delay:20.00s;animation-duration:0.25s">you.</span></div>
+<div class="chunk" style="animation-delay:20.37s;animation-duration:1.05s"><span style="animation-delay:20.37s;animation-duration:0.45s">Many</span> <span style="animation-delay:20.82s;animation-duration:0.60s">pages?</span></div>
+<div class="chunk" style="animation-delay:21.42s;animation-duration:0.98s"><span style="animation-delay:21.42s;animation-duration:0.38s">One</span> <span style="animation-delay:21.80s;animation-duration:0.45s">PDF.</span></div>
+<div class="chunk" style="animation-delay:22.37s;animation-duration:0.91s"><span style="animation-delay:22.37s;animation-duration:0.30s">Copy</span> <span style="animation-delay:22.67s;animation-duration:0.25s">the</span> <span style="animation-delay:22.93s;animation-duration:0.35s">text.</span></div>
+<div class="chunk" style="animation-delay:23.28s;animation-duration:1.06s"><span style="animation-delay:23.28s;animation-duration:0.30s">Even</span> <span style="animation-delay:23.58s;animation-duration:0.20s">in</span> <span style="animation-delay:23.79s;animation-duration:0.40s">Hindi.</span></div>
+<div class="chunk" style="animation-delay:24.31s;animation-duration:0.76s"><span style="animation-delay:24.31s;animation-duration:0.22s">And</span> <span style="animation-delay:24.53s;animation-duration:0.27s">sign</span> <span style="animation-delay:24.80s;animation-duration:0.27s">your</span></div>
+<div class="chunk" style="animation-delay:25.07s;animation-duration:0.31s"><span style="animation-delay:25.07s;animation-duration:0.31s">PDFs,</span></div>
+<div class="chunk" style="animation-delay:25.38s;animation-duration:0.42s"><span style="animation-delay:25.38s;animation-duration:0.27s">too.</span></div>
+<div class="chunk" style="animation-delay:25.95s;animation-duration:0.84s"><span style="animation-delay:25.95s;animation-duration:0.31s">Free</span> <span style="animation-delay:26.26s;animation-duration:0.21s">to</span> <span style="animation-delay:26.47s;animation-duration:0.31s">use.</span></div>
+<div class="chunk" style="animation-delay:26.79s;animation-duration:0.63s"><span style="animation-delay:26.79s;animation-duration:0.26s">Pro</span> <span style="animation-delay:27.05s;animation-duration:0.21s">is</span> <span style="animation-delay:27.26s;animation-duration:0.16s">a</span></div>
+<div class="chunk" style="animation-delay:27.41s;animation-duration:1.04s"><span style="animation-delay:27.41s;animation-duration:0.52s">one-time</span> <span style="animation-delay:27.94s;animation-duration:0.52s">payment.</span></div>
+<div class="chunk" style="animation-delay:28.46s;animation-duration:1.61s"><span style="animation-delay:28.46s;animation-duration:0.21s">No</span> <span style="animation-delay:28.67s;animation-duration:0.47s">monthly</span> <span style="animation-delay:29.14s;animation-duration:0.78s">subscription.</span></div>
+<div class="chunk" style="animation-delay:30.22s;animation-duration:0.91s"><span style="animation-delay:30.22s;animation-duration:0.33s">Search</span> <span style="animation-delay:30.55s;animation-duration:0.41s">Scannera</span> <span style="animation-delay:30.97s;animation-duration:0.17s">on</span></div>
+<div class="chunk" style="animation-delay:31.13s;animation-duration:0.79s"><span style="animation-delay:31.13s;animation-duration:0.21s">the</span> <span style="animation-delay:31.34s;animation-duration:0.25s">Play</span> <span style="animation-delay:31.59s;animation-duration:0.33s">Store,</span></div>
+<div class="chunk" style="animation-delay:31.92s;animation-duration:0.66s"><span style="animation-delay:31.92s;animation-duration:0.21s">and</span> <span style="animation-delay:32.13s;animation-duration:0.25s">take</span> <span style="animation-delay:32.38s;animation-duration:0.21s">the</span></div>
+<div class="chunk" style="animation-delay:32.58s;animation-duration:0.86s"><span style="animation-delay:32.58s;animation-duration:0.25s">test</span> <span style="animation-delay:32.83s;animation-duration:0.46s">yourself.</span></div></div><div class="pbar"><i style="animation-duration:35.09s"></i></div></body></html>
