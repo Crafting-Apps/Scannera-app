@@ -73,6 +73,15 @@ Tags: `blurry scan fix, how to scan documents with phone, scanning tips, clear d
 Hashtags at the end of the description: `#shorts #scanner #studytips`.
 Goal: "Stayed to watch" above 50% (v1: 4.1%). Compare after 48 hours.
 
+### All-in-one Short (`allinone.py` → `short-all-in-one.mp4`, 28 s)
+Six separate scanner apps merge into Scannera, then each of the seven tools gets about 2 s with its own
+effect. QR generator, custom watermark and signing carry a PRO badge, and the end card says so.
+The QR code in scene 5 is real and opens scannera.in. Same file works as an Instagram Reel.
+
+**Title:** Stop using 6 apps to scan 🤯 One app does it all #shorts
+
+Tags: `all in one scanner app, document scanner, qr code scanner, barcode scanner, qr code generator, add watermark to pdf, ocr app, copy text from image, sign pdf on phone, pdf scanner android, scanner app, scannera`.
+
 ## Channel setup (once)
 1. Banner: `out/channel-banner-2560x1440.png` (the text sits inside the 1546×423 area that shows on phones)
 2. Profile picture: `docs/assets/icon.png`
