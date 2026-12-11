@@ -1,9 +1,13 @@
 # Build voice + generated music track for each video, and SRT captions.
 # run with the kokoro-onnx venv (numpy, soundfile): python mix.py
-import json, re, numpy as np, soundfile as sf
+import json, os, re, sys, numpy as np, soundfile as sf
 SR = 48000
 narr = json.load(open('narration.json'))
-tl = {'main': json.load(open('vo/main-timeline.json')), **json.load(open('vo/shorts-timeline.json'))}
+# python mix.py [video ...]: only those videos (default: all with a timeline)
+tl = {}
+for f, key in (('vo/main-timeline.json', 'main'), ('vo/shorts-timeline.json', None), ('vo/shorts-v2-timeline.json', None)):
+    if os.path.exists(f): tl.update({key: json.load(open(f))} if key else json.load(open(f)))
+narr = {k: v for k, v in narr.items() if k in tl and (not sys.argv[1:] or k in sys.argv[1:])}
 
 def note(m): return 440 * 2 ** ((m - 69) / 12)
 CHORDS = [[48, 55, 64, 71, 74], [45, 52, 60, 67, 71], [41, 48, 57, 64, 67], [43, 50, 59, 62, 69]]  # Cmaj9 Am9 Fmaj9 G6/9

@@ -53,6 +53,26 @@ Guides: https://scannera.in/blog/?utm_source=youtube&utm_medium=video&utm_campai
 
 Add to the description: `Full guide: https://scannera.in<link>?utm_source=youtube&utm_medium=shorts&utm_campaign=blog`. Links in Shorts descriptions aren't clickable, so also **pin a comment** with the link and link the Short to the main video (the "Related video" field).
 
+## Shorts format v2 (from the first Shorts' analytics)
+"5 tips for a sharp scan" got 446 views in 2 days (88% from the Shorts feed, 11% from search), but
+95.9% of viewers swiped away and most of the rest left at 0:04. Its first frame was an empty dark
+screen: the logo and headline faded in over the first second. `shorts_v2.py` builds Shorts with:
+- the hook fully on screen at frame 0 (no fade, no logo intro), shown as a before/after picture
+- about 2 s per step, hard cuts, under 20 s in total; the brand appears only on the last screen
+- an ending that leads back into the opening, so the Short loops
+- text kept inside y 200–1450 and x < 960, clear of the Shorts buttons and title
+
+Build: `python3 shorts_v2.py`, render with `render.js`, then `mix.py <name>` and `mux.sh` (as above).
+Voice only for one video: `ONLY=<name> python tts.py <model.onnx> <voices.bin> af_heart 1.1`.
+
+| File | Title | Link in description | Post on |
+|---|---|---|---|
+| short-3-sharp-scan-tips-v2.mp4 | Blurry phone scans? 5 quick fixes #shorts | /blog/scan-documents-android-phone/ | now |
+
+Tags: `blurry scan fix, how to scan documents with phone, scanning tips, clear document scan, sharp scan tips, scan documents android, phone scanner tips, scan without scanner, study hacks, scannera`.
+Hashtags at the end of the description: `#shorts #scanner #studytips`.
+Goal: "Stayed to watch" above 50% (v1: 4.1%). Compare after 48 hours.
+
 ## Channel setup (once)
 1. Banner: `out/channel-banner-2560x1440.png` (the text sits inside the 1546×423 area that shows on phones)
 2. Profile picture: `docs/assets/icon.png`
