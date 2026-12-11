@@ -126,7 +126,7 @@ h2{top:300px;font-size:104px;line-height:1.03}
 .endname{position:absolute;left:0;right:0;top:960px;text-align:center;font:800 130px "Playfair Display";color:var(--cream)}
 .pill{position:absolute;left:0;right:0;margin:0 auto;width:max-content;top:1160px;white-space:nowrap;font:800 50px Inter;padding:30px 56px;border-radius:999px;background:var(--cream);color:var(--navy)}
 /* official badge, unaltered; its transparent margin is Google's required clear space */
-.badge{position:absolute;left:0;right:0;margin:0 auto;top:1110px;width:620px}
+.gpbadge{position:absolute;left:0;right:0;margin:0 auto;top:1110px;width:620px}
 .tm{position:absolute;left:60px;right:60px;top:1500px;text-align:center;font:600 24px Inter;color:rgba(138,145,165,.8)}
 .fine{position:absolute;left:60px;right:60px;top:1370px;text-align:center;font:600 34px/1.4 Inter;color:var(--muted)}
 .bar{position:absolute;left:60px;right:60px;top:120px;height:12px;border-radius:6px;background:rgba(250,246,239,.15);overflow:hidden;z-index:30}
@@ -199,11 +199,11 @@ def visual(k, s):
 
 parts = []
 # 0 hook (on screen at frame 0)
-parts.append(scene(0, f'<h1>6 apps just<br>to <em>scan?</em> 🤯</h1>{app_tiles(True)}', "first"))
+parts.append(scene(0, f'<h1 style="font-size:112px">Using 6 different<br>apps to <em>scan?</em> 🤯</h1>{app_tiles(True)}', "first"))
 # 1 merge into Scannera
 s = ST[1]
 sparks = "".join(f'<div class="spark" style="--d:{s + .7:.2f}s;--x:{rnd.randint(-460, 460)}px;--y:{rnd.randint(-520, 520)}px"></div>' for _ in range(26))
-parts.append(scene(1, f'''<h1 class="up" style="--d:{s + .85:.2f}s">All in <em>one</em> app.</h1>{app_tiles(False, s)}
+parts.append(scene(1, f'''<h1 class="up" style="--d:{s + .85:.2f}s">You only need <em>one.</em></h1>{app_tiles(False, s)}
 <div class="ring" style="--d:{s + .65:.2f}s"></div>{sparks}
 <img class="bigicon halo" style="--d:{s + .7:.2f}s" src="{ICON}">'''))
 # 2..8 the seven tools
@@ -224,7 +224,7 @@ parts.append(scene(i, f'''<h1 style="top:200px;font-size:110px">7 tools.<br><em>
 i = 10; s = ST[i]
 parts.append(scene(i, f'''<img class="endicon halo" style="--d:{s:.2f}s" src="{ICON}">
 <div class="endname up" style="--d:{s + .2:.2f}s">Scannera</div>
-<img class="badge pop" style="--d:{s + .45:.2f}s" src="src/google-play-badge.png" alt="Get it on Google Play">
+<img class="gpbadge pop" style="--d:{s + .45:.2f}s" src="src/google-play-badge.png" alt="Get it on Google Play">
 <div class="fine up" style="--d:{s + .7:.2f}s">Free to use. QR generator, watermark and signing<br>with Pro, a one-time purchase.</div>
 <div class="tm">Google Play and the Google Play logo are trademarks of Google LLC.</div>''', "last"))
 
