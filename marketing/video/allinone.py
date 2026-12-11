@@ -161,7 +161,7 @@ def app_tiles(jiggle, s=0.0):
         anim = f'class="app jig" style="left:{x}px;top:{y}px;animation-delay:{-k * .11:.2f}s"' if jiggle else \
                f'class="app fly" style="left:{x}px;top:{y}px;--dx:{dx}px;--dy:{dy}px;--d:{s + k * .05:.2f}s"'
         out.append(f'<div {anim}><div class="tile" style="background:linear-gradient(140deg,{grad})">{g}'
-                   f'<div class="badge">{rnd.randint(1, 9)}</div></div><span>{lab}</span></div>')
+                   f'<div class="badge">{k + 1}</div></div><span>{lab}</span></div>')
     return "".join(out)
 
 
