@@ -125,7 +125,10 @@ h2{top:300px;font-size:104px;line-height:1.03}
 .endicon{position:absolute;left:540px;top:640px;width:260px;height:260px;margin-left:-130px;border-radius:62px}
 .endname{position:absolute;left:0;right:0;top:960px;text-align:center;font:800 130px "Playfair Display";color:var(--cream)}
 .pill{position:absolute;left:0;right:0;margin:0 auto;width:max-content;top:1160px;white-space:nowrap;font:800 50px Inter;padding:30px 56px;border-radius:999px;background:var(--cream);color:var(--navy)}
-.fine{position:absolute;left:60px;right:60px;top:1330px;text-align:center;font:600 34px/1.4 Inter;color:var(--muted)}
+/* official badge, unaltered; its transparent margin is Google's required clear space */
+.badge{position:absolute;left:0;right:0;margin:0 auto;top:1110px;width:620px}
+.tm{position:absolute;left:60px;right:60px;top:1500px;text-align:center;font:600 24px Inter;color:rgba(138,145,165,.8)}
+.fine{position:absolute;left:60px;right:60px;top:1370px;text-align:center;font:600 34px/1.4 Inter;color:var(--muted)}
 .bar{position:absolute;left:60px;right:60px;top:120px;height:12px;border-radius:6px;background:rgba(250,246,239,.15);overflow:hidden;z-index:30}
 .bar i{display:block;height:100%;background:var(--orange);transform-origin:left;animation:barg linear both}
 @keyframes barg{from{transform:scaleX(0)}to{transform:scaleX(1)}}
@@ -221,8 +224,9 @@ parts.append(scene(i, f'''<h1 style="top:200px;font-size:110px">7 tools.<br><em>
 i = 10; s = ST[i]
 parts.append(scene(i, f'''<img class="endicon halo" style="--d:{s:.2f}s" src="{ICON}">
 <div class="endname up" style="--d:{s + .2:.2f}s">Scannera</div>
-<div class="pill pop" style="--d:{s + .45:.2f}s">Free on Google Play</div>
-<div class="fine up" style="--d:{s + .7:.2f}s">QR generator, watermark and signing<br>with Pro, a one-time purchase</div>''', "last"))
+<img class="badge pop" style="--d:{s + .45:.2f}s" src="src/google-play-badge.png" alt="Get it on Google Play">
+<div class="fine up" style="--d:{s + .7:.2f}s">Free to use. QR generator, watermark and signing<br>with Pro, a one-time purchase.</div>
+<div class="tm">Google Play and the Google Play logo are trademarks of Google LLC.</div>''', "last"))
 
 bar = f'<div class="bar"><i style="animation-duration:{TOTAL}s"></i></div>'
 open(f'{NAME}.html', 'w').write(CSS + bar + "\n".join(parts) + "</body></html>")
