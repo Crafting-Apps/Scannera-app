@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Android PDF 扫描应用 | Scannera</title>
+<meta name="description" content="使用 Android 版 Scannera 将文档扫描为清晰的多页 PDF。添加批注、签名和水印，导入你自己的文件，完全离线工作。">
+<link rel="canonical" href="https://scannera.in/zh/pdf-scanner-android/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://scannera.in/pdf-scanner-android/">
+<link rel="alternate" hreflang="ja" href="https://scannera.in/ja/pdf-scanner-android/">
+<link rel="alternate" hreflang="ko" href="https://scannera.in/ko/pdf-scanner-android/">
+<link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/pdf-scanner-android/">
+<link rel="alternate" hreflang="es" href="https://scannera.in/es/pdf-scanner-android/">
+<link rel="alternate" hreflang="it" href="https://scannera.in/it/pdf-scanner-android/">
+<link rel="alternate" hreflang="de" href="https://scannera.in/de/pdf-scanner-android/">
+<link rel="alternate" hreflang="fr" href="https://scannera.in/fr/pdf-scanner-android/">
+<link rel="alternate" hreflang="x-default" href="https://scannera.in/pdf-scanner-android/">
+<!--/hreflang-->
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#FAF6EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A1022" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/assets/icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scannera">
+<meta property="og:url" content="https://scannera.in/zh/pdf-scanner-android/">
+<meta property="og:title" content="Android PDF 扫描应用 | Scannera">
+<meta property="og:description" content="使用 Android 版 Scannera 将文档扫描为清晰的多页 PDF。批注、签名、水印和导入，全部离线完成。">
+<meta property="og:image" content="https://scannera.in/assets/icon.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="Scannera 应用图标">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Android PDF 扫描应用 | Scannera">
+<meta name="twitter:description" content="使用 Android 版 Scannera 将文档扫描为清晰的多页 PDF。批注、签名、水印和导入，全部离线完成。">
+<meta name="twitter:image" content="https://scannera.in/assets/icon.png">
+<meta name="twitter:image:alt" content="Scannera 应用图标">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<!--cjk-font--><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet"><!--/cjk-font-->
+
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/zh/"><img src="/assets/icon-64.png" alt="" width="30" height="30">Scannera</a>
+    <nav>
+      <a href="/zh/#how" class="hide-sm">功能</a>
+      <a href="/zh/#privacy" class="hide-sm">隐私</a>
+      <a href="/zh/#pricing" class="hide-sm">价格</a>
+      <a class="hide-sm" href="/blog/">博客</a>
+      <!--lang-switch--><details class="lang-switch"><summary aria-label="语言: 简体中文" title="语言"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg><span class="lang-code">ZH</span></summary><ul><li><a href="/pdf-scanner-android/" hreflang="en" lang="en">English</a></li><li><a href="/ja/pdf-scanner-android/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/pdf-scanner-android/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/zh/pdf-scanner-android/" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">简体中文</a></li><li><a href="/es/pdf-scanner-android/" hreflang="es" lang="es">Español</a></li><li><a href="/it/pdf-scanner-android/" hreflang="it" lang="it">Italiano</a></li><li><a href="/de/pdf-scanner-android/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/pdf-scanner-android/" hreflang="fr" lang="fr">Français</a></li></ul></details><!--/lang-switch-->
+      <a class="btn sm" href="https://play.google.com/store/apps/details?id=com.craftingapps.scannera">获取应用</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <nav class="wrap crumbs" aria-label="面包屑导航">
+    <a href="/zh/">Scannera</a><span aria-hidden="true">/</span>Android PDF 扫描
+  </nav>
+
+  <section class="hero wrap">
+    <span class="pill"><span class="dot"></span>从相机到成品 PDF，一气呵成</span>
+    <h1>Android <em>PDF 扫描</em>应用</h1>
+    <p class="lede">Scannera 用手机相机把纸张变成规范的 PDF：找到页面、摆正角度、增强对比度，并把所需的任意多页合并成一个文件。编辑、签名和导出全部在设备上完成。</p>
+    <div class="cta">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.craftingapps.scannera">下载 Scannera</a>
+      <a class="btn ghost" href="/zh/">探索 Scannera</a>
+    </div>
+    <p class="meta">Android 8.0 及以上 · 免费使用 · 可选一次性 Pro 升级</p>
+    <div class="hero-shot">
+      <div class="phone"><img src="/assets/ui/scan.webp" alt="用 Scannera 扫描的多页咨询协议，页面清晰易读" width="731" height="1463" fetchpriority="high" decoding="async"></div>
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-top:24px">
+    <div class="strip">
+      <div><b>多页</b><span>批量扫描成一个 PDF</span></div>
+      <div><b>5</b><span>让页面清晰易读的图像滤镜</span></div>
+      <div><b>离线</b><span>没有信号也能从拍摄到导出</span></div>
+      <div><b>导入</b><span>编辑设备上已有的 PDF</span></div>
+    </div>
+  </section>
+
+
+  <section class="wrap">
+    <div class="head">
+      <div class="eyebrow">工作流程</div>
+      <h2>是什么让 Scannera 成为 PDF 扫描应用？</h2>
+      <p>相机应用给你的是一张页面照片，PDF 扫描应用给你的是一份文档。中间就是以下这些步骤。</p>
+    </div>
+    <div class="prose">
+      <p>Scannera 会让一张纸走完完整的制作流程，从你在相机中框住它的那一刻，到你发出去的成品文件。下面的每一步都在你手机上的应用里完成。</p>
+      <ol class="steps">
+        <li><strong>拍摄。</strong>在相机中框住页面。有专门针对文档、协议、身份证件、驾照、护照和名片的模式，让应用大致知道要找什么形状。</li>
+        <li><strong>检测与校正。</strong>自动找到页面边框，矫正透视倾斜并去除阴影，斜着拍的页面也能方正、光线均匀。</li>
+        <li><strong>增强。</strong>在写入文件之前，用五种滤镜优化对比度和清晰度。</li>
+        <li><strong>检查与整理。</strong>批量模式会汇集你拍下的页面，最后一起查看。完成的文档放入彩色文件夹，可按名称或其中的文字搜索。</li>
+        <li><strong>编辑。</strong>对刚拍的扫描件或从其他地方导入的 PDF 添加批注、标记和签名。</li>
+        <li><strong>水印。</strong>可在文件离开应用前，在导出的内容上盖上你自己的文字。</li>
+        <li><strong>导出与分享。</strong>把页面导出为一个 PDF，或将单页作为图片分享。</li>
+      </ol>
+      <p>这些步骤都不需要联网。如果你想详细了解这在实际中意味着什么，请看<a href="/zh/offline-document-scanner-android/">离线文档扫描</a>页面。</p>
+    </div>
+    <figure class="shot">
+      <div class="phone"><img src="/assets/ui/scan.webp" alt="用 Scannera 扫描的多页咨询协议，页面清晰易读" width="731" height="1463" loading="lazy" decoding="async"></div>
+      <figcaption>经过拍摄、校正和增强后的多页协议。</figcaption>
+    </figure>
+  </section>
+
+  <section class="wrap">
+    <div class="head">
+      <div class="eyebrow">多页</div>
+      <h2>将多页扫描为一个 PDF</h2>
+    </div>
+    <div class="prose">
+      <p>现实中的大多数文档都不止一页。一份合同有八页，一沓报销收据有十几张，一章课堂笔记则是老师写了多少就有多少。</p>
+      <p>批量模式正是为此而设计。你可以在一次拍摄中连续拍下一页又一页，无需每拍一张就保存，应用会把它们归为同一份文档。拍摄结束时，把拍下的页面作为一组检查，然后整体导出为一个多页 PDF，而不是一文件夹零散的图片。</p>
+      <p>开始扫描长文档前值得了解一个限制：免费版每批扫描的页数有上限。一次性 <a href="/zh/#pricing">Pro 升级</a>可以取消这个上限。免费版和 Pro 版导出都不需要联网，页数上限是工作流程上唯一的区别。</p>
+      <p>包括 Android 内置免费扫描工具在内的分步指南，请见<a href="/blog/scan-multiple-pages-one-pdf/">如何在 Android 上将多页扫描为一个 PDF</a>（英文）。</p>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="head">
+      <div class="eyebrow">图像质量</div>
+      <h2>生成清晰易读的 PDF</h2>
+      <p>扫描件只有在对方读得清时才有用。五种滤镜，各自适合不同类型的页面。</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2.5"/><path d="m3 16 5-5 4 4 3-3 6 6"/><circle cx="9" cy="8.5" r="1.4"/></svg></div>
+        <h3>原图</h3>
+        <p>保留拍摄时的色彩。适合颜色有含义的内容：画了高亮的合同、印刷的照片、按颜色区分的表格。</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18"/><path d="M12 3a9 9 0 0 1 0 18"/></svg></div>
+        <h3>灰度</h3>
+        <p>去掉颜色但保留明暗层次。适合带照片或图表的印刷页，纯黑白会丢失细节。</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2.5"/><path d="M3 12h18"/><path d="M12 3v18"/></svg></div>
+        <h3>黑白</h3>
+        <p>把一切变成两种色调，文字对比度最高，文件也最小。最适合希望清晰无歧义的纯印刷文字。</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>魔法色彩</h3>
+        <p>把页面提亮成干净的白色背景和清晰的深色文字，就像平板扫描仪的效果。日常文件的理想默认选择。</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12Z"/></svg></div>
+        <h3>自动增强</h3>
+        <p>让应用判断页面并自动调整。扫描一沓类型混杂的文档、又不想逐页选择时，这是最快的方式。</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8V5a2 2 0 0 1 2-2h3M16 3h3a2 2 0 0 1 2 2v3M21 16v3a2 2 0 0 1-2 2h-3M8 21H5a2 2 0 0 1-2-2v-3"/><path d="M3 12h18"/></svg></div>
+        <h3>滤镜生效之前</h3>
+        <p>会先进行边缘检测、透视校正和阴影去除，因此滤镜作用在平整方正的页面上，而不是一张倾斜的照片上。</p>
+      </div>
+    </div>
+    <div class="prose" style="margin-top:34px">
+      <p>如果你真正需要的是文字本身而不是文字的图片，Scannera 的<a href="/zh/ocr-scanner-android/">设备端 OCR</a> 可以从扫描页面中提取识别出的文字，以纯文本形式交给你。</p>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="head">
+      <div class="eyebrow">PDF 编辑器</div>
+      <h2>编辑和批注 PDF</h2>
+      <p>扫描只是工作的一半，在文档上做标记是另一半。</p>
+    </div>
+    <div class="prose">
+      <p>Scannera 的编辑器既能处理你刚拍的扫描件，也能处理从其他地方导入的 PDF。完整的批注工具包括：</p>
+      <ul>
+        <li><strong>绘图。</strong>在页面任意位置自由手绘。</li>
+        <li><strong>高亮。</strong>标出重要的条款或数字。</li>
+        <li><strong>文字。</strong>直接在文档上输入。</li>
+        <li><strong>形状和箭头。</strong>框出某一部分，指向某个细节。</li>
+        <li><strong>日期。</strong>在页面上加盖日期。</li>
+        <li><strong>图片。</strong>在文档上放置图片。</li>
+        <li><strong>便签。</strong>添加评论而不遮挡下方文字。</li>
+      </ul>
+      <h3>签名</h3>
+      <p>你可以用手指手写签名、键入签名，或拍下写在白纸上的已有签名并自动去除背景。保存的签名存放在签名库中，上个月做的签名无需重画就能放到今天的合同上。</p>
+      <h3>水印</h3>
+      <p>可在导出的 PDF 和分享的图片上加盖自定义文字水印。实际用途是在发给别人之前，把文档标记为副本或机密。</p>
+    </div>
+    <div class="two-up">
+      <figure>
+        <div class="phone"><img src="/assets/ui/pdf-edit.webp" alt="Scannera PDF 编辑器，发票上显示批注工具栏、高亮和签名" width="731" height="1463" loading="lazy" decoding="async"></div>
+        <figcaption>批注工具栏、高亮和已放置的签名。</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="/assets/ui/watermark.webp" alt="Scannera 的水印设置界面，在页面上预览斜向的 CONFIDENTIAL 水印" width="731" height="1463" loading="lazy" decoding="async"></div>
+        <figcaption>在加到导出文件之前实时预览你的水印。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="head">
+      <div class="eyebrow">导入</div>
+      <h2>导入已有的 PDF 和图片</h2>
+    </div>
+    <div class="prose">
+      <p>并非每份文档都来自你的相机。很多是以邮件附件、下载文件或相册里已有的照片形式到来的。</p>
+      <p>Scannera 可以导入设备上已有的 PDF 和图片，用与新扫描件相同的编辑器添加批注、签名和水印，然后导出结果。这让它不仅是扫描应用，也是一款实用的 PDF 编辑器：通过邮件收到的合同，无需经过电脑就能签好再发回去。</p>
+      <p>导入的文档与扫描的文档放在同一个文档库中，按彩色文件夹整理，可按名称或其中的文字搜索。</p>
+    </div>
+    <figure class="shot">
+      <div class="phone"><img src="/assets/ui/organize.webp" alt="Scannera 文档库，带有工作、旅行、收据和学习等彩色文件夹" width="731" height="1463" loading="lazy" decoding="async"></div>
+      <figcaption>扫描和导入的文档共用一个文件夹库。</figcaption>
+    </figure>
+  </section>
+
+  <section class="wrap">
+    <div class="head">
+      <div class="eyebrow">无需信号</div>
+      <h2>离线工作</h2>
+    </div>
+    <div class="prose">
+      <p>上述整个 PDF 工作流程（拍摄、校正、滤镜、批注、签名、水印和导出）都在你的手机上运行，不需要互联网连接。你可以在飞行模式下做出完整的多页 PDF。</p>
+      <p>只有三个地方涉及联网：通过 Google Play 购买一次性 Pro 升级、在你开启时同步 Google 云端硬盘备份，以及发送匿名崩溃和使用诊断数据。这些都不属于制作 PDF 的过程。更多详情请见<a href="/zh/offline-document-scanner-android/">离线文档扫描</a>页面。</p>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="band">
+      <div class="head">
+        <div class="eyebrow">隐私</div>
+        <h2>保护你的文档隐私</h2>
+      </div>
+      <div class="prose">
+        <p>合同、发票和身份证件，正是你不愿意仅仅为了转成 PDF 就上传到陌生服务器的东西。在 Scannera 中，扫描、增强、编辑和 PDF 生成全部在你的设备上完成，开始使用前也无需注册账号。</p>
+        <p>唯一有意设置的例外是 Google 云端硬盘备份，它是可选的且默认关闭；开启后，你的 PDF 会保存到你自己的 Google 账号。我们也会发送匿名崩溃报告和使用分析数据，但绝不会发送你的文档。<a href="/zh/private-document-scanner/">私密文档扫描</a>页面介绍了架构，<a href="/privacy/">隐私政策</a>中有完整说明。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="head">
+      <div class="eyebrow">使用场景</div>
+      <h2>谁适合使用 PDF 扫描应用？</h2>
+      <p>任何被要求“发个 PDF 过来”、又不想去找扫描仪的人。交作业的学生、报销费用的职场人士、自己管账的小商家，以及任何想把一堆纸张整理成可搜索资料的人。</p>
+    </div>
+    <ul class="tags">
+      <li>收据</li>
+      <li>发票</li>
+      <li>合同</li>
+      <li>报告</li>
+      <li>学习笔记</li>
+      <li>商务文件</li>
+      <li>表格</li>
+      <li>证书</li>
+      <li>名片</li>
+    </ul>
+  </section>
+
+
+  <section id="faq" class="wrap">
+    <div class="head">
+      <div class="eyebrow">常见问题</div>
+      <h2>PDF 扫描问答</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>Scannera 能把文档扫描成 PDF 吗？</summary>
+        <p>能。扫描的页面会在你的设备上写成 PDF，可以一次一页，也可以是用批量模式拍摄的多页文档。你也可以把单页作为图片分享。</p>
+      </details>
+      <details>
+        <summary>可以把多页扫描成一个 PDF 吗？</summary>
+        <p>可以。批量模式让你在一次拍摄中连续拍下多页，无需每拍一张就保存，最后统一检查，再导出为一个多页 PDF。免费版每批扫描的页数有上限，一次性 Pro 升级可以取消这个上限。</p>
+      </details>
+      <details>
+        <summary>PDF 扫描不联网也能用吗？</summary>
+        <p>能。拍摄、边缘检测、透视校正、滤镜、批注、签名、水印和 PDF 导出都在你的手机上运行，无需联网。只有通过 Google Play 购买 Pro、同步你开启的 Google 云端硬盘备份，以及发送匿名诊断数据时才需要联网。</p>
+      </details>
+      <details>
+        <summary>可以在 Scannera 中编辑或批注 PDF 吗？</summary>
+        <p>可以。无论是刚拍的扫描件还是从设备导入的 PDF，你都可以绘图、高亮、添加文字、形状、箭头、日期、图片和便签，并放置签名。</p>
+      </details>
+      <details>
+        <summary>可以导入手机上已有的 PDF 吗？</summary>
+        <p>可以。已有的 PDF 和图片可以从设备导入，用与新扫描件相同的编辑器编辑，然后再次导出。导入的文件与扫描的文件放在同一个文件夹库中。</p>
+      </details>
+      <details>
+        <summary>如何让扫描件更易读？</summary>
+        <p>导出前有五种滤镜可用：原图、灰度、黑白、魔法色彩和自动增强。会先进行边缘检测、透视校正和阴影去除，因此滤镜作用在平整方正的页面上，而不是一张倾斜的照片上。</p>
+      </details>
+      <details>
+        <summary>可以给导出的 PDF 加水印吗？</summary>
+        <p>可以。自定义文字水印可加到导出的 PDF 和分享的图片上，便于在发送前把文档标记为副本或机密。</p>
+      </details>
+      <details>
+        <summary>可以在手机上签署 PDF 吗？</summary>
+        <p>可以。你可以手写签名、键入签名，或拍下写在白纸上的已有签名并自动去除背景。保存的签名存放在签名库中，可以放到任何文档上。</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="wrap final dark">
+    <h2>放入纸张，产出 PDF。</h2>
+    <p>获取 <a href="/zh/">Android 版 Scannera</a>，把一沓纸变成真正可以发送的文档。</p>
+    <div class="cta">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.craftingapps.scannera">在 Google Play 下载</a>
+      <a class="btn ghost" href="/zh/">探索 Scannera</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Crafting Apps · Scannera · Android 文档扫描应用</div>
+    <nav>
+      <a href="/zh/">首页</a>
+      <a href="/zh/#how">功能</a>
+      <a href="/zh/#pricing">价格</a>
+      <a href="/zh/compare/">对比</a>
+      <a href="/blog/">博客</a>
+      <a href="/zh/pdf-scanner-android/">PDF 扫描</a>
+      <a href="/zh/ocr-scanner-android/">OCR 扫描</a>
+      <a href="/zh/private-document-scanner/">私密扫描</a>
+      <a href="/zh/offline-document-scanner-android/">离线扫描</a>
+      <a href="/privacy/">隐私政策</a>
+      <a href="https://play.google.com/store/apps/details?id=com.craftingapps.scannera">Google Play</a>
+      <a href="https://www.youtube.com/@ScanneraApp">YouTube</a>
+      <a href="mailto:scannera.support@gmail.com">邮件支持</a>
+    </nav>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://scannera.in/zh/pdf-scanner-android/#webpage",
+      "url": "https://scannera.in/zh/pdf-scanner-android/",
+      "name": "Android PDF 扫描应用 | Scannera",
+      "description": "使用 Android 版 Scannera 将文档扫描为清晰的多页 PDF。添加批注、签名和水印，导入你自己的文件，完全离线工作。",
+      "inLanguage": "zh-Hans",
+      "isPartOf": {
+        "@id": "https://scannera.in/#website"
+      },
+      "about": {
+        "@id": "https://scannera.in/#app"
+      },
+      "primaryImageOfPage": "https://scannera.in/assets/screenshots/2_en-US_document_scanning.png",
+      "breadcrumb": {
+        "@id": "https://scannera.in/zh/pdf-scanner-android/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://scannera.in/zh/pdf-scanner-android/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Scannera",
+          "item": "https://scannera.in/zh/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Android PDF 扫描"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "SoftwareApplication",
+        "MobileApplication"
+      ],
+      "@id": "https://scannera.in/#app",
+      "name": "Scannera",
+      "applicationCategory": "ProductivityApplication",
+      "applicationSubCategory": "Document Scanner",
+      "operatingSystem": "Android 8.0 and later",
+      "url": "https://scannera.in/",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.craftingapps.scannera",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.craftingapps.scannera",
+      "image": "https://scannera.in/assets/icon.png",
+      "privacyPolicy": "https://scannera.in/privacy/",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://play.google.com/store/apps/details?id=com.craftingapps.scannera"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://scannera.in/zh/pdf-scanner-android/#faq",
+      "isPartOf": {
+        "@id": "https://scannera.in/zh/pdf-scanner-android/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Scannera 能把文档扫描成 PDF 吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "能。扫描的页面会在你的设备上写成 PDF，可以一次一页，也可以是用批量模式拍摄的多页文档。你也可以把单页作为图片分享。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以把多页扫描成一个 PDF 吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。批量模式让你在一次拍摄中连续拍下多页，无需每拍一张就保存，最后统一检查，再导出为一个多页 PDF。免费版每批扫描的页数有上限，一次性 Pro 升级可以取消这个上限。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PDF 扫描不联网也能用吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "能。拍摄、边缘检测、透视校正、滤镜、批注、签名、水印和 PDF 导出都在你的手机上运行，无需联网。只有通过 Google Play 购买 Pro、同步你开启的 Google 云端硬盘备份，以及发送匿名诊断数据时才需要联网。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以在 Scannera 中编辑或批注 PDF 吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。无论是刚拍的扫描件还是从设备导入的 PDF，你都可以绘图、高亮、添加文字、形状、箭头、日期、图片和便签，并放置签名。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以导入手机上已有的 PDF 吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。已有的 PDF 和图片可以从设备导入，用与新扫描件相同的编辑器编辑，然后再次导出。导入的文件与扫描的文件放在同一个文件夹库中。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何让扫描件更易读？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "导出前有五种滤镜可用：原图、灰度、黑白、魔法色彩和自动增强。会先进行边缘检测、透视校正和阴影去除，因此滤镜作用在平整方正的页面上，而不是一张倾斜的照片上。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以给导出的 PDF 加水印吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。自定义文字水印可加到导出的 PDF 和分享的图片上，便于在发送前把文档标记为副本或机密。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以在手机上签署 PDF 吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。你可以手写签名、键入签名，或拍下写在白纸上的已有签名并自动去除背景。保存的签名存放在签名库中，可以放到任何文档上。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>

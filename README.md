@@ -65,3 +65,26 @@ Checklist for each new post:
 5. Link the post to its landing page and 1–2 related posts; go back and add
    a link to it from older posts where it fits.
 6. After merging, ping IndexNow (command above).
+
+## Languages
+
+The home page, `/compare/` and the four landing pages are published in English
+plus Japanese, Korean, Simplified Chinese, Spanish, Italian, German and French,
+at `/ja/`, `/ko/`, `/zh/`, `/es/`, `/it/`, `/de/` and `/fr/`. The English pages
+in `docs/` stay the source; the translated copies are generated and committed.
+
+- `i18n/<lang>.json` maps each English string (as it appears in the HTML,
+  inline tags included) to its translation. `i18n/strings.json` lists every
+  string and the pages it appears on.
+- `python3 tools/i18n.py build` regenerates `docs/<lang>/`, the globe language
+  switcher in every page header (blog and privacy included), the `hreflang`
+  links and the sitemap alternates. It is safe to run repeatedly.
+- After changing English copy on a translated page, run
+  `python3 tools/i18n.py extract`, which reports the strings each language is
+  missing, add them to the `i18n/<lang>.json` files, then run `build`. A
+  missing string falls back to English rather than breaking the page.
+- Do not edit files under `docs/<lang>/` by hand; the next build overwrites them.
+- The blog and privacy policy are English only; their switcher links go to
+  each language's home page.
+- On English pages, `site.js` offers (never forces) a translation when the
+  browser prefers one of these languages, and remembers a dismissal.

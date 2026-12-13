@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Android 向けPDFスキャナー | Scannera</title>
+<meta name="description" content="Android 向け Scannera で、書類を鮮明な複数ページのPDFにスキャン。注釈、署名、透かしの追加、手持ちのファイルの取り込みも、完全オフラインで。">
+<link rel="canonical" href="https://scannera.in/ja/pdf-scanner-android/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://scannera.in/pdf-scanner-android/">
+<link rel="alternate" hreflang="ja" href="https://scannera.in/ja/pdf-scanner-android/">
+<link rel="alternate" hreflang="ko" href="https://scannera.in/ko/pdf-scanner-android/">
+<link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/pdf-scanner-android/">
+<link rel="alternate" hreflang="es" href="https://scannera.in/es/pdf-scanner-android/">
+<link rel="alternate" hreflang="it" href="https://scannera.in/it/pdf-scanner-android/">
+<link rel="alternate" hreflang="de" href="https://scannera.in/de/pdf-scanner-android/">
+<link rel="alternate" hreflang="fr" href="https://scannera.in/fr/pdf-scanner-android/">
+<link rel="alternate" hreflang="x-default" href="https://scannera.in/pdf-scanner-android/">
+<!--/hreflang-->
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#FAF6EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A1022" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/assets/icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scannera">
+<meta property="og:url" content="https://scannera.in/ja/pdf-scanner-android/">
+<meta property="og:title" content="Android 向けPDFスキャナー | Scannera">
+<meta property="og:description" content="Android 向け Scannera で、書類を鮮明な複数ページのPDFにスキャン。注釈、署名、透かし、取り込みまですべてオフラインで。">
+<meta property="og:image" content="https://scannera.in/assets/icon.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="Scannera アプリのアイコン">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Android 向けPDFスキャナー | Scannera">
+<meta name="twitter:description" content="Android 向け Scannera で、書類を鮮明な複数ページのPDFにスキャン。注釈、署名、透かし、取り込みまですべてオフラインで。">
+<meta name="twitter:image" content="https://scannera.in/assets/icon.png">
+<meta name="twitter:image:alt" content="Scannera アプリのアイコン">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<!--cjk-font--><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet"><!--/cjk-font-->
+
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/ja/"><img src="/assets/icon-64.png" alt="" width="30" height="30">Scannera</a>
+    <nav>
+      <a href="/ja/#how" class="hide-sm">機能</a>
+      <a href="/ja/#privacy" class="hide-sm">プライバシー</a>
+      <a href="/ja/#pricing" class="hide-sm">料金</a>
+      <a class="hide-sm" href="/blog/">ブログ</a>
+      <!--lang-switch--><details class="lang-switch"><summary aria-label="言語: 日本語" title="言語"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg><span class="lang-code">JA</span></summary><ul><li><a href="/pdf-scanner-android/" hreflang="en" lang="en">English</a></li><li><a href="/ja/pdf-scanner-android/" hreflang="ja" lang="ja" aria-current="true">日本語</a></li><li><a href="/ko/pdf-scanner-android/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/zh/pdf-scanner-android/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/es/pdf-scanner-android/" hreflang="es" lang="es">Español</a></li><li><a href="/it/pdf-scanner-android/" hreflang="it" lang="it">Italiano</a></li><li><a href="/de/pdf-scanner-android/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/pdf-scanner-android/" hreflang="fr" lang="fr">Français</a></li></ul></details><!--/lang-switch-->
+      <a class="btn sm" href="https://play.google.com/store/apps/details?id=com.craftingapps.scannera">アプリを入手</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <nav class="wrap crumbs" aria-label="パンくずリスト">
+    <a href="/ja/">Scannera</a><span aria-hidden="true">/</span>Android 向けPDFスキャナー
+  </nav>
+
+  <section class="hero wrap">
+    <span class="pill"><span class="dot"></span>カメラから完成したPDFまで、一気に</span>
+    <h1>Android 向け<em>PDFスキャナー</em></h1>
+    <p class="lede">Scannera はスマートフォンのカメラで、紙をきちんとしたPDFに変えます。ページを見つけ、まっすぐに直し、コントラストを高め、必要なだけのページを1つのファイルにまとめます。編集、署名、書き出しはすべて端末上で行われます。</p>
+    <div class="cta">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.craftingapps.scannera">Scannera をダウンロード</a>
+      <a class="btn ghost" href="/ja/">Scannera を見る</a>
+    </div>
+    <p class="meta">Android 8.0 以降 · 無料で使える · 買い切りの Pro アップグレード（任意）</p>
+    <div class="hero-shot">
+      <div class="phone"><img src="/assets/ui/scan.webp" alt="Scannera でスキャンした複数ページのコンサルティング契約書。くっきり読みやすいページに" width="731" height="1463" fetchpriority="high" decoding="async"></div>
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-top:24px">
+    <div class="strip">
+      <div><b>複数ページ</b><span>1つのPDFに一括スキャン</span></div>
+      <div><b>5</b><span>読みやすいページにする画像フィルター</span></div>
+      <div><b>オフライン</b><span>電波なしで撮影から書き出しまで</span></div>
+      <div><b>取り込み</b><span>端末にあるPDFを編集</span></div>
+    </div>
+  </section>
+
+
+  <section class="wrap">
+    <div class="head">
+      <div class="eyebrow">ワークフロー</div>
+      <h2>Scannera がPDFスキャナーである理由</h2>
+      <p>カメラアプリが撮るのはページの写真。PDFスキャナーが作るのは書類です。その間にあるのが、次のステップです。</p>
+    </div>
+    <div class="prose">
+      <p>Scannera は、カメラでページを捉えた瞬間から送信する完成ファイルまで、1枚の紙を一連の工程に通します。以下のステップはすべて、スマートフォン上のアプリ内で行われます。</p>
+      <ol class="steps">
+        <li><strong>撮影。</strong>カメラでページを捉えます。書類、契約書、IDカード、運転免許証、パスポート、名刺向けの専用モードがあるので、アプリはどんな形を探せばよいかをおおよそ把握しています。</li>
+        <li><strong>検出と補正。</strong>ページの輪郭を自動で見つけ、台形のゆがみを直し、影を取り除きます。斜めから撮ったページも、まっすぐで均一な明るさに仕上がります。</li>
+        <li><strong>画質補正。</strong>ファイルに書き込む前に、5つのフィルターでコントラストと読みやすさを整えます。</li>
+        <li><strong>確認と整理。</strong>一括モードでは撮影したページがまとめられ、最後に一緒に確認できます。完成した書類は色分けフォルダに入り、名前や中の文字で検索できます。</li>
+        <li><strong>編集。</strong>撮ったばかりのスキャンにも、他から取り込んだPDFにも、注釈、書き込み、署名ができます。</li>
+        <li><strong>透かし。</strong>アプリから送り出す前に、必要に応じて独自のテキストを書き出しファイルに入れられます。</li>
+        <li><strong>書き出しと共有。</strong>ページを1つのPDFとして書き出すか、1ページだけを画像として共有します。</li>
+      </ol>
+      <p>これらのステップに接続は一切不要です。実際にどういうことかは、<a href="/ja/offline-document-scanner-android/">オフライン書類スキャナー</a>のページで詳しく説明しています。</p>
+    </div>
+    <figure class="shot">
+      <div class="phone"><img src="/assets/ui/scan.webp" alt="Scannera でスキャンした複数ページのコンサルティング契約書。くっきり読みやすいページに" width="731" height="1463" loading="lazy" decoding="async"></div>
+      <figcaption>撮影、補正、画質補正を終えた複数ページの契約書。</figcaption>
+    </figure>
+  </section>
+
+  <section class="wrap">
+    <div class="head">
+      <div class="eyebrow">複数ページ</div>
+      <h2>複数ページを1つのPDFにスキャン</h2>
+    </div>
+    <div class="prose">
+      <p>実際の書類の多くは1ページではありません。契約書なら8ページ、経費のレシートなら十数枚、講義ノートなら講師が書いた分だけ。</p>
+      <p>一括モードはそのためにあります。撮影ごとに保存を挟まずに1回のセッションで次々とページを撮影でき、アプリがそれらを1つの書類としてまとめます。セッションの最後に撮ったページをまとめて確認し、バラバラの画像のフォルダではなく、1つの複数ページのPDFとして書き出せます。</p>
+      <p>長い書類を始める前に知っておきたい制限が1つあります。無料版のスキャンは、1回の一括スキャンのページ数に上限があります。買い切りの <a href="/ja/#pricing">Pro アップグレード</a>でこの上限はなくなります。無料版でも Pro でも書き出しに接続は不要で、ワークフローの違いはページ数の上限だけです。</p>
+      <p>Android に内蔵された無料スキャナーも含めた手順ガイドは、<a href="/blog/scan-multiple-pages-one-pdf/">Android で複数ページを1つのPDFにスキャンする方法</a>（英語）をご覧ください。</p>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="head">
+      <div class="eyebrow">画質</div>
+      <h2>鮮明で読みやすいPDFを作成</h2>
+      <p>スキャンは、受け取った人が読めてこそ役に立ちます。ページの種類に合わせた5つのフィルター。</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2.5"/><path d="m3 16 5-5 4 4 3-3 6 6"/><circle cx="9" cy="8.5" r="1.4"/></svg></div>
+        <h3>オリジナル</h3>
+        <p>撮影した色をそのまま残します。色に意味があるものに最適です：マーカーを引いた契約書、印刷された写真、色分けされた書式など。</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18"/><path d="M12 3a9 9 0 0 1 0 18"/></svg></div>
+        <h3>グレースケール</h3>
+        <p>色を落としつつ濃淡は残します。純粋な白黒では細部が失われる、写真や図の入った印刷物に便利です。</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2.5"/><path d="M3 12h18"/><path d="M12 3v18"/></svg></div>
+        <h3>白黒</h3>
+        <p>すべてを2階調にして文字のコントラストを最大にし、ファイルサイズも最小になります。くっきり読ませたい、シンプルな印刷文書に最適です。</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>マジックカラー</h3>
+        <p>フラットベッドスキャナーのように、背景をきれいな白に、文字をくっきり濃くします。日常の書類の定番設定におすすめです。</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12Z"/></svg></div>
+        <h3>自動補正</h3>
+        <p>アプリがページを判断して調整します。種類の混ざった書類の束をスキャンするとき、ページごとに選びたくない場合の最速の方法です。</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8V5a2 2 0 0 1 2-2h3M16 3h3a2 2 0 0 1 2 2v3M21 16v3a2 2 0 0 1-2 2h-3M8 21H5a2 2 0 0 1-2-2v-3"/><path d="M3 12h18"/></svg></div>
+        <h3>フィルターの前に</h3>
+        <p>輪郭検出、台形補正、影の除去が先に適用されるので、フィルターは斜めに撮った写真ではなく、平らでまっすぐなページに対して働きます。</p>
+      </div>
+    </div>
+    <div class="prose" style="margin-top:34px">
+      <p>必要なのが文字の画像ではなく文字そのものなら、Scannera の<a href="/ja/ocr-scanner-android/">端末上のOCR</a>がスキャンしたページから認識した文字を取り出し、プレーンテキストとして渡してくれます。</p>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="head">
+      <div class="eyebrow">PDFエディター</div>
+      <h2>PDFの編集と注釈</h2>
+      <p>スキャンは仕事の半分。書類への書き込みが残りの半分です。</p>
+    </div>
+    <div class="prose">
+      <p>Scannera のエディターは、撮ったばかりのスキャンにも、他から取り込んだPDFにも使えます。注釈機能は次のとおりです：</p>
+      <ul>
+        <li><strong>手書き。</strong>ページのどこにでもフリーハンドで書き込めます。</li>
+        <li><strong>ハイライト。</strong>大事な条項や数字に印をつけます。</li>
+        <li><strong>テキスト。</strong>書類に直接入力します。</li>
+        <li><strong>図形と矢印。</strong>部分を囲んだり、細部を指し示したりします。</li>
+        <li><strong>日付。</strong>ページに日付を入れます。</li>
+        <li><strong>画像。</strong>書類に画像を配置します。</li>
+        <li><strong>付箋。</strong>下の文字を隠さずにコメントを付けられます。</li>
+      </ul>
+      <h3>署名</h3>
+      <p>指で署名を書いたり、入力したり、白い紙に書いた署名を撮影して背景を自動で取り除いたりできます。保存した署名はライブラリに保管されるので、先月作った署名を書き直すことなく今日の契約書に配置できます。</p>
+      <h3>透かし</h3>
+      <p>書き出すPDFや共有する画像に、カスタムテキストの透かしを入れられます。誰かに送る前に、書類を「コピー」や「社外秘」として示すのに便利です。</p>
+    </div>
+    <div class="two-up">
+      <figure>
+        <div class="phone"><img src="/assets/ui/pdf-edit.webp" alt="請求書に注釈ツールバー、ハイライト、署名を表示した Scannera のPDFエディター" width="731" height="1463" loading="lazy" decoding="async"></div>
+        <figcaption>注釈ツールバー、ハイライト、配置した署名。</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="/assets/ui/watermark.webp" alt="ページに斜めの CONFIDENTIAL 透かしをプレビューする Scannera の透かし設定画面" width="731" height="1463" loading="lazy" decoding="async"></div>
+        <figcaption>書き出しに入れる前に、透かしをライブプレビューで確認。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="head">
+      <div class="eyebrow">取り込み</div>
+      <h2>既存のPDFや画像を取り込む</h2>
+    </div>
+    <div class="prose">
+      <p>すべての書類がカメラから始まるわけではありません。メールの添付ファイルやダウンロード、ギャラリーにある写真として届くものもたくさんあります。</p>
+      <p>Scannera は端末にある既存のPDFや画像を取り込み、新しいスキャンと同じエディターで注釈、署名、透かしを加えて、結果を書き出せます。スキャナーとしてだけでなく、シンプルなPDFエディターとしても便利です。メールで届いた契約書も、パソコンを経由せずに署名して送り返せます。</p>
+      <p>取り込んだ書類はスキャンした書類と同じライブラリに入り、色分けフォルダで整理され、名前や中の文字で検索できます。</p>
+    </div>
+    <figure class="shot">
+      <div class="phone"><img src="/assets/ui/organize.webp" alt="仕事、旅行、レシート、勉強の色分けフォルダが並ぶ Scannera の書類ライブラリ" width="731" height="1463" loading="lazy" decoding="async"></div>
+      <figcaption>スキャンした書類も取り込んだ書類も、1つのフォルダライブラリに。</figcaption>
+    </figure>
+  </section>
+
+  <section class="wrap">
+    <div class="head">
+      <div class="eyebrow">電波は不要</div>
+      <h2>オフラインで作業</h2>
+    </div>
+    <div class="prose">
+      <p>上記のPDFワークフロー全体（撮影、補正、フィルター、注釈、署名、透かし、書き出し）はスマートフォン上で動き、インターネット接続は不要です。完成した複数ページのPDFを機内モードで作れます。</p>
+      <p>接続が関わるのは3つだけです：Google Play での買い切り Pro アップグレードの購入、オンにした場合の Google ドライブ バックアップの同期、匿名のクラッシュ・利用状況診断データの送信。どれもPDF作成の一部ではありません。詳しくは<a href="/ja/offline-document-scanner-android/">オフライン書類スキャナー</a>のページをご覧ください。</p>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="band">
+      <div class="head">
+        <div class="eyebrow">プライバシー</div>
+        <h2>書類をプライベートに保つ</h2>
+      </div>
+      <div class="prose">
+        <p>契約書、請求書、身分証明書は、PDFにするためだけに見知らぬサーバーへアップロードしたくないものです。Scannera では、スキャン、画質補正、編集、PDF生成がすべて端末上で行われ、始める前に作るアカウントもありません。</p>
+        <p>唯一の意図的な例外は Google ドライブ バックアップで、任意かつ初期設定ではオフです。オンにすると、PDFはご自身の Google アカウントに保存されます。匿名のクラッシュレポートと利用状況の分析データも送信されますが、書類が送られることはありません。仕組みは<a href="/ja/private-document-scanner/">プライベート書類スキャナー</a>のページで、詳細は<a href="/privacy/">プライバシーポリシー</a>で説明しています。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="head">
+      <div class="eyebrow">活用例</div>
+      <h2>PDFスキャナーは誰のため？</h2>
+      <p>「PDFで送って」と頼まれて、スキャナーを探したくなかったすべての人へ。課題を提出する学生、経費を精算する社会人、自分で記録を管理する小規模事業者、そして紙の山を検索できる形に片付けたいすべての人に。</p>
+    </div>
+    <ul class="tags">
+      <li>レシート</li>
+      <li>請求書</li>
+      <li>契約書</li>
+      <li>レポート</li>
+      <li>学習ノート</li>
+      <li>ビジネス文書</li>
+      <li>申込書・書式</li>
+      <li>証明書</li>
+      <li>名刺</li>
+    </ul>
+  </section>
+
+
+  <section id="faq" class="wrap">
+    <div class="head">
+      <div class="eyebrow">よくある質問</div>
+      <h2>PDFスキャンのよくある質問</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>Scannera で書類をPDFにスキャンできますか？</summary>
+        <p>はい。スキャンしたページは端末上でPDFとして書き出されます。1ページずつでも、一括モードで撮影した複数ページの書類でも可能です。1ページだけを画像として共有することもできます。</p>
+      </details>
+      <details>
+        <summary>複数のページを1つのPDFにスキャンできますか？</summary>
+        <p>はい。一括モードでは、撮影ごとに保存を挟まずに1回のセッションで次々とページを撮影し、最後にまとめて確認して、1つの複数ページのPDFとして書き出せます。無料版のスキャンは1回の一括スキャンのページ数に上限があり、買い切りの Pro アップグレードでなくなります。</p>
+      </details>
+      <details>
+        <summary>PDFスキャナーはインターネットなしで使えますか？</summary>
+        <p>はい。撮影、輪郭検出、台形補正、フィルター、注釈、署名、透かし、PDFの書き出しはすべてスマートフォン上で、接続なしで動きます。接続が必要なのは、Google Play での Pro の購入、有効にした場合の Google ドライブ バックアップの同期、匿名の診断データの送信だけです。</p>
+      </details>
+      <details>
+        <summary>Scannera でPDFを編集したり注釈を付けたりできますか？</summary>
+        <p>はい。撮ったばかりのスキャンにも、端末から取り込んだPDFにも、手書き、ハイライト、テキスト、図形、矢印、日付、画像、付箋の追加や署名の配置ができます。</p>
+      </details>
+      <details>
+        <summary>スマートフォンにすでにあるPDFを取り込めますか？</summary>
+        <p>はい。既存のPDFや画像を端末から取り込み、新しいスキャンと同じエディターで編集して、再度書き出せます。取り込んだファイルは、スキャンしたものと同じフォルダライブラリに入ります。</p>
+      </details>
+      <details>
+        <summary>スキャンを読みやすくするには？</summary>
+        <p>書き出し前に5つのフィルターが使えます：オリジナル、グレースケール、白黒、マジックカラー、自動補正。輪郭検出、台形補正、影の除去が先に適用されるので、フィルターは斜めの写真ではなく、平らでまっすぐなページに対して働きます。</p>
+      </details>
+      <details>
+        <summary>書き出したPDFに透かしを入れられますか？</summary>
+        <p>はい。書き出すPDFや共有する画像にカスタムテキストの透かしを入れられます。送る前に書類を「コピー」や「社外秘」として示すのに便利です。</p>
+      </details>
+      <details>
+        <summary>スマートフォンでPDFに署名できますか？</summary>
+        <p>はい。署名を手書きしたり、入力したり、白い紙に書いた既存の署名を撮影して背景を自動で取り除いたりできます。保存した署名はライブラリに保管され、どの書類にも配置できます。</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="wrap final dark">
+    <h2>紙を入れれば、PDFが完成。</h2>
+    <p><a href="/ja/">Android 版 Scannera</a> を入手して、紙の束を、実際に送れる書類に変えましょう。</p>
+    <div class="cta">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.craftingapps.scannera">Google Play でダウンロード</a>
+      <a class="btn ghost" href="/ja/">Scannera を見る</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Crafting Apps · Scannera · Android 向け書類スキャナー</div>
+    <nav>
+      <a href="/ja/">ホーム</a>
+      <a href="/ja/#how">機能</a>
+      <a href="/ja/#pricing">料金</a>
+      <a href="/ja/compare/">比較</a>
+      <a href="/blog/">ブログ</a>
+      <a href="/ja/pdf-scanner-android/">PDFスキャナー</a>
+      <a href="/ja/ocr-scanner-android/">OCRスキャナー</a>
+      <a href="/ja/private-document-scanner/">プライベートスキャナー</a>
+      <a href="/ja/offline-document-scanner-android/">オフラインスキャン</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="https://play.google.com/store/apps/details?id=com.craftingapps.scannera">Google Play</a>
+      <a href="https://www.youtube.com/@ScanneraApp">YouTube</a>
+      <a href="mailto:scannera.support@gmail.com">メールでサポート</a>
+    </nav>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://scannera.in/ja/pdf-scanner-android/#webpage",
+      "url": "https://scannera.in/ja/pdf-scanner-android/",
+      "name": "Android 向けPDFスキャナー | Scannera",
+      "description": "Android 向け Scannera で、書類を鮮明な複数ページのPDFにスキャン。注釈、署名、透かしの追加、手持ちのファイルの取り込みも、完全オフラインで。",
+      "inLanguage": "ja",
+      "isPartOf": {
+        "@id": "https://scannera.in/#website"
+      },
+      "about": {
+        "@id": "https://scannera.in/#app"
+      },
+      "primaryImageOfPage": "https://scannera.in/assets/screenshots/2_en-US_document_scanning.png",
+      "breadcrumb": {
+        "@id": "https://scannera.in/ja/pdf-scanner-android/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://scannera.in/ja/pdf-scanner-android/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Scannera",
+          "item": "https://scannera.in/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Android 向けPDFスキャナー"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "SoftwareApplication",
+        "MobileApplication"
+      ],
+      "@id": "https://scannera.in/#app",
+      "name": "Scannera",
+      "applicationCategory": "ProductivityApplication",
+      "applicationSubCategory": "Document Scanner",
+      "operatingSystem": "Android 8.0 and later",
+      "url": "https://scannera.in/",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.craftingapps.scannera",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.craftingapps.scannera",
+      "image": "https://scannera.in/assets/icon.png",
+      "privacyPolicy": "https://scannera.in/privacy/",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://play.google.com/store/apps/details?id=com.craftingapps.scannera"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://scannera.in/ja/pdf-scanner-android/#faq",
+      "isPartOf": {
+        "@id": "https://scannera.in/ja/pdf-scanner-android/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Scannera で書類をPDFにスキャンできますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。スキャンしたページは端末上でPDFとして書き出されます。1ページずつでも、一括モードで撮影した複数ページの書類でも可能です。1ページだけを画像として共有することもできます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "複数のページを1つのPDFにスキャンできますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。一括モードでは、撮影ごとに保存を挟まずに1回のセッションで次々とページを撮影し、最後にまとめて確認して、1つの複数ページのPDFとして書き出せます。無料版のスキャンは1回の一括スキャンのページ数に上限があり、買い切りの Pro アップグレードでなくなります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "PDFスキャナーはインターネットなしで使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。撮影、輪郭検出、台形補正、フィルター、注釈、署名、透かし、PDFの書き出しはすべてスマートフォン上で、接続なしで動きます。接続が必要なのは、Google Play での Pro の購入、有効にした場合の Google ドライブ バックアップの同期、匿名の診断データの送信だけです。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Scannera でPDFを編集したり注釈を付けたりできますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。撮ったばかりのスキャンにも、端末から取り込んだPDFにも、手書き、ハイライト、テキスト、図形、矢印、日付、画像、付箋の追加や署名の配置ができます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "スマートフォンにすでにあるPDFを取り込めますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。既存のPDFや画像を端末から取り込み、新しいスキャンと同じエディターで編集して、再度書き出せます。取り込んだファイルは、スキャンしたものと同じフォルダライブラリに入ります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "スキャンを読みやすくするには？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "書き出し前に5つのフィルターが使えます：オリジナル、グレースケール、白黒、マジックカラー、自動補正。輪郭検出、台形補正、影の除去が先に適用されるので、フィルターは斜めの写真ではなく、平らでまっすぐなページに対して働きます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "書き出したPDFに透かしを入れられますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。書き出すPDFや共有する画像にカスタムテキストの透かしを入れられます。送る前に書類を「コピー」や「社外秘」として示すのに便利です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "スマートフォンでPDFに署名できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。署名を手書きしたり、入力したり、白い紙に書いた既存の署名を撮影して背景を自動で取り除いたりできます。保存した署名はライブラリに保管され、どの書類にも配置できます。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>

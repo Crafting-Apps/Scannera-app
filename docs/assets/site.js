@@ -171,3 +171,74 @@
     }
   }
 })();
+
+// ---------- language switcher and suggestion ----------
+// The switcher is a <details> menu written by tools/i18n.py, so it already
+// works without script. This closes it on an outside click or Escape,
+// remembers a deliberate choice, and on English pages offers (never forces)
+// the visitor's browser language when a translation exists.
+(function () {
+  var store = {
+    get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  };
+  var switcher = document.querySelector('.lang-switch');
+  if (switcher) {
+    document.addEventListener('click', function (e) {
+      if (switcher.open && !switcher.contains(e.target)) switcher.open = false;
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && switcher.open) {
+        switcher.open = false;
+        switcher.querySelector('summary').focus();
+      }
+    });
+    switcher.addEventListener('click', function (e) {
+      var link = e.target.closest('a[hreflang]');
+      if (link) store.set('scannera-lang', link.getAttribute('hreflang'));
+    });
+  }
+
+  var lang = document.documentElement.lang;
+  var menuLabel = { ja: 'メニュー', ko: '메뉴', 'zh-Hans': '菜单', es: 'Menú', it: 'Menu', de: 'Menü', fr: 'Menu' };
+  var menuBtn = document.querySelector('.menu-btn');
+  if (menuBtn && menuLabel[lang]) menuBtn.setAttribute('aria-label', menuLabel[lang]);
+
+  if (lang !== 'en' || store.get('scannera-lang') || !switcher) return;
+  var offers = {
+    ja: ['このページは日本語でもご覧いただけます。', '日本語で見る'],
+    ko: ['이 페이지는 한국어로도 볼 수 있습니다.', '한국어로 보기'],
+    'zh-Hans': ['本页面提供简体中文版本。', '查看中文版'],
+    es: ['Esta página también está disponible en español.', 'Ver en español'],
+    it: ['Questa pagina è disponibile anche in italiano.', 'Leggi in italiano'],
+    de: ['Diese Seite gibt es auch auf Deutsch.', 'Auf Deutsch lesen'],
+    fr: ['Cette page est aussi disponible en français.', 'Lire en français']
+  };
+  var prefs = navigator.languages || [navigator.language || ''];
+  var pick = null;
+  for (var i = 0; i < prefs.length && !pick; i++) {
+    var p = String(prefs[i]).toLowerCase();
+    if (p.indexOf('en') === 0) return;
+    if (p.indexOf('zh') === 0) { if (!/hant|tw|hk|mo/.test(p)) pick = 'zh-Hans'; continue; }
+    p = p.split('-')[0];
+    if (offers[p]) pick = p;
+  }
+  if (!pick) return;
+  var target = switcher.querySelector('a[hreflang="' + pick + '"]');
+  if (!target) return;
+  var bar = document.createElement('div');
+  bar.className = 'lang-suggest';
+  bar.lang = pick;
+  bar.innerHTML = '<span></span><a></a><button type="button" aria-label="×">×</button>';
+  bar.querySelector('span').textContent = offers[pick][0];
+  var a = bar.querySelector('a');
+  a.textContent = offers[pick][1];
+  a.href = target.getAttribute('href');
+  a.addEventListener('click', function () { store.set('scannera-lang', pick); });
+  bar.querySelector('button').addEventListener('click', function () {
+    store.set('scannera-lang', 'en');
+    bar.remove();
+  });
+  var header = document.querySelector('.nav');
+  header.parentNode.insertBefore(bar, header.nextSibling);
+})();

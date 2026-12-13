@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Scannera – Escáner de PDF, OCR y QR</title>
+<meta name="description" content="Scannera es un escáner para Android centrado en la privacidad, para documentos, PDF, OCR y códigos QR. Escanea, edita, firma y exporta documentos con un procesamiento rápido en el propio dispositivo.">
+<link rel="canonical" href="https://scannera.in/es/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://scannera.in/">
+<link rel="alternate" hreflang="ja" href="https://scannera.in/ja/">
+<link rel="alternate" hreflang="ko" href="https://scannera.in/ko/">
+<link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/">
+<link rel="alternate" hreflang="es" href="https://scannera.in/es/">
+<link rel="alternate" hreflang="it" href="https://scannera.in/it/">
+<link rel="alternate" hreflang="de" href="https://scannera.in/de/">
+<link rel="alternate" hreflang="fr" href="https://scannera.in/fr/">
+<link rel="alternate" hreflang="x-default" href="https://scannera.in/">
+<!--/hreflang-->
+<meta name="theme-color" content="#FAF6EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A1022" media="(prefers-color-scheme: dark)">
+<meta name="google-site-verification" content="o-87PIvGv6r7v6-0zljgbMVARM9seMZqJaLTDpnr6qA" />
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://scannera.in/es/">
+<meta property="og:title" content="Scannera – Escáner de PDF, OCR y QR">
+<meta property="og:description" content="Escanea documentos, crea PDF, extrae texto con OCR en el dispositivo, anota y firma PDF, lee y genera códigos QR y haz copias de seguridad en tu propio Google Drive.">
+<meta property="og:image" content="https://scannera.in/assets/icon.png">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Scannera – Escáner de PDF, OCR y QR">
+<meta name="twitter:description" content="Escanea documentos, crea PDF, extrae texto con OCR en el dispositivo, anota y firma PDF, lee y genera códigos QR y haz copias de seguridad en tu propio Google Drive.">
+<meta name="twitter:image" content="https://scannera.in/assets/icon.png">
+
+<link rel="icon" href="/assets/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="/assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="/assets/site.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://scannera.in/#org",
+      "name": "Crafting Apps",
+      "url": "https://scannera.in/",
+      "logo": "https://scannera.in/assets/icon.png",
+      "sameAs": [
+        "https://www.youtube.com/@ScanneraApp"
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "scannera.support@gmail.com"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://scannera.in/#website",
+      "url": "https://scannera.in/",
+      "name": "Scannera",
+      "inLanguage": "es",
+      "publisher": {
+        "@id": "https://scannera.in/#org"
+      }
+    },
+    {
+      "@type": [
+        "SoftwareApplication",
+        "MobileApplication"
+      ],
+      "@id": "https://scannera.in/#app",
+      "name": "Scannera",
+      "alternateName": "Scannera: escáner de PDF y OCR",
+      "slogan": "Escanea mejor. Mantén tu privacidad.",
+      "description": "Scannera es un escáner de documentos y creador de PDF privado y sin conexión para Android. Escanea documentos de una o varias páginas a PDF, extrae texto con OCR en el dispositivo en idiomas de escritura latina, hindi, maratí, chino, japonés y coreano, anota, rellena y firma PDF, lee y genera códigos QR y de barras, aplica marcas de agua personalizadas, organiza los documentos en carpetas con búsqueda de texto completo y, si quieres, hace copias de seguridad en tu propio Google Drive. El escaneo, la edición y el reconocimiento de texto se ejecutan en el dispositivo.",
+      "applicationCategory": "ProductivityApplication",
+      "applicationSubCategory": "Document Scanner",
+      "operatingSystem": "Android 8.0 and later",
+      "softwareVersion": "1.0.4",
+      "url": "https://scannera.in/",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.craftingapps.scannera",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.craftingapps.scannera",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://scannera.in/assets/icon.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Icono de la app Scannera"
+      },
+      "sameAs": [
+        "https://play.google.com/store/apps/details?id=com.craftingapps.scannera"
+      ],
+      "screenshot": [
+        "https://scannera.in/assets/screenshots/1_en-US_hero.png",
+        "https://scannera.in/assets/screenshots/2_en-US_document_scanning.png",
+        "https://scannera.in/assets/screenshots/3_en-US_auto_crop.png",
+        "https://scannera.in/assets/screenshots/4_en-US_ocr.png",
+        "https://scannera.in/assets/screenshots/5_en-US_document_management.png",
+        "https://scannera.in/assets/screenshots/6_en-US_sign_annotate.png",
+        "https://scannera.in/assets/screenshots/7_en-US_qr_barcode.png",
+        "https://scannera.in/assets/screenshots/8_en-US_privacy.png"
+      ],
+      "publisher": {
+        "@id": "https://scannera.in/#org"
+      },
+      "privacyPolicy": "https://scannera.in/privacy/",
+      "isAccessibleForFree": true,
+      "featureList": [
+        "Escaneo de documentos con detección automática de bordes y corrección de perspectiva",
+        "Modos de captura para documentos, contratos, documentos de identidad, permisos de conducir, pasaportes y tarjetas de visita",
+        "Escaneo por lotes de varias páginas",
+        "Creación y exportación de PDF",
+        "Filtros de imagen: Original, Escala de grises, Blanco y negro, Color mágico, Mejora automática",
+        "Extracción de texto con OCR en el dispositivo",
+        "Anotación de PDF: dibujo, resaltado, texto, formas, flechas, fechas y notas",
+        "Relleno de formularios PDF",
+        "Firmas electrónicas: dibujadas, escritas o importadas",
+        "Escaneo de códigos QR y códigos de barras",
+        "Generación de códigos QR para enlaces y texto",
+        "Marcas de agua de texto personalizadas al exportar",
+        "Importación de PDF e imágenes existentes",
+        "Organización de documentos en carpetas con búsqueda de texto completo",
+        "Copia de seguridad opcional en Google Drive, en tu propia cuenta",
+        "Bloqueo de la app con el bloqueo de pantalla del dispositivo",
+        "Funciona sin conexión"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Scannera",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://play.google.com/store/apps/details?id=com.craftingapps.scannera"
+        },
+        {
+          "@type": "Offer",
+          "name": "Scannera Pro, pago único",
+          "price": "9.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://play.google.com/store/apps/details?id=com.craftingapps.scannera"
+        }
+      ],
+      "softwareHelp": {
+        "@type": "CreativeWork",
+        "url": "https://scannera.in/es/#faq"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://scannera.in/es/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Se suben mis escaneos a algún sitio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. El escaneo, la edición, los filtros, el reconocimiento de texto y la exportación a PDF se hacen en tu dispositivo. La única excepción es la copia de seguridad en Google Drive, que está desactivada de forma predeterminada y va a tu propia cuenta. Se envían informes de errores anónimos y estadísticas de uso, nunca tus documentos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Scannera funciona sin conexión?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, incluso en modo avión. Solo necesitas conexión para comprar Pro o sincronizar las copias de seguridad de Drive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué idiomas lee el OCR?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Idiomas de escritura latina, además de hindi y maratí, chino, japonés y coreano. Elige la escritura en Ajustes, en Reconocimiento de texto: latina (la predeterminada), devanagari para hindi y maratí, chino, japonés o coreano. La precisión depende de lo nítido que sea el escaneo, así que revisa todo lo importante."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo buscar el texto dentro de mis escaneos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. La búsqueda abarca el texto reconocido, además de los nombres de documentos y carpetas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo firmar documentos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Dibuja una firma, escríbela o fotografía una hecha en papel blanco y elimina el fondo. Las firmas guardadas se pueden colocar en cualquier documento. Firmar es una función Pro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesito una cuenta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Sin registro, sin correo electrónico, sin perfil. Solo necesitas iniciar sesión con Google si activas la copia de seguridad en Drive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hay suscripción?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Scannera es gratis y Pro es una única compra de US$9.99 con acceso de por vida, que puedes restaurar en cualquier dispositivo con la misma cuenta de Google Play."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué puedo escanear?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Contratos, recibos, facturas, pizarras, apuntes de clase, tarjetas de visita, garantías y documentos de identidad, con modos de captura específicos para cada uno."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/es/"><img src="/assets/icon-64.png" alt="" width="30" height="30">Scannera</a>
+    <nav>
+      <a class="hide-sm" href="#how">Funciones</a>
+      <a class="hide-sm" href="#privacy">Privacidad</a>
+      <a class="hide-sm" href="/es/compare/">Comparar</a>
+      <a class="hide-sm" href="#pricing">Precios</a>
+      <a class="hide-sm" href="/blog/">Blog</a>
+      <!--lang-switch--><details class="lang-switch"><summary aria-label="Idioma: Español" title="Idioma"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg><span class="lang-code">ES</span></summary><ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/zh/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/es/" hreflang="es" lang="es" aria-current="true">Español</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li></ul></details><!--/lang-switch-->
+      <a class="btn sm" href="https://play.google.com/store/apps/details?id=com.craftingapps.scannera">Descargar la app</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero. Short emotional headline, keywords moved into the subhead. -->
+  <section class="hero wrap">
+    <span class="pill"><span class="dot"></span>Sin cuenta. Sin subidas. Sin trampa.</span>
+    <h1>Tus papeles <em>siguen siendo tuyos</em>.</h1>
+    <p class="lede">Scannera es un escáner de documentos y creador de PDF privado y sin conexión para Android. Escanea a PDF, extrae texto con OCR, firma, añade marcas de agua y comparte, todo en tu dispositivo.</p>
+    <div class="cta">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.craftingapps.scannera">Descargar en Google Play</a>
+      <a class="btn ghost" href="#how">Ver cómo funciona</a>
+    </div>
+    <p class="meta">Android 8.0 o posterior · Gratis · Mejora Pro opcional de pago único</p>
+    <div class="hero-shot">
+      <div class="phone"><img src="/assets/ui/privacy.webp" alt="La pantalla de bienvenida de Scannera que explica el procesamiento en el dispositivo" width="731" height="1463" fetchpriority="high"></div>
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-top:34px">
+    <div class="strip">
+      <div><b>100%</b><span>Procesamiento en el dispositivo</span></div>
+      <div><b>Sin conexión</b><span>Funciona sin cobertura</span></div>
+      <div><b>0</b><span>Cuentas necesarias</span></div>
+      <div><b>Pago único</b><span>Compra de Pro, nunca una suscripción</span></div>
+    </div>
+  </section>
+
+  <!-- Three pillars. Eleven features collapsed into one idea per scroll,
+       with the detail kept behind expanders rather than deleted. -->
+  <section id="how" class="wrap">
+    <div class="head">
+      <span class="eyebrow">Cómo funciona</span>
+      <h2>Entra papel. Sale un PDF terminado.</h2>
+      <p>Tres pasos, y todos se ejecutan en tu móvil.</p>
+    </div>
+
+    <!-- On wide screens with script, the phone below pins in place and its
+         screen changes as each step scrolls past; the per-step screenshots
+         are then hidden. Phones and no-script keep one image per step. -->
+    <div class="tour">
+    <div class="tour-phone" aria-hidden="true">
+      <div class="phone">
+        <img src="/assets/ui/scan.webp" alt="Scannera escaneando un contrato de varias páginas" width="731" height="1463" loading="lazy" decoding="async">
+        <img src="/assets/ui/ocr.webp" alt="Scannera reconociendo el texto de una factura escaneada" width="731" height="1463" loading="lazy" decoding="async">
+        <img src="/assets/ui/pdf-edit.webp" alt="El editor de PDF de Scannera con un resaltado y una firma" width="731" height="1463" loading="lazy" decoding="async">
+      </div>
+      <div class="tour-dots"><span></span><span></span><span></span></div>
+    </div>
+
+    <div class="pillar">
+      <div class="pillar-copy">
+        <span class="fig">Fig 01 · Captura</span>
+        <h3>Apunta la cámara. Scannera hace el resto.</h3>
+        <p>Encuentra los bordes de la página, endereza el ángulo desde el que realmente la fotografiaste y elimina la sombra de tu mano. Sigue fotografiando y cada página se añade al mismo documento.</p>
+        <div class="sublist">
+          <details>
+            <summary>Detección de bordes y corrección de perspectiva</summary>
+            <p>Los bordes de la página se detectan al instante y se corrige la inclinación, así que una foto tomada en ángulo sale recta. Puedes ajustar el recorte a mano siempre que la detección automática no sea lo que querías.</p>
+          </details>
+          <details>
+            <summary>Eliminación de sombras y mejora de imagen</summary>
+            <p>Se eliminan la luz irregular y las sombras de la mano. Cinco filtros mejoran el contraste y la legibilidad: Original, Escala de grises, B/N, Color mágico y Mejora automática.</p>
+          </details>
+          <details>
+            <summary>Escaneo por lotes de varias páginas</summary>
+            <p>Captura una página tras otra en una sola sesión, revísalas juntas al final y exporta todo como un único PDF. Las páginas por escaneo están limitadas en la versión gratuita y son ilimitadas en Pro.</p>
+          </details>
+          <details>
+            <summary>Modos de captura específicos</summary>
+            <p>Modos para documentos, contratos, documentos de identidad, permisos de conducir, pasaportes y tarjetas de visita, para que el recorte y la mejora se adapten a lo que estás escaneando.</p>
+          </details>
+        </div>
+      </div>
+      <div class="pillar-art">
+        <div class="phone"><img src="/assets/ui/scan.webp" alt="Un contrato de varias páginas escaneado con Scannera" width="731" height="1463" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+
+    <div class="pillar flip">
+      <div class="pillar-copy">
+        <span class="fig">Fig 02 · Lectura</span>
+        <h3>Tu escaneo se convierte en texto útil.</h3>
+        <p>El OCR en el dispositivo lee la página y la devuelve como texto seleccionable que puedes copiar, compartir y buscar. El modelo de reconocimiento viene dentro de la app, así que la página nunca sale a ningún sitio para ser leída.</p>
+        <div class="sublist">
+          <details>
+            <summary>Seis escrituras, reconocidas sin conexión</summary>
+            <p>Idiomas de escritura latina junto con hindi y maratí, chino, japonés y coreano. No es un motor universal para todos los idiomas, y los resultados dependen de lo nítido que sea el escaneo.</p>
+          </details>
+          <details>
+            <summary>Busca las palabras dentro de tus documentos</summary>
+            <p>La búsqueda de texto completo abarca el texto reconocido en tus escaneos, no solo los nombres de archivos y carpetas, así que puedes encontrar una página por algo que esté escrito en ella.</p>
+          </details>
+          <details>
+            <summary>Copiar, pegar, compartir</summary>
+            <p>El texto reconocido se devuelve como texto sin formato, listo para un correo, una nota o un mensaje. La página escaneada no se modifica, así que conservas el PDF además de las palabras.</p>
+          </details>
+        </div>
+      </div>
+      <div class="pillar-art">
+        <div class="phone"><img src="/assets/ui/ocr.webp" alt="Scannera reconociendo el texto de una factura escaneada, listo para copiar" width="731" height="1463" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+
+    <div class="pillar">
+      <div class="pillar-copy">
+        <span class="fig">Fig 03 · Acabado</span>
+        <h3>Fírmalo, séllalo, envíalo.</h3>
+        <p>Marca la página, coloca tu firma, añade una marca de agua y exporta. Importa los PDF que ya tienes y edítalos de la misma forma. Toda la edición se hace en local.</p>
+        <div class="sublist">
+          <details>
+            <summary>Anotar y rellenar</summary>
+            <p>Dibuja, resalta, añade texto, formas, flechas, fechas, imágenes y notas adhesivas directamente en la página, y rellena formularios PDF.</p>
+          </details>
+          <details>
+            <summary>Firmas</summary>
+            <p>Dibuja una firma, escríbela o fotografía una hecha en papel blanco y elimina el fondo. Las firmas guardadas se conservan en una biblioteca y se pueden colocar en cualquier documento.</p>
+          </details>
+          <details>
+            <summary>Marcas de agua personalizadas</summary>
+            <p>Estampa tu propio texto en los PDF exportados y en las imágenes compartidas antes de que salgan de tu móvil. Reutiliza las que usas a menudo.</p>
+          </details>
+          <details>
+            <summary>Importar y exportar</summary>
+            <p>Trae PDF e imágenes existentes, vuelve a exportarlos después de editarlos o comparte una sola página como imagen.</p>
+          </details>
+        </div>
+      </div>
+      <div class="pillar-art">
+        <div class="phone"><img src="/assets/ui/pdf-edit.webp" alt="Anotando y firmando una factura en Scannera" width="731" height="1463" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- Every screen, swipeable. Native scroll-snap, so it works by touch,
+       trackpad and keyboard with or without script; the arrows are extra. -->
+  <section class="gallery-section" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Un vistazo</span>
+        <h2 id="gallery-title">Cada pantalla, de cerca.</h2>
+        <p>Desliza para ver la app tal y como es hoy.</p>
+      </div>
+    </div>
+    <div class="gallery" tabindex="0" aria-label="Pantallas de Scannera">
+      <figure><div class="phone"><img src="/assets/ui/privacy.webp" alt="Pantalla de bienvenida que explica que los documentos se procesan y guardan en el dispositivo" width="731" height="1463" loading="lazy" decoding="async"></div><figcaption>Privada desde la primera pantalla</figcaption></figure>
+      <figure><div class="phone"><img src="/assets/ui/scan.webp" alt="Un contrato de varias páginas escaneado con Scannera" width="731" height="1463" loading="lazy" decoding="async"></div><figcaption>Escaneos de varias páginas</figcaption></figure>
+      <figure><div class="phone"><img src="/assets/ui/ocr.webp" alt="Texto reconocido seleccionado en una factura escaneada, con la opción Copiar" width="731" height="1463" loading="lazy" decoding="async"></div><figcaption>Copia texto de cualquier página</figcaption></figure>
+      <figure><div class="phone"><img src="/assets/ui/pdf-edit.webp" alt="El editor de PDF con la barra de anotación, un resaltado y una firma" width="731" height="1463" loading="lazy" decoding="async"></div><figcaption>Anota y firma</figcaption></figure>
+      <figure><div class="phone"><img src="/assets/ui/organize.webp" alt="La biblioteca de documentos con carpetas de colores: Trabajo, Viajes, Recibos y Estudios" width="731" height="1463" loading="lazy" decoding="async"></div><figcaption>Carpetas de colores</figcaption></figure>
+      <figure><div class="phone"><img src="/assets/ui/watermark.webp" alt="La pantalla de marca de agua con una vista previa de una marca diagonal CONFIDENTIAL" width="731" height="1463" loading="lazy" decoding="async"></div><figcaption>Tu propia marca de agua</figcaption></figure>
+      <figure><div class="phone"><img src="/assets/ui/backup.webp" alt="Ajustes de copia de seguridad en Google Drive con interruptores de copia automática, solo Wi-Fi y notificaciones" width="731" height="1463" loading="lazy" decoding="async"></div><figcaption>Copia de seguridad en tu propio Drive</figcaption></figure>
+    </div>
+    <div class="wrap gallery-nav" hidden>
+      <button type="button" class="gallery-btn" data-dir="-1" aria-label="Pantallas anteriores"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+      <button type="button" class="gallery-btn" data-dir="1" aria-label="Pantallas siguientes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+    </div>
+  </section>
+
+  <!-- The rest of the surface area, kept short so it does not compete. -->
+  <section class="wrap" style="padding-top:0">
+    <div class="head">
+      <span class="eyebrow">También incluye</span>
+      <h2>Qué más hace Scannera</h2>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3v3h-3zM19 19h2v2h-2z"/></svg></div>
+        <h3>Herramientas de QR y códigos de barras</h3>
+        <p>Reconocimiento en el dispositivo de todos los formatos estándar de QR y códigos de barras, además de un generador para enlaces y texto.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5A1.5 1.5 0 0 1 4.5 6h4L10 8h9.5A1.5 1.5 0 0 1 21 9.5v8A1.5 1.5 0 0 1 19.5 19h-15A1.5 1.5 0 0 1 3 17.5Z"/></svg></div>
+        <h3>Carpetas y búsqueda de texto completo</h3>
+        <p>Carpetas de colores, miniaturas reales de las páginas con su fecha y una búsqueda que mira dentro de tus escaneos además de sus nombres.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10.5" width="16" height="10.5" rx="2.5"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/><path d="M12 15v2"/></svg></div>
+        <h3>Bloqueo de la app</h3>
+        <p>Exige el bloqueo de pantalla de tu dispositivo, para que un PIN, patrón, contraseña o huella se interponga entre cualquier otra persona y tus documentos.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 18a4 4 0 0 0 .6-8A6 6 0 0 0 6.2 9.5 3.75 3.75 0 0 0 7 18"/><path d="M12 12v9m0 0-3-3m3 3 3-3"/></svg></div>
+        <h3>Copia de seguridad opcional en Google Drive</h3>
+        <p>Desactivada de forma predeterminada. Actívala y tus PDF se guardan en <em>tu</em> cuenta de Google, solo con Wi-Fi si lo prefieres. Scannera solo ve los archivos que crea allí.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M4.9 4.9l2.1 2.1m10 10 2.1 2.1m0-14.2-2.1 2.1m-10 10-2.1 2.1"/></svg></div>
+        <h3>Temas claro y oscuro</h3>
+        <p>Carga rápida, un diseño que no estorba y una interfaz disponible en 15 idiomas.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></div>
+        <h3>Para saber más</h3>
+        <p>Más sobre el <a href="/es/pdf-scanner-android/">escáner de PDF</a>, el <a href="/es/ocr-scanner-android/">escáner OCR</a>, el <a href="/es/private-document-scanner/">escáner de documentos privado</a> y el <a href="/es/offline-document-scanner-android/">escaneo sin conexión</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- The turn in the argument. The only dark section on the page. -->
+  <section id="privacy" class="thesis">
+    <div class="wrap">
+      <span class="eyebrow">Por qué Scannera</span>
+      <h2>Los documentos que menos quieres perder son los que menos quieres subir.</h2>
+      <p class="lede">Pasaportes. Declaraciones de impuestos. Historiales médicos. Contratos. La mayoría de las apps de escaneo los envían a un servidor y te piden que antes crees una cuenta. Scannera no hace ninguna de las dos cosas.</p>
+
+      <div class="tgrid">
+        <div>
+          <h3>Funciona en tu móvil</h3>
+          <p>La detección de bordes, los filtros, el OCR, la anotación, la firma y la exportación a PDF se hacen con el propio hardware de tu dispositivo. No se envía nada fuera para procesarlo.</p>
+        </div>
+        <div>
+          <h3>Funciona en modo avión</h3>
+          <p>Escanear, el OCR, firmar, añadir marcas de agua y exportar no necesitan ninguna conexión. Solo se usa conexión para comprar Pro o sincronizar la copia de seguridad en Drive, si la activas.</p>
+        </div>
+        <div>
+          <h3>Nunca pregunta quién eres</h3>
+          <p>Sin correo, sin cuenta, sin perfil. Instálala y empieza a escanear. Solo necesitas iniciar sesión con Google si decides activar la copia de seguridad en Drive.</p>
+        </div>
+      </div>
+
+      <p class="caveat">Para ser precisos: Scannera envía informes de errores anónimos y estadísticas de uso, que no contienen el contenido de ningún documento. Tus escaneos nunca están entre ellos. Todos los detalles están en la <a href="/privacy/">política de privacidad</a>.</p>
+    </div>
+  </section>
+
+  <!-- Free gets its own column, so the app reads as usable without paying. -->
+  <section id="pricing" class="wrap">
+    <div class="head">
+      <span class="eyebrow">Precios</span>
+      <h2>Paga una vez, o nada.</h2>
+      <p>Sin suscripción, sin renovaciones, sin pago por escaneo. Pro cuesta US$9.99, una única compra en Google Play con acceso de por vida.</p>
+    </div>
+    <div class="tiers">
+      <div class="tier">
+        <span class="badge">GRATIS</span>
+        <h3>Gratis</h3>
+        <p class="sub">Todo lo que necesitas para escanear un documento hoy</p>
+        <ul>
+          <li class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg><span>Escanear, recortar y mejorar</span></li>
+          <li class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg><span>OCR en el dispositivo y extracción de texto</span></li>
+          <li class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg><span>Escaneo de QR y códigos de barras</span></li>
+          <li class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg><span>Dibujo básico</span></li>
+          <li class="lim"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg><span>Los PDF exportados llevan una pequeña marca de agua de Scannera</span></li>
+          <li class="lim"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg><span>Límites de páginas por escaneo, documentos guardados y escaneos de códigos</span></li>
+        </ul>
+        <a class="btn ghost" href="https://play.google.com/store/apps/details?id=com.craftingapps.scannera">Empieza gratis</a>
+      </div>
+      <div class="tier featured">
+        <span class="badge">DE POR VIDA</span>
+        <h3>Scannera Pro</h3>
+        <p class="sub">US$9.99, pago único · Tu precio local aparece en la app</p>
+        <ul>
+          <li class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg><span>Páginas, documentos y escaneos ilimitados</span></li>
+          <li class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg><span>Exportación sin marca de agua, más tus propias marcas de agua personalizadas</span></li>
+          <li class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg><span>Firmas, resaltados, notas y relleno de formularios</span></li>
+          <li class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg><span>Generador de códigos QR</span></li>
+          <li class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg><span>Copia de seguridad automática en Google Drive</span></li>
+          <li class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg><span>Restaurable en cualquier dispositivo con la misma cuenta de Play</span></li>
+        </ul>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.craftingapps.scannera">Consigue Scannera Pro</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-top:0">
+    <div class="head">
+      <span class="eyebrow">Preguntas frecuentes</span>
+      <h2>Preguntas y respuestas</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>¿Se suben mis escaneos a algún sitio?</summary>
+        <p>No. El escaneo, la edición, los filtros, el reconocimiento de texto y la exportación a PDF se hacen en tu dispositivo. La única excepción es la copia de seguridad en Google Drive, que está desactivada de forma predeterminada y va a tu propia cuenta. Se envían informes de errores anónimos y estadísticas de uso, nunca tus documentos.</p>
+      </details>
+      <details>
+        <summary>¿Scannera funciona sin conexión?</summary>
+        <p>Sí, incluso en modo avión. Solo necesitas conexión para comprar Pro o sincronizar las copias de seguridad de Drive.</p>
+      </details>
+      <details>
+        <summary>¿Qué idiomas lee el OCR?</summary>
+        <p>Idiomas de escritura latina, además de hindi y maratí, chino, japonés y coreano. Elige la escritura en Ajustes, en Reconocimiento de texto: latina (la predeterminada), devanagari para hindi y maratí, chino, japonés o coreano. La precisión depende de lo nítido que sea el escaneo, así que revisa todo lo importante.</p>
+      </details>
+      <details>
+        <summary>¿Puedo buscar el texto dentro de mis escaneos?</summary>
+        <p>Sí. La búsqueda abarca el texto reconocido, además de los nombres de documentos y carpetas.</p>
+      </details>
+      <details>
+        <summary>¿Puedo firmar documentos?</summary>
+        <p>Sí. Dibuja una firma, escríbela o fotografía una hecha en papel blanco y elimina el fondo. Las firmas guardadas se pueden colocar en cualquier documento. Firmar es una función Pro.</p>
+      </details>
+      <details>
+        <summary>¿Necesito una cuenta?</summary>
+        <p>No. Sin registro, sin correo electrónico, sin perfil. Solo necesitas iniciar sesión con Google si activas la copia de seguridad en Drive.</p>
+      </details>
+      <details>
+        <summary>¿Hay suscripción?</summary>
+        <p>No. Scannera es gratis y Pro es una única compra de US$9.99 con acceso de por vida, que puedes restaurar en cualquier dispositivo con la misma cuenta de Google Play.</p>
+      </details>
+      <details>
+        <summary>¿Qué puedo escanear?</summary>
+        <p>Contratos, recibos, facturas, pizarras, apuntes de clase, tarjetas de visita, garantías y documentos de identidad, con modos de captura específicos para cada uno.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="wrap final">
+    <img class="app-icon" src="/assets/icon.png" alt="Icono de la app Scannera" width="88" height="88" loading="lazy" decoding="async">
+    <h2>Tus documentos, en tu dispositivo.</h2>
+    <p>Convierte tu móvil en un escáner privado y sin conexión. Sin cuenta, sin subidas, sin suscripción.</p>
+    <div class="cta">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.craftingapps.scannera">Descargar en Google Play</a>
+    </div>
+    <p class="meta">Android 8.0 o posterior · Gratis · Mejora Pro opcional de pago único</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Crafting Apps · Scannera · escáner de documentos para Android</div>
+    <nav>
+      <a href="/es/">Inicio</a>
+      <a href="/es/#how">Funciones</a>
+      <a href="/es/#pricing">Precios</a>
+      <a href="/es/compare/">Comparar</a>
+      <a href="/blog/">Blog</a>
+      <a href="/es/pdf-scanner-android/">Escáner de PDF</a>
+      <a href="/es/ocr-scanner-android/">Escáner OCR</a>
+      <a href="/es/private-document-scanner/">Escáner privado</a>
+      <a href="/es/offline-document-scanner-android/">Escaneo sin conexión</a>
+      <a href="/privacy/">Política de privacidad</a>
+      <a href="https://play.google.com/store/apps/details?id=com.craftingapps.scannera">Google Play</a>
+      <a href="https://www.youtube.com/@ScanneraApp">YouTube</a>
+      <a href="mailto:scannera.support@gmail.com">Soporte por correo</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
