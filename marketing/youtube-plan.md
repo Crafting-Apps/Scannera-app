@@ -50,6 +50,10 @@ Guides: https://scannera.in/blog/?utm_source=youtube&utm_medium=video&utm_campai
 | short-1-photo-to-pdf.mp4 | Photo to PDF on Android, no app needed #shorts | /blog/convert-photos-to-pdf-android/ | now |
 | short-2-scanner-uploads.mp4 | Is your scanner app uploading your ID? #shorts | /blog/do-scanner-apps-upload-documents/ | 3–4 days later |
 | short-3-sharp-scan-tips.mp4 | 5 tips for a sharp phone scan #shorts | /blog/scan-documents-android-phone/ | 3–4 days later |
+| short-4-copy-text-from-photo.mp4 | How to Copy Text from Photo in Android (Even Hindi) #shorts | /blog/copy-text-from-photo-android/ | Mon 14 Dec |
+| short-5-sign-pdf-android.mp4 | How to Sign PDF on Android Phone for Free #shorts | /blog/sign-pdf-android/ | Wed 16 Dec |
+| short-6-scan-multiple-pages-pdf.mp4 | How to Scan Multiple Pages into One PDF in Mobile #shorts | /blog/scan-multiple-pages-one-pdf/ | Fri 18 Dec |
+| short-7-camscanner-alternative.mp4 | CamScanner Alternative App Without Ads (4 Free Picks) #shorts | /blog/camscanner-alternatives-android/ | Sun 20 Dec |
 
 Add to the description: `Full guide: https://scannera.in<link>?utm_source=youtube&utm_medium=shorts&utm_campaign=blog`. Links in Shorts descriptions aren't clickable, so also **pin a comment** with the link and link the Short to the main video (the "Related video" field).
 
@@ -59,8 +63,17 @@ Add to the description: `Full guide: https://scannera.in<link>?utm_source=youtub
 3. Links: Website (scannera.in), Google Play
 4. Feature the main video as the channel trailer
 
+### Searchable titles (Shorts 4–7)
+Titles start with the exact words people type into YouTube search (checked with YouTube autocomplete, India): "how to copy text from photo in android", "how to sign pdf on android phone", "how to scan multiple pages into one pdf in mobile", "camscanner alternative app". The hook is on screen from the first frame, so the Shorts feed thumbnail is never blank.
+
+Descriptions (add the UTM link line above, then 3 hashtags):
+- **Short 4:** Copy text from any photo on Android in 4 taps with Google Lens: open the photo in Google Photos, tap Lens, select the words, tap Copy. Works for Hindi and Marathi too. For private documents like ID cards or bank letters, Scannera reads the text on your phone without uploading it. #android #googlelens #hindi
+- **Short 5:** Sign a PDF on your Android phone for free with Adobe Acrobat Reader's Fill & Sign: draw your signature, place it, save. Fine for everyday forms; some official portals need a DSC or Aadhaar eSign instead. #pdf #android #esign
+- **Short 6:** Scan many pages into one PDF with the free Google Drive scanner: start a scan, capture page 1, tap + for each next page, save as PDF. #pdf #android #scanner
+- **Short 7:** 4 free CamScanner alternatives without ads: Files by Google, Google Drive's scanner, Genius Scan (no watermark on the free plan) and FairScan (open source). Full comparison on our blog. #camscanner #scanner #android
+
+Tags (all four): document scanner, android tips, pdf, scannera, plus the title's search phrase.
+
 ## Next Shorts (one per article)
-- Copy text from a photo (after 10 Dec): Lens, Keep, then Hindi OCR in Scannera
-- Sign a PDF (after 13 Dec): free ways vs DSC / Aadhaar eSign
-- Multiple pages in one PDF
 - Microsoft Lens has retired: what to use now
+- Keep Aadhaar, PAN and passport copies safe (with article 9)

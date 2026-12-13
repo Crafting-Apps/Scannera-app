@@ -37,5 +37,41 @@
   "Five. Use black and white, for sharper text and smaller files.",
   "Scannera finds the edges, and straightens the page for you.",
   "Try it free. Search Scannera on Google Play."
+ ],
+ "short-4-copy-text-from-photo": [
+  "Here's how to copy text from any photo on Android. Even Hindi.",
+  "Open the photo in Google Photos.",
+  "Tap Lens, then choose Text.",
+  "Select the words. Drag the handles over the lines you need.",
+  "Tap Copy, and paste it into WhatsApp, a note, or an email.",
+  "Is it an ID card, or a bank letter? Scannera reads the text on your phone, with no upload. Pick Devanagari in Settings for Hindi or Marathi.",
+  "Full guide at scannera dot in, slash blog."
+ ],
+ "short-5-sign-pdf-android": [
+  "Here's how to sign a PDF on your Android phone, for free.",
+  "Open the PDF in Adobe Acrobat Reader.",
+  "Tap Fill and Sign.",
+  "Draw your signature with your finger, or use a photo of it.",
+  "Place it on the line, and save. That's fine for everyday forms. Some official portals need a DSC, or Aadhaar eSign, instead.",
+  "Got a paper copy to sign? Scannera Pro scans and signs, in one app.",
+  "Full guide at scannera dot in, slash blog."
+ ],
+ "short-6-scan-multiple-pages-pdf": [
+  "Here's how to scan many pages into one PDF, on your phone.",
+  "Start a new scan in the Google Drive app.",
+  "Capture the first page.",
+  "Tap the plus button to add the next page. Repeat for every page.",
+  "Save, and choose PDF. All the pages go into one file.",
+  "Scanning long documents? Scannera's batch mode lets you reorder the pages before you export.",
+  "Full guide at scannera dot in, slash blog."
+ ],
+ "short-7-camscanner-alternative": [
+  "Want a CamScanner alternative without ads? Here are four free picks.",
+  "Files by Google. It's free, and your scans stay on your phone.",
+  "Google Drive's scanner. Also free, but your scans go to your Drive.",
+  "Genius Scan. Its free plan adds no watermark.",
+  "FairScan. It's open source, with no tracking and no ads.",
+  "Want text recognition and folders too? Scannera has no ads, needs no account, and works offline.",
+  "Compare them all at scannera dot in, slash blog."
  ]
 }

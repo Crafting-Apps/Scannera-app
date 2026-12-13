@@ -25,6 +25,38 @@ SHORTS = {
           ("txt:B&amp;W","Black &amp; white","Sharper text and smaller files")],
    tip="Scannera finds the edges and straightens it for you.", shot="3_en-US_auto_crop",
    end="Try it free", url="scannera.in"),
+ "short-4-copy-text-from-photo": dict(
+   kicker="Android tip", hook="Copy text from<br>any photo.<br><em>Even Hindi.</em>",
+   items=[("🖼️","Open the photo","In Google Photos"),
+          ("🔍","Tap Lens","Then choose Text"),
+          ("👆","Select the words","Drag the handles over the lines you need"),
+          ("📋","Tap Copy","Paste into WhatsApp, notes or email")],
+   tip="Private document? Scannera reads text on your phone. Hindi too.", shot="4_en-US_ocr",
+   end="Full guide", url="scannera.in/blog"),
+ "short-5-sign-pdf-android": dict(
+   kicker="Free · Android", hook="Sign a PDF<br>on your phone.<br><em>Free.</em>",
+   items=[("📄","Open the PDF","In Adobe Acrobat Reader"),
+          ("✍️","Tap “Fill &amp; Sign”","In the edit or tools menu"),
+          ("👉","Draw your signature","With your finger, or use a photo of it"),
+          ("💾","Place it and save","Fine for everyday forms. Some portals need a DSC.")],
+   tip="Paper to sign? Scannera Pro scans and signs in one app.", shot="6_en-US_sign_annotate",
+   end="Full guide", url="scannera.in/blog"),
+ "short-6-scan-multiple-pages-pdf": dict(
+   kicker="Android tip", hook="Many pages.<br><em>One PDF.</em>",
+   items=[("📱","Open Google Drive","Start a new scan"),
+          ("📸","Capture page 1","Hold the phone flat over the page"),
+          ("➕","Tap + for the next page","Repeat for every page"),
+          ("📄","Save as PDF","All pages go into one file")],
+   tip="Long documents? Scannera's batch mode lets you reorder pages.", shot="2_en-US_document_scanning",
+   end="Full guide", url="scannera.in/blog"),
+ "short-7-camscanner-alternative": dict(
+   kicker="4 free picks", hook="CamScanner alternatives<br><em>without ads</em>",
+   items=[("📁","Files by Google","Free. Scans stay on your phone."),
+          ("☁️","Google Drive","Free. Scans go to your Drive."),
+          ("✨","Genius Scan","Free plan adds no watermark"),
+          ("🔓","FairScan","Open source. No tracking, no ads.")],
+   tip="Want OCR and folders too? Scannera: no ads, no account, works offline.", shot="5_en-US_document_management",
+   end="Compare them all", url="scannera.in/blog"),
 }
 HEAD = open('short-head.html').read()
 import json, os
@@ -39,9 +71,9 @@ for name, d in SHORTS.items():
     for x in L[:-1]: st.append(round(st[-1] + x, 2))
     total = round(st[-1] + L[-1], 2)
     TL[name] = {"vo_starts": [round(x + LEAD, 2) for x in st], "total": total}
-    parts = [f'''<section class="scene" style="--s:0s;--e:{st[1]-.2:.2f}s"><div class="wrap">
-<div class="brandrow fade" style="--d:.1s"><img src="../../docs/assets/icon.png" width="72" height="72" alt="">Scannera</div>
-<div class="kicker fu" style="--d:.3s">{d["kicker"]}</div><h1 class="fu" style="--d:.5s">{d["hook"]}</h1></div></section>''']
+    parts = [f'''<section class="scene first" style="--s:0s;--e:{st[1]-.2:.2f}s"><div class="wrap">
+<div class="brandrow"><img src="../../docs/assets/icon.png" width="72" height="72" alt="">Scannera</div>
+<div class="kicker">{d["kicker"]}</div><h1>{d["hook"]}</h1></div></section>''']
     for i, (ic, h, p) in enumerate(d["items"]):
         s, e = st[i+1], st[i+2] - .2
         parts.append(f'''<section class="scene" style="--s:{s:.2f}s;--e:{e:.2f}s"><div class="wrap">
