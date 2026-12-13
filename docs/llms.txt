@@ -28,6 +28,18 @@ Get the app: https://play.google.com/store/apps/details?id=com.craftingapps.scan
   - [CamScanner alternatives for Android without ads](https://scannera.in/blog/camscanner-alternatives-android/): Free CamScanner alternatives for Android with no ads (Files by Google, Google Drive, Genius Scan, Adobe Scan, FairScan, MakeACopy, Scannera), where each saves scans, and how to switch without losing documents.
 - [Privacy policy](https://scannera.in/privacy/)
 
+## Other languages
+
+The home page and the five main pages above are also published in Japanese, Korean, Simplified Chinese, Spanish, Italian, German and French, under a language folder with the same path (for example https://scannera.in/ja/pdf-scanner-android/). The blog and privacy policy are English only.
+
+- [日本語](https://scannera.in/ja/)
+- [한국어](https://scannera.in/ko/)
+- [简体中文](https://scannera.in/zh/)
+- [Español](https://scannera.in/es/)
+- [Italiano](https://scannera.in/it/)
+- [Deutsch](https://scannera.in/de/)
+- [Français](https://scannera.in/fr/)
+
 ## Notes
 
 - OCR covers Latin-script languages plus Hindi, Marathi, Chinese, Japanese and Korean, and runs from a model bundled in the app.

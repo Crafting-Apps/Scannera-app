@@ -1,0 +1,2253 @@
+{
+ "Scannera – PDF Scanner, OCR &amp; QR Scanner": [
+  "/"
+ ],
+ "Scannera is a privacy-focused Android scanner for documents, PDFs, OCR and QR codes. Scan, edit, sign and export documents with fast on-device processing.": [
+  "/"
+ ],
+ "Scan documents, create PDFs, extract text with on-device OCR, annotate and sign PDFs, read and generate QR codes, and back up to your own Google Drive.": [
+  "/"
+ ],
+ "Scannera: PDF Scanner &amp; OCR": [
+  "/",
+  "/compare/"
+ ],
+ "Scan smarter. Stay private.": [
+  "/"
+ ],
+ "Scannera is a private, offline document scanner and PDF maker for Android. It scans single and multi-page documents into PDFs, extracts text with on-device OCR in Latin-script languages, Hindi, Marathi, Chinese, Japanese and Korean, annotates, fills and signs PDFs, reads and generates QR codes and barcodes, applies custom watermarks, organises documents into folders with full-text search, and optionally backs up to your own Google Drive. Scanning, editing and text recognition run on the device.": [
+  "/"
+ ],
+ "Scannera app icon": [
+  "/"
+ ],
+ "Document scanning with automatic edge detection and perspective correction": [
+  "/"
+ ],
+ "Capture modes for documents, agreements, ID cards, driving licences, passports and business cards": [
+  "/"
+ ],
+ "Multi-page batch scanning": [
+  "/"
+ ],
+ "PDF creation and export": [
+  "/"
+ ],
+ "Image filters: Original, Grayscale, Black &amp; White, Magic Color, Auto Enhance": [
+  "/"
+ ],
+ "On-device OCR text extraction": [
+  "/"
+ ],
+ "PDF annotation: drawing, highlighting, text, shapes, arrows, dates and notes": [
+  "/"
+ ],
+ "PDF form filling": [
+  "/"
+ ],
+ "Electronic signatures: drawn, typed or imported": [
+  "/"
+ ],
+ "QR code and barcode scanning": [
+  "/"
+ ],
+ "QR code generation for links and text": [
+  "/"
+ ],
+ "Custom text watermarks on exports": [
+  "/"
+ ],
+ "Import of existing PDFs and images": [
+  "/"
+ ],
+ "Folder-based document organisation with full-text search": [
+  "/"
+ ],
+ "Optional Google Drive backup to your own account": [
+  "/"
+ ],
+ "App Lock using the device screen lock": [
+  "/"
+ ],
+ "Works offline": [
+  "/",
+  "/private-document-scanner/"
+ ],
+ "Scannera": [
+  "/",
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "Scannera Pro, one-time purchase": [
+  "/",
+  "/compare/"
+ ],
+ "Are my scans uploaded anywhere?": [
+  "/"
+ ],
+ "No. Scanning, editing, filtering, text recognition and PDF export all happen on your device. The one exception is Google Drive backup, which is off by default and goes to your own account. Anonymous crash reports and usage analytics are sent, never your documents.": [
+  "/"
+ ],
+ "Does Scannera work offline?": [
+  "/"
+ ],
+ "Yes, in airplane mode. A connection is only needed to buy Pro or to sync Drive backups.": [
+  "/"
+ ],
+ "Which languages does the OCR read?": [
+  "/"
+ ],
+ "Latin-script languages, plus Hindi and Marathi, Chinese, Japanese and Korean. Pick the script in Settings, under Text recognition: Latin (the default), Devanagari for Hindi and Marathi, Chinese, Japanese or Korean. Accuracy depends on how clear the scan is, so proofread anything important.": [
+  "/"
+ ],
+ "Can I search the text inside my scans?": [
+  "/"
+ ],
+ "Yes. Search runs across the recognised text as well as document and folder names.": [
+  "/"
+ ],
+ "Can I sign documents?": [
+  "/"
+ ],
+ "Yes. Draw a signature, type one, or photograph one on white paper and have the background removed. Saved signatures can be placed on any document. Signing is a Pro feature.": [
+  "/"
+ ],
+ "Do I need an account?": [
+  "/"
+ ],
+ "No. No sign-up, no email, no profile. A Google sign-in is only needed if you turn on Drive backup.": [
+  "/"
+ ],
+ "Is there a subscription?": [
+  "/"
+ ],
+ "No. Scannera is free to use, and Pro is a single one-time purchase of US$9.99 with lifetime access, restorable on any device signed in to the same Google Play account.": [
+  "/"
+ ],
+ "What can it scan?": [
+  "/"
+ ],
+ "Contracts, receipts, invoices, whiteboards, lecture notes, business cards, warranties and identity documents, with dedicated capture modes for each.": [
+  "/"
+ ],
+ "Features": [
+  "/",
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "Privacy": [
+  "/",
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "Compare": [
+  "/",
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "Pricing": [
+  "/",
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "Blog": [
+  "/",
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "Get the app": [
+  "/",
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "No account. No upload. No catch.": [
+  "/"
+ ],
+ "Your paperwork <em>stays yours</em>.": [
+  "/"
+ ],
+ "Scannera is a private, offline document scanner and PDF maker for Android. Scan to PDF, pull out text with OCR, sign, watermark and share, all on your device.": [
+  "/"
+ ],
+ "Download on Google Play": [
+  "/",
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "See how it works": [
+  "/"
+ ],
+ "Android 8.0 and later · Free to use · Optional one-time Pro upgrade": [
+  "/",
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "The Scannera onboarding screen explaining on-device processing": [
+  "/"
+ ],
+ "On-device processing": [
+  "/"
+ ],
+ "Offline": [
+  "/",
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/offline-document-scanner-android/"
+ ],
+ "Works with no signal": [
+  "/"
+ ],
+ "Accounts required": [
+  "/",
+  "/compare/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "One-time": [
+  "/",
+  "/compare/"
+ ],
+ "Pro purchase, never a subscription": [
+  "/",
+  "/compare/"
+ ],
+ "How it works": [
+  "/",
+  "/offline-document-scanner-android/"
+ ],
+ "Paper in. Finished PDF out.": [
+  "/"
+ ],
+ "Three steps, and every one of them runs on your phone.": [
+  "/"
+ ],
+ "Scannera scanning a multi-page contract": [
+  "/"
+ ],
+ "Scannera recognising text on a scanned invoice": [
+  "/"
+ ],
+ "The Scannera PDF editor with a highlight and a signature": [
+  "/"
+ ],
+ "Fig 01 · Capture": [
+  "/"
+ ],
+ "Point the camera. Scannera does the rest.": [
+  "/"
+ ],
+ "It finds the page borders, straightens the angle you actually shot it at, and lifts the shadow your hand was casting. Keep going and every page lands in the same document.": [
+  "/"
+ ],
+ "Edge detection and perspective correction": [
+  "/"
+ ],
+ "Page borders are found instantly and the skew is corrected, so a photo taken at an angle comes out square. You can adjust the crop by hand whenever the automatic guess is not what you wanted.": [
+  "/"
+ ],
+ "Shadow removal and enhancement": [
+  "/"
+ ],
+ "Uneven lighting and hand shadows are removed. Five filters sharpen contrast and readability: Original, Grayscale, B&amp;W, Magic Color and Auto Enhance.": [
+  "/"
+ ],
+ "Capture page after page in one session, review them together at the end, and export the lot as a single PDF. Pages per scan are capped on the free tier and unlimited on Pro.": [
+  "/"
+ ],
+ "Dedicated capture modes": [
+  "/"
+ ],
+ "Modes for documents, agreements, ID cards, driving licences, passports and business cards, so the crop and enhancement suit what you are actually scanning.": [
+  "/"
+ ],
+ "A multi-page contract scanned in Scannera": [
+  "/"
+ ],
+ "Fig 02 · Read": [
+  "/"
+ ],
+ "Your scan becomes text you can use.": [
+  "/"
+ ],
+ "On-device OCR reads the page back as selectable text you can copy, share and search. The recognition model ships inside the app, so the page never goes anywhere to be read.": [
+  "/"
+ ],
+ "Six scripts, recognised offline": [
+  "/"
+ ],
+ "Latin-script languages along with Hindi and Marathi, Chinese, Japanese and Korean. It is not a universal, every-language engine, and results depend on how clear the scan is.": [
+  "/"
+ ],
+ "Search the words inside your documents": [
+  "/"
+ ],
+ "Full-text search runs across the text recognised in your scans, not just file and folder names, so you can find a page by something written on it.": [
+  "/"
+ ],
+ "Copy, paste, share": [
+  "/"
+ ],
+ "Recognised text comes back as plain text, ready for an email, a note or a message. The scanned page is untouched, so you keep the PDF as well as the words.": [
+  "/"
+ ],
+ "Scannera recognising text on a scanned invoice, ready to copy": [
+  "/"
+ ],
+ "Fig 03 · Finish": [
+  "/"
+ ],
+ "Sign it, stamp it, send it.": [
+  "/"
+ ],
+ "Mark up the page, drop in your signature, add a watermark and export. Import PDFs you already have and edit those the same way. The whole edit happens locally.": [
+  "/"
+ ],
+ "Annotate and fill": [
+  "/"
+ ],
+ "Draw, highlight, add text, shapes, arrows, dates, images and sticky notes directly on a page, and fill out PDF forms.": [
+  "/"
+ ],
+ "Signatures": [
+  "/",
+  "/pdf-scanner-android/"
+ ],
+ "Draw a signature, type one, or photograph one on white paper and have the background removed. Saved signatures live in a library and can be placed on any document.": [
+  "/"
+ ],
+ "Custom watermarks": [
+  "/",
+  "/compare/",
+  "/offline-document-scanner-android/"
+ ],
+ "Stamp your own text on exported PDFs and shared images before they leave your phone. Reuse the ones you use often.": [
+  "/"
+ ],
+ "Import and export": [
+  "/"
+ ],
+ "Bring in existing PDFs and images, re-export after editing, or share a single page as an image.": [
+  "/"
+ ],
+ "Annotating and signing an invoice in Scannera": [
+  "/"
+ ],
+ "A look around": [
+  "/"
+ ],
+ "Every screen, up close.": [
+  "/"
+ ],
+ "Swipe through the app as it looks today.": [
+  "/"
+ ],
+ "Scannera screens": [
+  "/"
+ ],
+ "Onboarding explaining that documents are processed and stored on the device": [
+  "/"
+ ],
+ "Private from the first screen": [
+  "/"
+ ],
+ "Multi-page scans": [
+  "/"
+ ],
+ "Recognised text selected on a scanned invoice, with a Copy option": [
+  "/"
+ ],
+ "Copy text off any page": [
+  "/"
+ ],
+ "The PDF editor with the annotation toolbar, a highlight and a signature": [
+  "/"
+ ],
+ "Annotate and sign": [
+  "/"
+ ],
+ "The documents library with colour-coded Work, Travel, Receipts and Study folders": [
+  "/"
+ ],
+ "Colour-coded folders": [
+  "/"
+ ],
+ "The Set watermark screen previewing a diagonal CONFIDENTIAL watermark": [
+  "/"
+ ],
+ "Your own watermark": [
+  "/"
+ ],
+ "Google Drive backup settings with auto backup, Wi-Fi only and notification toggles": [
+  "/"
+ ],
+ "Backup to your own Drive": [
+  "/"
+ ],
+ "Previous screens": [
+  "/"
+ ],
+ "Next screens": [
+  "/"
+ ],
+ "Also included": [
+  "/"
+ ],
+ "What else Scannera does": [
+  "/"
+ ],
+ "QR and barcode tools": [
+  "/",
+  "/compare/",
+  "/offline-document-scanner-android/"
+ ],
+ "On-device recognition for every standard QR and barcode format, plus a generator for links and text.": [
+  "/"
+ ],
+ "Folders and full-text search": [
+  "/"
+ ],
+ "Colour-coded folders, real page thumbnails and dates, and search that looks inside your scans as well as at their names.": [
+  "/"
+ ],
+ "App Lock": [
+  "/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "Require your device screen lock, so a PIN, pattern, password or fingerprint stands between anyone else and your documents.": [
+  "/"
+ ],
+ "Optional Google Drive backup": [
+  "/",
+  "/private-document-scanner/"
+ ],
+ "Off by default. Turn it on and PDFs back up to <em>your</em> Google account, on Wi-Fi only if you prefer. Scannera only ever sees the files it creates there.": [
+  "/"
+ ],
+ "Light and dark themes": [
+  "/"
+ ],
+ "Fast rendering, a layout that stays out of your way, and an interface available in 15 languages.": [
+  "/"
+ ],
+ "Deeper reading": [
+  "/"
+ ],
+ "More on the <a href=\"/pdf-scanner-android/\">PDF scanner</a>, the <a href=\"/ocr-scanner-android/\">OCR scanner</a>, the <a href=\"/private-document-scanner/\">private document scanner</a> and <a href=\"/offline-document-scanner-android/\">offline scanning</a>.": [
+  "/"
+ ],
+ "Why Scannera": [
+  "/"
+ ],
+ "The documents you least want to lose are the ones you least want to upload.": [
+  "/"
+ ],
+ "Passports. Tax forms. Medical records. Contracts. Most scanner apps send them to a server and ask you to make an account first. Scannera does neither.": [
+  "/"
+ ],
+ "It runs on your phone": [
+  "/"
+ ],
+ "Edge detection, filtering, OCR, annotation, signing and PDF export all happen on your device's own hardware. Nothing is sent away to be processed.": [
+  "/"
+ ],
+ "It works in airplane mode": [
+  "/"
+ ],
+ "Scanning, OCR, signing, watermarking and export need no connection at all. A connection is only used to buy Pro or to sync Drive backup, if you switch it on.": [
+  "/"
+ ],
+ "It never asks who you are": [
+  "/"
+ ],
+ "No email, no account, no profile. Install it and start scanning. A Google sign-in is only needed if you choose to turn on Drive backup.": [
+  "/"
+ ],
+ "Being precise about it: Scannera sends anonymous crash reports and usage analytics, which contain no document content. Your scans are never among them. The full detail is in the <a href=\"/privacy/\">privacy policy</a>.": [
+  "/"
+ ],
+ "Pay once, or not at all.": [
+  "/",
+  "/compare/"
+ ],
+ "No subscription, no renewals, no per-scan fees. Pro is US$9.99, a single purchase through Google Play with lifetime access.": [
+  "/",
+  "/compare/"
+ ],
+ "FREE": [
+  "/",
+  "/compare/"
+ ],
+ "Free": [
+  "/",
+  "/compare/"
+ ],
+ "Everything you need to scan a document today": [
+  "/",
+  "/compare/"
+ ],
+ "Scan, crop and enhance": [
+  "/",
+  "/compare/"
+ ],
+ "On-device OCR and text extraction": [
+  "/",
+  "/compare/"
+ ],
+ "QR and barcode scanning": [
+  "/",
+  "/compare/"
+ ],
+ "Basic drawing": [
+  "/",
+  "/compare/"
+ ],
+ "PDF export carries a small Scannera watermark": [
+  "/",
+  "/compare/"
+ ],
+ "Limits on pages per scan, saved documents and code scans": [
+  "/",
+  "/compare/"
+ ],
+ "Start free": [
+  "/",
+  "/compare/"
+ ],
+ "LIFETIME": [
+  "/",
+  "/compare/"
+ ],
+ "Scannera Pro": [
+  "/",
+  "/compare/"
+ ],
+ "US$9.99, one-time · Your local price is shown in the app": [
+  "/",
+  "/compare/"
+ ],
+ "Unlimited pages, documents and scans": [
+  "/",
+  "/compare/"
+ ],
+ "Watermark-free export, plus your own custom watermarks": [
+  "/",
+  "/compare/"
+ ],
+ "Signatures, highlights, notes and form filling": [
+  "/",
+  "/compare/"
+ ],
+ "QR code generator": [
+  "/",
+  "/compare/"
+ ],
+ "Automatic Google Drive backup": [
+  "/",
+  "/compare/"
+ ],
+ "Restorable on any device on the same Play account": [
+  "/",
+  "/compare/"
+ ],
+ "Get Scannera Pro": [
+  "/",
+  "/compare/"
+ ],
+ "FAQ": [
+  "/",
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "Questions, answered": [
+  "/"
+ ],
+ "Your documents, your device.": [
+  "/",
+  "/compare/"
+ ],
+ "Turn your phone into a private, offline scanner. No account, no upload, no subscription.": [
+  "/",
+  "/compare/"
+ ],
+ "© 2026 Crafting Apps · Scannera · document scanner for Android": [
+  "/",
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "Home": [
+  "/",
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "PDF scanner": [
+  "/",
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "OCR scanner": [
+  "/",
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "Private scanner": [
+  "/",
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "Offline scanning": [
+  "/",
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "Privacy Policy": [
+  "/",
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "Google Play": [
+  "/",
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "YouTube": [
+  "/",
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "Email support": [
+  "/",
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "Scannera vs CamScanner, Adobe Scan &amp; Genius Scan | Comparison": [
+  "/compare/"
+ ],
+ "How Scannera compares with CamScanner, Adobe Scan, Genius Scan and the OneDrive scanner on privacy, offline use, features and price.": [
+  "/compare/"
+ ],
+ "Scannera vs CamScanner, Adobe Scan &amp; Genius Scan": [
+  "/compare/"
+ ],
+ "Privacy, offline use, features and price compared across the main Android scanner apps. Pay once instead of every year.": [
+  "/compare/"
+ ],
+ "The Scannera app icon": [
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "Privacy, offline use, features and price compared across the main Android scanner apps.": [
+  "/compare/"
+ ],
+ "Breadcrumb": [
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "<a href=\"/\">Scannera</a><span aria-hidden=\"true\">/</span>Compare scanner apps": [
+  "/compare/"
+ ],
+ "Pay once, not every year": [
+  "/compare/"
+ ],
+ "Scannera vs <em>the subscription scanners</em>": [
+  "/compare/"
+ ],
+ "CamScanner, Adobe Scan and Genius Scan are capable apps with real engineering behind them. They also process your pages on their servers, ask you to sign in, and charge you again every year. Scannera does the work on your phone, needs no account, and asks for one payment or none at all.": [
+  "/compare/"
+ ],
+ "Download Scannera": [
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "See the comparison": [
+  "/compare/"
+ ],
+ "Scannera onboarding explaining that scanning, OCR and PDF export all run on your device": [
+  "/compare/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "On device": [
+  "/compare/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "Scanning, OCR and export run locally": [
+  "/compare/",
+  "/private-document-scanner/"
+ ],
+ "Everything works in airplane mode": [
+  "/compare/"
+ ],
+ "The short version": [
+  "/compare/"
+ ],
+ "Three questions worth asking before you install a scanner": [
+  "/compare/"
+ ],
+ "Where does the page go?": [
+  "/compare/"
+ ],
+ "A scanner that enhances, reads or stores your page on a server has to receive the page first. Passports, tax forms and contracts are exactly the documents you would rather not hand to a third party. Scannera processes them on your phone's own hardware.": [
+  "/compare/"
+ ],
+ "Who are you to the app?": [
+  "/compare/"
+ ],
+ "Most of the big scanners want an account before you can scan: an email, a profile, a file history tied to your identity. Scannera has no sign-up at all. A Google sign-in appears only if you choose to turn on Drive backup to your own account.": [
+  "/compare/"
+ ],
+ "What does it cost in five years?": [
+  "/compare/"
+ ],
+ "A yearly plan is not a price, it is a direction of travel. At around US$60 a year, five years of a scanner subscription runs to roughly US$300. Scannera Pro is US$9.99, paid once, restorable on any device on the same Google Play account.": [
+  "/compare/"
+ ],
+ "Feature and price comparison": [
+  "/compare/"
+ ],
+ "Scannera vs CamScanner, Adobe Scan and Genius Scan": [
+  "/compare/"
+ ],
+ "How the main Android document scanners differ on the things that decide where your paperwork ends up, and what each one costs.": [
+  "/compare/"
+ ],
+ "Compiled from the apps' own published descriptions, help pages and store listings in November 2026. Prices are typical US list prices, rounded; they differ by country, change without notice, and promotional trials are common, so the figure in your own store is the one that counts. Scannera is our app, so read the Scannera column as a claim we are accountable for and the others as a summary of what their makers publish.": [
+  "/compare/"
+ ],
+ "CamScanner": [
+  "/compare/"
+ ],
+ "Adobe Scan": [
+  "/compare/"
+ ],
+ "Genius Scan": [
+  "/compare/"
+ ],
+ "OneDrive scanner": [
+  "/compare/"
+ ],
+ "Account required to scan": [
+  "/compare/"
+ ],
+ "No account, ever": [
+  "/compare/"
+ ],
+ "Account expected for sync and most paid features": [
+  "/compare/"
+ ],
+ "Adobe account required": [
+  "/compare/"
+ ],
+ "No account for local scanning; account for cloud features": [
+  "/compare/"
+ ],
+ "Microsoft account required": [
+  "/compare/"
+ ],
+ "What it costs": [
+  "/compare/"
+ ],
+ "Free to use, or one lifetime purchase of US$9.99": [
+  "/compare/"
+ ],
+ "Subscription: around US$60 a year, or about US$10 a month": [
+  "/compare/"
+ ],
+ "Subscription: Premium commonly listed around US$70 a year": [
+  "/compare/"
+ ],
+ "Subscription: Ultra listed around US$40 a year; the old one-time plan is retired": [
+  "/compare/"
+ ],
+ "Free with a Microsoft account; more OneDrive storage sold separately": [
+  "/compare/"
+ ],
+ "Where processing happens": [
+  "/compare/"
+ ],
+ "On the device: capture, filters, OCR, annotation, signing and PDF export": [
+  "/compare/"
+ ],
+ "Cloud services for OCR and several conversion features": [
+  "/compare/"
+ ],
+ "Cloud OCR and Adobe Document Cloud storage": [
+  "/compare/"
+ ],
+ "On the device, with optional cloud exports": [
+  "/compare/"
+ ],
+ "Scans save to OneDrive; there is no local-only option": [
+  "/compare/"
+ ],
+ "Works fully offline": [
+  "/compare/"
+ ],
+ "Yes, in airplane mode": [
+  "/compare/"
+ ],
+ "Core capture yes; server-side features no": [
+  "/compare/"
+ ],
+ "Capture yes; OCR and cloud features no": [
+  "/compare/"
+ ],
+ "Largely yes for capture and export": [
+  "/compare/"
+ ],
+ "No; the scan is a OneDrive upload": [
+  "/compare/"
+ ],
+ "Text recognition (OCR)": [
+  "/compare/"
+ ],
+ "On-device, bundled model: Latin scripts plus Hindi, Marathi, Chinese, Japanese, Korean": [
+  "/compare/"
+ ],
+ "Cloud OCR, many languages, page quotas on paid plans": [
+  "/compare/"
+ ],
+ "Cloud OCR, page limits by plan": [
+  "/compare/"
+ ],
+ "OCR included in the paid plans": [
+  "/compare/"
+ ],
+ "Cloud OCR through Microsoft 365": [
+  "/compare/"
+ ],
+ "Watermark on free exports": [
+  "/compare/"
+ ],
+ "Small Scannera mark on free; gone on Pro": [
+  "/compare/"
+ ],
+ "Watermark on the free tier": [
+  "/compare/"
+ ],
+ "No watermark": [
+  "/compare/"
+ ],
+ "Free tier is limited rather than watermarked": [
+  "/compare/"
+ ],
+ "Annotate, fill and sign": [
+  "/compare/"
+ ],
+ "Draw, highlight, text, shapes, arrows, dates, notes, forms and signatures (Pro)": [
+  "/compare/"
+ ],
+ "Annotation and signing on paid plans": [
+  "/compare/"
+ ],
+ "Signing via Adobe Acrobat sign-in": [
+  "/compare/"
+ ],
+ "Handled in other Microsoft apps, not the scanner": [
+  "/compare/"
+ ],
+ "Your own text, reusable (Pro)": [
+  "/compare/"
+ ],
+ "On paid plans": [
+  "/compare/"
+ ],
+ "Not a focus of the app": [
+  "/compare/"
+ ],
+ "Not included": [
+  "/compare/"
+ ],
+ "Scanner for standard formats, plus a generator (Pro)": [
+  "/compare/"
+ ],
+ "Separate feature set, plan dependent": [
+  "/compare/"
+ ],
+ "Backup": [
+  "/compare/"
+ ],
+ "Optional, off by default, to <em>your</em> Google Drive": [
+  "/compare/"
+ ],
+ "Provider's own cloud, central to the product": [
+  "/compare/"
+ ],
+ "Adobe Document Cloud, central to the product": [
+  "/compare/"
+ ],
+ "Exports to your own cloud services": [
+  "/compare/"
+ ],
+ "OneDrive, and only OneDrive": [
+  "/compare/"
+ ],
+ "App lock": [
+  "/compare/"
+ ],
+ "Uses your device screen lock": [
+  "/compare/",
+  "/private-document-scanner/"
+ ],
+ "Available on paid plans": [
+  "/compare/"
+ ],
+ "Not a separate feature": [
+  "/compare/"
+ ],
+ "Available": [
+  "/compare/"
+ ],
+ "Cost over five years": [
+  "/compare/"
+ ],
+ "US$9.99, paid once, then nothing": [
+  "/compare/"
+ ],
+ "Roughly US$300": [
+  "/compare/"
+ ],
+ "Roughly US$350": [
+  "/compare/"
+ ],
+ "Roughly US$200": [
+  "/compare/"
+ ],
+ "Free, at the price of cloud-only storage": [
+  "/compare/"
+ ],
+ "What the free tier gives you": [
+  "/compare/"
+ ],
+ "Scan, crop, enhance, on-device OCR, QR scanning and basic drawing, with page and document limits and a small export watermark": [
+  "/compare/"
+ ],
+ "Scanning with a watermark on exports and feature limits": [
+  "/compare/"
+ ],
+ "Scanning with limited OCR pages and cloud storage": [
+  "/compare/"
+ ],
+ "Scanning and export, with the advanced features held back": [
+  "/compare/"
+ ],
+ "Free scanning, but only with an account and only into the cloud": [
+  "/compare/"
+ ],
+ "Microsoft Lens, long the free default on Android, was retired from the stores in February 2026 and stopped working the following month. Microsoft points former users to the scanner built into the OneDrive app, which needs a Microsoft account and saves scans to the cloud rather than to the phone. If you came looking for a Lens replacement that keeps files local, that is the gap Scannera fills.": [
+  "/compare/"
+ ],
+ "Being fair about it": [
+  "/compare/"
+ ],
+ "When one of the others is the better choice": [
+  "/compare/"
+ ],
+ "No app wins on every axis, and we would rather you installed the right one than ours.": [
+  "/compare/"
+ ],
+ "<strong>You need iPhone, desktop or web as well.</strong> Scannera is Android only. CamScanner, Adobe Scan and Genius Scan all run across platforms and keep a copy of everything in sync, which is genuinely useful if you scan on a phone and file on a laptop.": [
+  "/compare/"
+ ],
+ "<strong>You need OCR in a language we do not bundle.</strong> An on-device model is a fixed size, so ours covers Latin scripts plus Hindi, Marathi, Chinese, Japanese and Korean. Cloud OCR has no such ceiling and reads far more languages.": [
+  "/compare/"
+ ],
+ "<strong>You are buying for a team.</strong> Shared folders, admin controls, seat management and audit trails are what the business tiers of the subscription apps are for. Scannera is built for one person and their own paperwork.": [
+  "/compare/"
+ ],
+ "<strong>You want your scans in a provider's cloud by default.</strong> Some people do, and it is a reasonable preference. Scannera's backup is optional, off by default, and goes to your own Google Drive rather than to us.": [
+  "/compare/"
+ ],
+ "Scannera pricing": [
+  "/compare/"
+ ],
+ "Questions people ask when switching": [
+  "/compare/"
+ ],
+ "Is Scannera a good CamScanner alternative?": [
+  "/compare/"
+ ],
+ "If what you want is scanning, OCR, PDF editing and signing without a subscription or an account, yes. If you rely on CamScanner's cloud sync across phone, desktop and web, or on its team features, it still does things Scannera does not.": [
+  "/compare/"
+ ],
+ "Can I move my existing scans across?": [
+  "/compare/"
+ ],
+ "Export your documents as PDFs or images from your current app, then import them into Scannera from your device. Imported PDFs can be annotated, signed and watermarked like anything you scan here.": [
+  "/compare/"
+ ],
+ "Why is Scannera cheaper than the others?": [
+  "/compare/"
+ ],
+ "Because there are no servers to pay for. Processing runs on your phone, so there is no per-scan cloud cost to recover from you every year. That is the trade: no cloud bill, and no cloud.": [
+  "/compare/"
+ ],
+ "Is Pro really one payment?": [
+  "/compare/"
+ ],
+ "Yes. One purchase through Google Play with lifetime access, restorable on any device signed in to the same Play account. There is no renewal and no second tier above it.": [
+  "/compare/"
+ ],
+ "What replaced Microsoft Lens?": [
+  "/compare/"
+ ],
+ "Microsoft retired Lens in early 2026 and points users to the scanner inside the OneDrive app, which requires a Microsoft account and saves scans to OneDrive. Scannera needs no account and keeps files on the device, with Google Drive backup available if you want it.": [
+  "/compare/"
+ ],
+ "Does Scannera show ads?": [
+  "/compare/"
+ ],
+ "The free tier is limited rather than ad-funded: page and document caps and a small export watermark, which Pro removes. Your documents are never used to target anything.": [
+  "/compare/"
+ ],
+ "Compare scanner apps": [
+  "/compare/"
+ ],
+ "If you want scanning, OCR, PDF editing and signing without a subscription or an account, yes. If you rely on cloud sync across phone, desktop and web, or on team features, CamScanner still does things Scannera does not.": [
+  "/compare/"
+ ],
+ "Can I move my existing scans to Scannera?": [
+  "/compare/"
+ ],
+ "Export your documents as PDFs or images from your current app, then import them into Scannera from your device. Imported PDFs can be annotated, signed and watermarked like anything scanned in the app.": [
+  "/compare/"
+ ],
+ "Does Scannera charge a subscription?": [
+  "/compare/"
+ ],
+ "No. Scannera is free to use, and Pro is a single one-time purchase through Google Play with lifetime access, restorable on any device signed in to the same Play account.": [
+  "/compare/"
+ ],
+ "Microsoft retired Lens in early 2026 and points users to the scanner inside the OneDrive app, which requires a Microsoft account and saves scans to OneDrive. Scannera needs no account and keeps files on the device, with optional Google Drive backup.": [
+  "/compare/"
+ ],
+ "PDF Scanner for Android | Scannera": [
+  "/pdf-scanner-android/"
+ ],
+ "Scan documents into clear multi-page PDFs with Scannera for Android. Annotate, sign and watermark them, import your own files, and work fully offline.": [
+  "/pdf-scanner-android/"
+ ],
+ "Scan documents into clear multi-page PDFs with Scannera for Android. Annotate, sign, watermark and import, all offline.": [
+  "/pdf-scanner-android/"
+ ],
+ "<a href=\"/\">Scannera</a><span aria-hidden=\"true\">/</span>PDF scanner for Android": [
+  "/pdf-scanner-android/"
+ ],
+ "Camera to finished PDF, in one pass": [
+  "/pdf-scanner-android/"
+ ],
+ "<em>PDF Scanner</em> for Android": [
+  "/pdf-scanner-android/"
+ ],
+ "Scannera turns paper into a proper PDF using your phone camera: finding the page, straightening it, sharpening the contrast, and combining as many pages as you need into a single file. Editing, signing and export all happen on the device.": [
+  "/pdf-scanner-android/"
+ ],
+ "Explore Scannera": [
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "A multi-page consulting agreement scanned in Scannera, shown as sharp, readable pages": [
+  "/pdf-scanner-android/"
+ ],
+ "Multi-page": [
+  "/pdf-scanner-android/"
+ ],
+ "Batch scanning into one PDF": [
+  "/pdf-scanner-android/"
+ ],
+ "Image filters for readable pages": [
+  "/pdf-scanner-android/"
+ ],
+ "Capture to export with no signal": [
+  "/pdf-scanner-android/"
+ ],
+ "Import": [
+  "/pdf-scanner-android/"
+ ],
+ "Edit PDFs already on your device": [
+  "/pdf-scanner-android/"
+ ],
+ "The workflow": [
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/"
+ ],
+ "What makes Scannera a PDF scanner?": [
+  "/pdf-scanner-android/"
+ ],
+ "A camera app gives you a photo of a page. A PDF scanner gives you a document. These are the steps in between.": [
+  "/pdf-scanner-android/"
+ ],
+ "Scannera takes a sheet of paper through a complete production run, from the moment you frame it in the camera to the finished file you send on. Every step below happens inside the app, on your phone.": [
+  "/pdf-scanner-android/"
+ ],
+ "<strong>Capture.</strong> Frame the page in the camera. There are dedicated modes for documents, agreements, ID cards, driving licences, passports and business cards, so the app knows roughly what shape it is looking for.": [
+  "/pdf-scanner-android/"
+ ],
+ "<strong>Detect and correct.</strong> Page borders are found automatically, perspective skew is straightened, and shadows are removed, so a page photographed at an angle comes out square and evenly lit.": [
+  "/pdf-scanner-android/"
+ ],
+ "<strong>Enhance.</strong> Five filters clean up contrast and legibility before anything is written to a file.": [
+  "/pdf-scanner-android/"
+ ],
+ "<strong>Review and organise.</strong> Batch mode gathers the pages you captured and lets you look at them together at the end. Finished documents drop into colour-coded folders, searchable by name or by the text inside them.": [
+  "/pdf-scanner-android/"
+ ],
+ "<strong>Edit.</strong> Annotate, mark up and sign the document, on scans you just took, or on PDFs you imported from elsewhere.": [
+  "/pdf-scanner-android/"
+ ],
+ "<strong>Watermark.</strong> Optionally stamp your own text across the export before it leaves the app.": [
+  "/pdf-scanner-android/"
+ ],
+ "<strong>Export and share.</strong> Write the pages out as a single PDF, or share an individual page as an image.": [
+  "/pdf-scanner-android/"
+ ],
+ "None of these steps need a connection. If you want the detail on what that means in practice, the <a href=\"/offline-document-scanner-android/\">offline document scanner</a> page walks through it.": [
+  "/pdf-scanner-android/"
+ ],
+ "A multi-page agreement after capture, correction and enhancement.": [
+  "/pdf-scanner-android/"
+ ],
+ "Scan multiple pages into one PDF": [
+  "/pdf-scanner-android/"
+ ],
+ "Most real documents are not one page. A contract runs to eight, a set of expense receipts to a dozen, a chapter of lecture notes to however many the lecturer filled.": [
+  "/pdf-scanner-android/"
+ ],
+ "Batch mode is built for that. You capture page after page in a single session without stopping to save between shots, and the app holds them together as one document. At the end of the session you review the captured pages as a set, then export the whole thing as a single multi-page PDF rather than a folder of loose images.": [
+  "/pdf-scanner-android/"
+ ],
+ "One limit worth knowing before you start a long document: free scans are capped at a set number of pages per batch. The one-time <a href=\"/#pricing\">Pro upgrade</a> removes that cap. Neither the free nor the Pro export needs a connection; the page limit is the only difference to the workflow.": [
+  "/pdf-scanner-android/"
+ ],
+ "For a step-by-step guide that also covers the free scanners built into Android, see <a href=\"/blog/scan-multiple-pages-one-pdf/\">how to scan multiple pages into one PDF on Android</a>.": [
+  "/pdf-scanner-android/"
+ ],
+ "Image quality": [
+  "/pdf-scanner-android/"
+ ],
+ "Create clear, readable PDFs": [
+  "/pdf-scanner-android/"
+ ],
+ "A scan is only useful if the person receiving it can read it. Five filters, each suited to a different kind of page.": [
+  "/pdf-scanner-android/"
+ ],
+ "Original": [
+  "/pdf-scanner-android/"
+ ],
+ "Leaves the captured colours alone. The right choice for anything where the colour carries meaning: a highlighted contract, a printed photo, a colour-coded form.": [
+  "/pdf-scanner-android/"
+ ],
+ "Grayscale": [
+  "/pdf-scanner-android/"
+ ],
+ "Drops the colour but keeps the shading. Useful for printed pages with photographs or diagrams, where pure black and white would lose the detail.": [
+  "/pdf-scanner-android/"
+ ],
+ "Black &amp; White": [
+  "/pdf-scanner-android/"
+ ],
+ "Pushes everything to two tones for maximum text contrast, and produces the smallest files. Best for plain printed text you want to be unambiguous.": [
+  "/pdf-scanner-android/"
+ ],
+ "Magic Color": [
+  "/pdf-scanner-android/"
+ ],
+ "Lifts the page towards a clean white background with crisp dark text, the way a flatbed scanner would render it. A good default for everyday paperwork.": [
+  "/pdf-scanner-android/"
+ ],
+ "Auto Enhance": [
+  "/pdf-scanner-android/"
+ ],
+ "Lets the app judge the page and adjust for it. The quickest route when you are scanning a stack of mixed documents and do not want to choose per page.": [
+  "/pdf-scanner-android/"
+ ],
+ "Before the filter runs": [
+  "/pdf-scanner-android/"
+ ],
+ "Edge detection, perspective correction and shadow removal are applied first, so the filter works on a flat, square page rather than a skewed photograph of one.": [
+  "/pdf-scanner-android/"
+ ],
+ "If what you actually need is the words rather than the picture of them, Scannera's <a href=\"/ocr-scanner-android/\">on-device OCR</a> can pull recognised text out of a scanned page and hand it to you as plain text.": [
+  "/pdf-scanner-android/"
+ ],
+ "PDF editor": [
+  "/pdf-scanner-android/"
+ ],
+ "Edit and annotate PDFs": [
+  "/pdf-scanner-android/"
+ ],
+ "Scanning is half the job. Marking the document up is the other half.": [
+  "/pdf-scanner-android/"
+ ],
+ "Scannera's editor works on the scans you have just taken and on PDFs you brought in from elsewhere. The full annotation set is:": [
+  "/pdf-scanner-android/"
+ ],
+ "<strong>Drawing.</strong> Freehand ink over any part of the page.": [
+  "/pdf-scanner-android/"
+ ],
+ "<strong>Highlighting.</strong> Mark the clause or figure that matters.": [
+  "/pdf-scanner-android/"
+ ],
+ "<strong>Text.</strong> Type directly onto the document.": [
+  "/pdf-scanner-android/"
+ ],
+ "<strong>Shapes and arrows.</strong> Box a section, point at a detail.": [
+  "/pdf-scanner-android/"
+ ],
+ "<strong>Dates.</strong> Stamp a date onto the page.": [
+  "/pdf-scanner-android/"
+ ],
+ "<strong>Images.</strong> Place an image onto the document.": [
+  "/pdf-scanner-android/"
+ ],
+ "<strong>Sticky notes.</strong> Attach a comment without covering the text underneath.": [
+  "/pdf-scanner-android/"
+ ],
+ "You can draw a signature with your finger, type one, or photograph an existing signature on white paper and have the background removed automatically. Saved signatures live in a library, so the one you made last month can be placed on today's contract without redrawing it.": [
+  "/pdf-scanner-android/"
+ ],
+ "Watermarks": [
+  "/pdf-scanner-android/"
+ ],
+ "Custom text watermarks can be stamped across exported PDFs and shared images. The practical use is to mark a document as a copy, or as confidential, before you send it to someone.": [
+  "/pdf-scanner-android/"
+ ],
+ "The Scannera PDF editor, with the annotation toolbar, a highlight and a signature on an invoice": [
+  "/pdf-scanner-android/"
+ ],
+ "Annotation toolbar, a highlight and a placed signature.": [
+  "/pdf-scanner-android/"
+ ],
+ "The Set watermark screen in Scannera, previewing a diagonal CONFIDENTIAL watermark on a page": [
+  "/pdf-scanner-android/"
+ ],
+ "A live preview of your watermark before it goes on an export.": [
+  "/pdf-scanner-android/"
+ ],
+ "Import existing PDFs and images": [
+  "/pdf-scanner-android/"
+ ],
+ "Not every document starts at your camera. Plenty arrive as email attachments, downloads or photos already sitting in your gallery.": [
+  "/pdf-scanner-android/"
+ ],
+ "Scannera can bring in existing PDFs and images from your device, put them through the same editor as a fresh scan to annotate, sign and watermark, then export the result. That makes it useful as a plain PDF editor as well as a scanner: a contract that arrived by email can be signed and sent back without the round trip through a desktop.": [
+  "/pdf-scanner-android/"
+ ],
+ "Imported documents sit in the same library as scanned ones, organised into colour-coded folders and searchable by name or by the text inside them.": [
+  "/pdf-scanner-android/"
+ ],
+ "The Scannera documents library, with colour-coded Work, Travel, Receipts and Study folders": [
+  "/pdf-scanner-android/"
+ ],
+ "Scanned and imported documents share one folder library.": [
+  "/pdf-scanner-android/"
+ ],
+ "No signal needed": [
+  "/pdf-scanner-android/",
+  "/private-document-scanner/"
+ ],
+ "Work offline": [
+  "/pdf-scanner-android/"
+ ],
+ "The whole PDF workflow above (capture, correction, filtering, annotation, signing, watermarking and export) runs on your phone and needs no internet connection. You can build a finished multi-page PDF in airplane mode.": [
+  "/pdf-scanner-android/"
+ ],
+ "A connection is only involved in three places: buying the one-time Pro upgrade through Google Play, syncing Google Drive backup if you have switched it on, and sending anonymous crash and usage diagnostics. None of those are part of making a PDF. There is more detail on the <a href=\"/offline-document-scanner-android/\">offline document scanner</a> page.": [
+  "/pdf-scanner-android/"
+ ],
+ "Keep your documents private": [
+  "/pdf-scanner-android/"
+ ],
+ "Contracts, invoices and identity documents are exactly the things you would rather not upload to a stranger's server just to turn them into a PDF. In Scannera, the scanning, enhancement, editing and PDF generation all happen on your device, and there is no account to create before you can start.": [
+  "/pdf-scanner-android/"
+ ],
+ "The one deliberate exception is Google Drive backup, which is optional and off by default; when you turn it on, your PDFs go to your own Google account. Anonymous crash reports and usage analytics are sent too, never your documents. The <a href=\"/private-document-scanner/\">private document scanner</a> page covers the architecture, and the <a href=\"/privacy/\">privacy policy</a> has the full detail.": [
+  "/pdf-scanner-android/"
+ ],
+ "Use cases": [
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/offline-document-scanner-android/"
+ ],
+ "Who can use a PDF scanner?": [
+  "/pdf-scanner-android/"
+ ],
+ "Anyone who has been asked to “send that over as a PDF” and did not want to find a scanner to do it. Students turning in written work, professionals filing expenses, small businesses keeping their own records, and anyone clearing a tray of paper into something searchable.": [
+  "/pdf-scanner-android/"
+ ],
+ "Receipts": [
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/offline-document-scanner-android/"
+ ],
+ "Invoices": [
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/offline-document-scanner-android/"
+ ],
+ "Contracts": [
+  "/pdf-scanner-android/",
+  "/offline-document-scanner-android/"
+ ],
+ "Reports": [
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/"
+ ],
+ "Study notes": [
+  "/pdf-scanner-android/"
+ ],
+ "Business documents": [
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/"
+ ],
+ "Forms": [
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "Certificates": [
+  "/pdf-scanner-android/",
+  "/offline-document-scanner-android/"
+ ],
+ "Business cards": [
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "PDF scanning, answered": [
+  "/pdf-scanner-android/"
+ ],
+ "Can Scannera scan documents to PDF?": [
+  "/pdf-scanner-android/"
+ ],
+ "Yes. Scanned pages are written out as a PDF on your device, either one page at a time or as a multi-page document captured in batch mode. You can also share an individual page as an image instead.": [
+  "/pdf-scanner-android/"
+ ],
+ "Can I scan several pages into a single PDF?": [
+  "/pdf-scanner-android/"
+ ],
+ "Yes. Batch mode captures page after page in one session without stopping to save between shots, reviews them together at the end, and exports the set as one multi-page PDF. Free scans are capped at a set number of pages per batch, and the one-time Pro upgrade removes that cap.": [
+  "/pdf-scanner-android/"
+ ],
+ "Does the PDF scanner work without internet?": [
+  "/pdf-scanner-android/"
+ ],
+ "Yes. Capture, edge detection, perspective correction, filtering, annotation, signing, watermarking and PDF export all run on your phone with no connection. A connection is only needed to buy Pro through Google Play, to sync Google Drive backup if you have enabled it, and to send anonymous diagnostics.": [
+  "/pdf-scanner-android/"
+ ],
+ "Can I edit or annotate a PDF in Scannera?": [
+  "/pdf-scanner-android/"
+ ],
+ "Yes. You can draw, highlight, add text, shapes, arrows, dates, images and sticky notes, and place a signature, on scans you have just taken and on PDFs you imported from your device.": [
+  "/pdf-scanner-android/"
+ ],
+ "Can I import a PDF that is already on my phone?": [
+  "/pdf-scanner-android/"
+ ],
+ "Yes. Existing PDFs and images can be imported from your device, edited in the same editor as a fresh scan, and exported again. Imported files sit in the same folder library as scanned ones.": [
+  "/pdf-scanner-android/"
+ ],
+ "How do I make a scan easier to read?": [
+  "/pdf-scanner-android/"
+ ],
+ "Five filters are available before export: Original, Grayscale, Black and White, Magic Color and Auto Enhance. Edge detection, perspective correction and shadow removal are applied first, so the filter works on a flat, square page rather than an angled photograph of one.": [
+  "/pdf-scanner-android/"
+ ],
+ "Can I add a watermark to an exported PDF?": [
+  "/pdf-scanner-android/"
+ ],
+ "Yes. Custom text watermarks can be applied to exported PDFs and shared images, which is useful for marking a document as a copy or as confidential before sending it.": [
+  "/pdf-scanner-android/"
+ ],
+ "Can I sign a PDF on my phone?": [
+  "/pdf-scanner-android/"
+ ],
+ "Yes. You can draw a signature, type one, or photograph an existing signature on white paper and have the background removed automatically. Saved signatures are kept in a library and can be placed on any document.": [
+  "/pdf-scanner-android/"
+ ],
+ "Paper in. PDF out.": [
+  "/pdf-scanner-android/"
+ ],
+ "Get <a href=\"/\">Scannera for Android</a> and turn a stack of paper into documents you can actually send.": [
+  "/pdf-scanner-android/"
+ ],
+ "PDF scanner for Android": [
+  "/pdf-scanner-android/"
+ ],
+ "OCR Scanner for Android | Scannera": [
+  "/ocr-scanner-android/"
+ ],
+ "Extract text from scanned pages with Scannera's on-device OCR for Android. Recognition runs offline with no upload, and the text is yours to copy or share.": [
+  "/ocr-scanner-android/"
+ ],
+ "Extract text from scanned pages with Scannera's on-device OCR for Android. Recognition runs offline, with no upload.": [
+  "/ocr-scanner-android/"
+ ],
+ "<a href=\"/\">Scannera</a><span aria-hidden=\"true\">/</span>OCR scanner for Android": [
+  "/ocr-scanner-android/"
+ ],
+ "Recognition runs on your phone": [
+  "/ocr-scanner-android/"
+ ],
+ "<em>OCR Scanner</em> for Android": [
+  "/ocr-scanner-android/"
+ ],
+ "Scannera reads the text on a scanned page using an OCR model bundled inside the app, so recognition happens on your phone with no upload and no connection. The result comes back as plain text you can copy, share or paste anywhere.": [
+  "/ocr-scanner-android/"
+ ],
+ "Offline OCR in Scannera: recognised text selected on a scanned invoice, with a Copy option": [
+  "/ocr-scanner-android/"
+ ],
+ "No connection, no upload": [
+  "/ocr-scanner-android/"
+ ],
+ "6 scripts": [
+  "/ocr-scanner-android/"
+ ],
+ "Latin, Devanagari, Chinese, Japanese, Korean": [
+  "/ocr-scanner-android/"
+ ],
+ "Plain text": [
+  "/ocr-scanner-android/"
+ ],
+ "Copy or share the result": [
+  "/ocr-scanner-android/"
+ ],
+ "The basics": [
+  "/ocr-scanner-android/"
+ ],
+ "What is an OCR scanner?": [
+  "/ocr-scanner-android/"
+ ],
+ "When you photograph a page, your phone stores a picture of some words. It has no idea what they say. To the software, the sentence is just a pattern of light and dark, no different from a photograph of a tree.": [
+  "/ocr-scanner-android/"
+ ],
+ "OCR, short for optical character recognition, is the step that closes that gap. It looks at the shapes on the page, works out which letters they are, and hands back actual text: characters you can select, copy, paste and search rather than pixels you can only look at.": [
+  "/ocr-scanner-android/"
+ ],
+ "An OCR scanner is simply a scanner with that step built in. You point it at a printed page, and instead of only getting an image back, you get the words too.": [
+  "/ocr-scanner-android/"
+ ],
+ "OCR that works offline": [
+  "/ocr-scanner-android/"
+ ],
+ "This is the part that makes Scannera's text recognition different from most of what you will find.": [
+  "/ocr-scanner-android/"
+ ],
+ "A great many OCR apps are a thin shell around a web service: your page is uploaded, recognised on someone else's servers, and the text is sent back. That works, but it means every document you read has to travel, and nothing happens at all when the signal drops.": [
+  "/ocr-scanner-android/"
+ ],
+ "Scannera ships the recognition model inside the app. The work happens on your phone's own processor, which has two consequences worth stating plainly:": [
+  "/ocr-scanner-android/"
+ ],
+ "<strong>It works with no connection.</strong> You can recognise text in airplane mode, in a basement, or on a train going through a tunnel.": [
+  "/ocr-scanner-android/"
+ ],
+ "<strong>The page does not go anywhere.</strong> There is no upload step in recognition, because there is nothing to upload to.": [
+  "/ocr-scanner-android/"
+ ],
+ "The trade-off is that the model has to be small enough to ship with an app, which is what shapes the limitations further down this page. The <a href=\"/offline-document-scanner-android/\">offline document scanner</a> page covers which other parts of Scannera work the same way.": [
+  "/ocr-scanner-android/"
+ ],
+ "Recognised text selected on a scanned invoice, ready to copy.": [
+  "/ocr-scanner-android/"
+ ],
+ "Extract text from scanned documents": [
+  "/ocr-scanner-android/"
+ ],
+ "<strong>Scan or import the page.</strong> Capture it with the camera, or bring in a PDF or image already on your device. Edge detection and perspective correction straighten it first, which matters more for recognition than people expect.": [
+  "/ocr-scanner-android/"
+ ],
+ "<strong>Run recognition.</strong> The bundled model reads the page on your phone. No upload, no waiting on a server.": [
+  "/ocr-scanner-android/"
+ ],
+ "<strong>Review the result.</strong> Read what came back against the page. OCR is a best effort, not a guarantee, and this is the step people skip.": [
+  "/ocr-scanner-android/"
+ ],
+ "<strong>Copy or share.</strong> Take the recognised text out as plain text, into an email, a note, a message, or anywhere else you need the words rather than the picture.": [
+  "/ocr-scanner-android/"
+ ],
+ "The scan itself is unaffected by any of this. You still have the <a href=\"/pdf-scanner-android/\">PDF</a> of the page, filtered and annotated as usual; the recognised text is something you get in addition to it, not instead of it.": [
+  "/ocr-scanner-android/"
+ ],
+ "OCR without uploading your documents": [
+  "/ocr-scanner-android/"
+ ],
+ "The documents worth running OCR on are rarely trivial: invoices with account numbers, letters from a doctor, contracts, forms with your address on them. Recognition happening on the device means those pages are read where they already are, rather than being sent somewhere to be read.": [
+  "/ocr-scanner-android/"
+ ],
+ "It would be overstating it to say nothing ever leaves your phone, so here is the honest version. Scannera uses the network in three places, none of which is text recognition: verifying a Pro purchase through Google Play, syncing Google Drive backup when you have turned it on, and sending anonymous crash reports and usage analytics. That diagnostic data contains no document content.": [
+  "/ocr-scanner-android/"
+ ],
+ "Google Drive backup is optional and off by default, and when enabled it copies files to your own Google account. The <a href=\"/private-document-scanner/\">private document scanner</a> page goes through the architecture, and the <a href=\"/privacy/\">privacy policy</a> states each network use in full.": [
+  "/ocr-scanner-android/"
+ ],
+ "Being straight with you": [
+  "/ocr-scanner-android/"
+ ],
+ "OCR limitations": [
+  "/ocr-scanner-android/"
+ ],
+ "Text recognition is genuinely useful and genuinely imperfect. Knowing where the edges are saves you a bad surprise.": [
+  "/ocr-scanner-android/"
+ ],
+ "Which scripts the bundled model covers": [
+  "/ocr-scanner-android/"
+ ],
+ "Recognition uses a model shipped inside the app. It covers English and the other languages written with the Latin alphabet, along with Hindi and Marathi in Devanagari, Chinese, Japanese and Korean. You choose which script to read in Settings, under <em>Text recognition</em>; Latin is the default, so switch to Devanagari before scanning a Hindi or Marathi page. It is not a universal, every-language engine, and Scannera does not claim to recognise scripts the bundled model was not built for.": [
+  "/ocr-scanner-android/"
+ ],
+ "Results depend on the scan": [
+  "/ocr-scanner-android/"
+ ],
+ "A flat, well-lit, in-focus page of printed text reads far better than a creased receipt photographed in dim light at an angle. Most disappointing OCR results are really disappointing capture results, so it is worth taking the shot again rather than fighting the output.": [
+  "/ocr-scanner-android/"
+ ],
+ "No accuracy figure is claimed": [
+  "/ocr-scanner-android/"
+ ],
+ "You will see scanning apps advertise a recognition accuracy percentage. Scannera does not, because the honest answer depends entirely on the page in front of you. Treat the output as a fast, useful draft and proofread anything that matters: a figure on an invoice, a reference number, a name.": [
+  "/ocr-scanner-android/"
+ ],
+ "Search only finds what was recognised": [
+  "/ocr-scanner-android/"
+ ],
+ "The in-app search looks through the text recognised inside your scans as well as document and folder names, so you can find a page by something written on it. It can only match words that were read correctly, though: a misread word on a faint or creased page won't turn up in search. For documents you'll need to find again, a clear scan helps, and so does a descriptive document name.": [
+  "/ocr-scanner-android/"
+ ],
+ "What people extract text from": [
+  "/ocr-scanner-android/"
+ ],
+ "Anywhere retyping is the slow part of the job: pulling a figure off an invoice, lifting a paragraph out of a printed report, getting notes into something you can edit.": [
+  "/ocr-scanner-android/"
+ ],
+ "Printed documents": [
+  "/ocr-scanner-android/"
+ ],
+ "Notes": [
+  "/ocr-scanner-android/"
+ ],
+ "Text recognition, answered": [
+  "/ocr-scanner-android/"
+ ],
+ "Does Scannera have OCR?": [
+  "/ocr-scanner-android/"
+ ],
+ "Yes. Scannera can recognise the text on a scanned page and return it as plain text you can copy or share. Recognition uses a model bundled inside the app rather than a web service.": [
+  "/ocr-scanner-android/"
+ ],
+ "Does the OCR work offline?": [
+  "/ocr-scanner-android/"
+ ],
+ "Yes. Because the recognition model ships inside the app, text recognition runs on your phone with no connection and no upload. You can recognise text in airplane mode.": [
+  "/ocr-scanner-android/"
+ ],
+ "Which languages does the OCR support?": [
+  "/ocr-scanner-android/"
+ ],
+ "The bundled model covers Latin-script languages, so English and the other languages written with the Latin alphabet, plus Hindi and Marathi, Chinese, Japanese and Korean. Pick the script in Settings, under Text recognition: Latin (the default), Devanagari for Hindi and Marathi, Chinese, Japanese or Korean. Scannera does not claim to recognise scripts the bundled model was not built for.": [
+  "/ocr-scanner-android/"
+ ],
+ "How accurate is the text recognition?": [
+  "/ocr-scanner-android/"
+ ],
+ "Scannera does not publish an accuracy figure, because the honest answer depends on the page. A flat, well-lit, in-focus page of printed text reads far better than a creased receipt photographed in dim light. Treat the output as a fast draft and proofread anything that matters.": [
+  "/ocr-scanner-android/"
+ ],
+ "Are my documents uploaded for text recognition?": [
+  "/ocr-scanner-android/"
+ ],
+ "No. Recognition happens on the device, so there is no upload step. Scannera does use the network in three other places: verifying a Pro purchase through Google Play, syncing Google Drive backup if you have enabled it, and sending anonymous crash reports and usage analytics that contain no document content.": [
+  "/ocr-scanner-android/"
+ ],
+ "What can I do with the recognised text?": [
+  "/ocr-scanner-android/"
+ ],
+ "The extracted text can be copied, shared and searched as plain text, so it can go straight into an email, a note, a message or a document. The scanned page itself is unaffected, so you keep the PDF as well as the words.": [
+  "/ocr-scanner-android/"
+ ],
+ "Can I search inside my scanned documents?": [
+  "/ocr-scanner-android/"
+ ],
+ "Yes. The in-app search runs across the text recognised inside your scans as well as document and folder names, so you can find a page by something written on it.": [
+  "/ocr-scanner-android/"
+ ],
+ "Can I run OCR on a PDF I already have?": [
+  "/ocr-scanner-android/"
+ ],
+ "You can import existing PDFs and images from your device into Scannera and work with them alongside your scans. Recognition runs on the device either way, with no upload.": [
+  "/ocr-scanner-android/"
+ ],
+ "Get the words, not just the picture.": [
+  "/ocr-scanner-android/"
+ ],
+ "Install <a href=\"/\">Scannera for Android</a> and pull text off a printed page without sending it anywhere.": [
+  "/ocr-scanner-android/"
+ ],
+ "OCR scanner for Android": [
+  "/ocr-scanner-android/"
+ ],
+ "The extracted text can be copied and shared as plain text, so it can go straight into an email, a note, a message or a document. The scanned page itself is unaffected, so you keep the PDF as well as the words.": [
+  "/ocr-scanner-android/"
+ ],
+ "Private Document Scanner | Scannera": [
+  "/private-document-scanner/"
+ ],
+ "Scannera is a private document scanner for Android. Scanning, OCR and PDF export run on your device, no account is needed, and cloud backup stays optional.": [
+  "/private-document-scanner/"
+ ],
+ "A private document scanner for Android. Processing runs on your device, no account is needed, and cloud backup stays optional.": [
+  "/private-document-scanner/"
+ ],
+ "<a href=\"/\">Scannera</a><span aria-hidden=\"true\">/</span>Private document scanner": [
+  "/private-document-scanner/"
+ ],
+ "No account. Nothing uploaded by default.": [
+  "/private-document-scanner/"
+ ],
+ "<em>Private</em> Document Scanner": [
+  "/private-document-scanner/"
+ ],
+ "Scannera processes your scans on your own phone. Capture, enhancement, text recognition, annotation and PDF export all run locally, there is no account to create, and cloud backup is something you switch on rather than something that happens to you.": [
+  "/private-document-scanner/"
+ ],
+ "Off": [
+  "/private-document-scanner/"
+ ],
+ "Drive backup, until you enable it": [
+  "/private-document-scanner/"
+ ],
+ "The premise": [
+  "/private-document-scanner/"
+ ],
+ "A document scanner designed for privacy": [
+  "/private-document-scanner/"
+ ],
+ "Think about what actually ends up in a scanning app. Passports and driving licences. Tax forms. Medical letters. Bank statements. Contracts with names and figures in them. The paperwork worth digitising is almost always the paperwork you would least like to hand to a stranger.": [
+  "/private-document-scanner/"
+ ],
+ "Plenty of scanning apps treat that material as something to be uploaded: processed on a server, stored in an account, tied to an email address. Scannera is built the other way round. The processing happens on the phone that took the picture, there is no account to create, and there is no Scannera server holding your documents, because one was never built.": [
+  "/private-document-scanner/"
+ ],
+ "What that leaves is an app that behaves like a tool rather than a service: your files sit in your device's own storage under Android's application sandbox, and they stay there until you export them, back them up deliberately, or delete them. Uninstalling the app clears its local files, cached data and settings from the device.": [
+  "/private-document-scanner/"
+ ],
+ "Your scans are processed on your device": [
+  "/private-document-scanner/"
+ ],
+ "Not “encrypted in transit”, not “deleted after 24 hours”, simply never sent in the first place.": [
+  "/private-document-scanner/"
+ ],
+ "Scanning": [
+  "/private-document-scanner/"
+ ],
+ "The camera feed is processed in memory on the device as you frame the shot. It is not recorded or transmitted anywhere.": [
+  "/private-document-scanner/"
+ ],
+ "Image processing": [
+  "/private-document-scanner/"
+ ],
+ "Edge detection, perspective correction, shadow removal and the five image filters all run locally on your phone's own hardware.": [
+  "/private-document-scanner/"
+ ],
+ "Text recognition": [
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "OCR uses a model bundled inside the app, so pages are read on the device. There is more on how that works and where its limits are on the <a href=\"/ocr-scanner-android/\">OCR scanner</a> page.": [
+  "/private-document-scanner/"
+ ],
+ "Annotation and signing": [
+  "/private-document-scanner/"
+ ],
+ "Drawing, highlighting, text, shapes, notes and signature placement happen in the app. Signatures you save stay in your device's own library.": [
+  "/private-document-scanner/"
+ ],
+ "PDF export": [
+  "/private-document-scanner/"
+ ],
+ "Pages are assembled into a PDF and written to your device. The finished file goes only where you choose to send it. See the <a href=\"/pdf-scanner-android/\">PDF scanner</a> page for that workflow.": [
+  "/private-document-scanner/"
+ ],
+ "QR and barcode reading": [
+  "/private-document-scanner/"
+ ],
+ "Codes are decoded on device as the camera sees them, and generated QR codes are built inside the app. Their contents are not indexed or stored elsewhere.": [
+  "/private-document-scanner/"
+ ],
+ "No sign-up": [
+  "/private-document-scanner/"
+ ],
+ "No account required": [
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "There is no registration screen. No email address, no password, no profile, no phone number, and no “continue with” button before you can scan something. Install the app and the camera is ready.": [
+  "/private-document-scanner/"
+ ],
+ "That is worth more than the convenience. An account is the thing that links a pile of documents to a person, and gives a company a reason to keep them. With no account, there is no user record to attach your scans to in the first place.": [
+  "/private-document-scanner/"
+ ],
+ "The only place a sign-in appears at all is Google Drive backup, and only if you choose to switch it on, and that signs you in to your own Google account, not to Scannera.": [
+  "/private-document-scanner/"
+ ],
+ "Because the processing is local, the whole scanning workflow runs with the network off. Capture, edge detection, filtering, OCR, annotation, signing, watermarking and PDF export all work in airplane mode, which is both a convenience and a fairly direct demonstration that the work really is happening on your phone.": [
+  "/private-document-scanner/"
+ ],
+ "The <a href=\"/offline-document-scanner-android/\">offline document scanner</a> page goes step by step through what runs locally and how that compares to cloud-based scanning.": [
+  "/private-document-scanner/"
+ ],
+ "The exception": [
+  "/private-document-scanner/"
+ ],
+ "The one feature that deliberately sends your documents somewhere. Here is exactly how it behaves.": [
+  "/private-document-scanner/"
+ ],
+ "<strong>It is optional.</strong> Scannera works completely without it.": [
+  "/private-document-scanner/"
+ ],
+ "<strong>It is off by default.</strong> Nothing is backed up unless you turn it on yourself.": [
+  "/private-document-scanner/"
+ ],
+ "<strong>You control it.</strong> Automatic backup and Wi-Fi-only transfer are both settings you choose.": [
+  "/private-document-scanner/"
+ ],
+ "<strong>Files go to your own Google Drive.</strong> They are synced between your device and your personal Google account. Scannera's developers do not receive, store or have access to your Google credentials or your backed-up files.": [
+  "/private-document-scanner/"
+ ],
+ "<strong>Access is limited.</strong> Scannera requests access only to the files it creates in your Drive, so it cannot see the rest of your Drive.": [
+  "/private-document-scanner/"
+ ],
+ "<strong>It uses the internet.</strong> This is a cloud feature, and it needs a connection to sync. Turning it on means your PDFs travel to Google's servers under your own account.": [
+  "/private-document-scanner/"
+ ],
+ "Files backed up this way stay in your Drive until you manage or delete them through your Google account. The full description is in the <a href=\"/privacy/\">privacy policy</a>.": [
+  "/private-document-scanner/"
+ ],
+ "Google Drive backup settings in Scannera, with auto backup, Wi-Fi only and notification toggles": [
+  "/private-document-scanner/"
+ ],
+ "Backup is a screen of switches you set yourself, all off until you turn them on.": [
+  "/private-document-scanner/"
+ ],
+ "Transparency": [
+  "/private-document-scanner/"
+ ],
+ "When Scannera does use the internet": [
+  "/private-document-scanner/"
+ ],
+ "An app that claimed never to touch the network would be easy to write and untrue. Scannera connects in exactly three situations, and none of them involves the contents of your documents:": [
+  "/private-document-scanner/"
+ ],
+ "<strong>Google Play Billing.</strong> Verifying the one-time Pro purchase. Payments are handled entirely by Google Play, and Scannera does not collect or store card details, banking credentials or billing addresses.": [
+  "/private-document-scanner/"
+ ],
+ "<strong>Google Drive sync.</strong> Only when you have enabled backup, as described above.": [
+  "/private-document-scanner/"
+ ],
+ "<strong>Diagnostics.</strong> Anonymous crash reports and usage analytics (crash logs, hardware model, Android version) used to fix problems across different devices. This contains no document content and no location data.": [
+  "/private-document-scanner/"
+ ],
+ "Everything else runs with the radio off.": [
+  "/private-document-scanner/"
+ ],
+ "Access control": [
+  "/private-document-scanner/"
+ ],
+ "Keeping documents off the internet does not help much if anyone holding your unlocked phone can open them. App Lock closes that gap: switch it on and Scannera requires your device screen lock (PIN, pattern, password or fingerprint) before it will open.": [
+  "/private-document-scanner/"
+ ],
+ "It uses Android's own authentication rather than a separate Scannera passcode, so there is no additional secret to set up, remember or lose, and the check is handled by the system rather than by the app.": [
+  "/private-document-scanner/"
+ ],
+ "Documents": [
+  "/private-document-scanner/"
+ ],
+ "What can you scan?": [
+  "/private-document-scanner/"
+ ],
+ "There are dedicated capture modes for documents, agreements, ID cards, driving licences, green cards, passports and business cards: the formats where getting the crop and the proportions right actually matters.": [
+  "/private-document-scanner/"
+ ],
+ "Contracts and agreements": [
+  "/private-document-scanner/"
+ ],
+ "Receipts and invoices": [
+  "/private-document-scanner/"
+ ],
+ "ID cards": [
+  "/private-document-scanner/"
+ ],
+ "Driving licences": [
+  "/private-document-scanner/"
+ ],
+ "Passports": [
+  "/private-document-scanner/"
+ ],
+ "Warranty certificates": [
+  "/private-document-scanner/"
+ ],
+ "Whiteboards": [
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "Lecture notes": [
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "Privacy, answered": [
+  "/private-document-scanner/"
+ ],
+ "Are my scanned documents uploaded anywhere?": [
+  "/private-document-scanner/"
+ ],
+ "Not in normal use. Scanning, image processing, text recognition, annotation and PDF export all happen on your device. The one exception is Google Drive backup, which is off by default; when you enable it, your PDFs are copied to your own Google account and nowhere else.": [
+  "/private-document-scanner/"
+ ],
+ "Do I need an account to use Scannera?": [
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "No. There is no registration, no email address, no password and no profile. Install the app and start scanning. A Google sign-in appears only if you choose to turn on Drive backup, and that signs you in to your own Google account rather than to Scannera.": [
+  "/private-document-scanner/"
+ ],
+ "Is Google Drive backup on by default?": [
+  "/private-document-scanner/"
+ ],
+ "No. It is optional and off until you switch it on. You also control whether backups happen automatically and whether they are restricted to Wi-Fi. When enabled, files go to your own Google Drive, and Scannera requests access only to the files it creates there.": [
+  "/private-document-scanner/"
+ ],
+ "Does Scannera ever use the internet?": [
+  "/private-document-scanner/"
+ ],
+ "Yes, in three places, none of which involves the contents of your documents: verifying the one-time Pro purchase through Google Play, syncing Google Drive backup if you have enabled it, and sending anonymous crash reports and usage analytics. That diagnostic data contains no document content and no location data.": [
+  "/private-document-scanner/"
+ ],
+ "Can I lock the app itself?": [
+  "/private-document-scanner/"
+ ],
+ "Yes. App Lock requires your device screen lock (PIN, pattern, password or fingerprint) before Scannera will open. It uses Android's own authentication rather than a separate passcode, so there is no extra secret to set up or lose.": [
+  "/private-document-scanner/"
+ ],
+ "What happens to my documents if I uninstall Scannera?": [
+  "/private-document-scanner/"
+ ],
+ "Uninstalling removes the app's local files, cached data and settings from your device. Anything you exported elsewhere, or backed up to your own Google Drive, stays where you put it and is managed through your Google account.": [
+  "/private-document-scanner/"
+ ],
+ "Does Scannera sell or share my data?": [
+  "/private-document-scanner/"
+ ],
+ "No. Scannera does not sell, rent or trade personal data or document content. The only third-party services involved are Google Play Billing for purchases and the Google Drive API for backups you have chosen to enable.": [
+  "/private-document-scanner/"
+ ],
+ "Can I use Scannera completely offline?": [
+  "/private-document-scanner/"
+ ],
+ "Yes. With Drive backup left off, the entire scanning workflow (capture, correction, filtering, OCR, annotation, signing, watermarking and PDF export) runs in airplane mode.": [
+  "/private-document-scanner/"
+ ],
+ "Your paperwork is nobody else's business.": [
+  "/private-document-scanner/"
+ ],
+ "Install <a href=\"/\">Scannera for Android</a> and scan without handing your documents to a server.": [
+  "/private-document-scanner/"
+ ],
+ "Private document scanner": [
+  "/private-document-scanner/"
+ ],
+ "Offline Document Scanner for Android | Scannera": [
+  "/offline-document-scanner-android/"
+ ],
+ "Scan documents, create PDFs and extract text offline with Scannera for Android. Your scans stay on your device with no account or cloud upload required.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Scan documents, create PDFs and extract text offline with Scannera for Android. No account, no cloud upload required.": [
+  "/offline-document-scanner-android/"
+ ],
+ "<a href=\"/\">Scannera</a><span aria-hidden=\"true\">/</span>Offline document scanner for Android": [
+  "/offline-document-scanner-android/"
+ ],
+ "Works in airplane mode": [
+  "/offline-document-scanner-android/"
+ ],
+ "Offline <em>Document Scanner</em> for Android": [
+  "/offline-document-scanner-android/"
+ ],
+ "Scannera turns your Android phone into a document scanner that captures, cleans up, reads and exports paperwork without an internet connection. Scanning, OCR and PDF export all run on the device, there is no account to create, and nothing is uploaded unless you switch on Google Drive backup yourself.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Capture, edit and export with no signal": [
+  "/offline-document-scanner-android/"
+ ],
+ "OCR and PDF creation run locally": [
+  "/offline-document-scanner-android/"
+ ],
+ "Optional": [
+  "/offline-document-scanner-android/"
+ ],
+ "Google Drive backup, off by default": [
+  "/offline-document-scanner-android/"
+ ],
+ "What makes Scannera an offline document scanner?": [
+  "/offline-document-scanner-android/"
+ ],
+ "“Offline” only means something if the work actually happens on your phone. In Scannera, it does.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Every step of a normal scanning session runs on your Android device, using the phone's own camera and processor. With the app installed you can put the phone in airplane mode and still complete a full document from capture to exported PDF:": [
+  "/offline-document-scanner-android/"
+ ],
+ "<strong>Document capture.</strong> The camera preview and shutter, including the dedicated modes for documents, agreements, ID cards, licences, passports and business cards.": [
+  "/offline-document-scanner-android/"
+ ],
+ "<strong>Edge detection and perspective correction.</strong> Page borders are found and the skew is straightened locally.": [
+  "/offline-document-scanner-android/"
+ ],
+ "<strong>Image filtering.</strong> Original, Grayscale, Black &amp; White, Magic Color and Auto Enhance are applied on the device.": [
+  "/offline-document-scanner-android/"
+ ],
+ "<strong>OCR.</strong> Text recognition uses a model bundled with the app, so no page is sent away to be read.": [
+  "/offline-document-scanner-android/"
+ ],
+ "<strong>Annotation and signatures.</strong> Drawing, highlighting, text, shapes, notes and signature placement.": [
+  "/offline-document-scanner-android/"
+ ],
+ "<strong>Watermarking.</strong> Your own text is stamped onto exports before they leave the app.": [
+  "/offline-document-scanner-android/"
+ ],
+ "<strong>PDF creation and export.</strong> Single and multi-page PDFs are assembled and written locally, then shared wherever you choose.": [
+  "/offline-document-scanner-android/"
+ ],
+ "A connection is only needed for two things: buying the one-time <a href=\"/#pricing\">Pro upgrade</a> through Google Play, and syncing Google Drive backup if you have turned it on. Scannera also sends anonymous crash reports and usage analytics, never your documents. The <a href=\"/privacy/\">privacy policy</a> sets out exactly what that covers.": [
+  "/offline-document-scanner-android/"
+ ],
+ "The case for it": [
+  "/offline-document-scanner-android/"
+ ],
+ "Why use an offline document scanner?": [
+  "/offline-document-scanner-android/"
+ ],
+ "No internet required": [
+  "/offline-document-scanner-android/"
+ ],
+ "Aeroplanes, basements, site offices, classrooms, trains and patchy rural coverage are all ordinary places to need a scan. Scannera does not wait for a signal to finish the job.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Better privacy": [
+  "/offline-document-scanner-android/"
+ ],
+ "Tax forms, medical letters, contracts and IDs are processed on your own hardware rather than being handed to someone else's scanning service to read.": [
+  "/offline-document-scanner-android/"
+ ],
+ "There is no sign-up, no email and no profile. Install the app and the scanner is ready. Nothing is gated behind registration.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Fast local processing": [
+  "/offline-document-scanner-android/"
+ ],
+ "Pages are not uploaded and downloaded again to be enhanced or read, so a batch of scans finishes at the speed of your phone rather than your connection.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Fewer places for data to sit": [
+  "/offline-document-scanner-android/"
+ ],
+ "Files that were never uploaded do not need to be tracked down and deleted later. What stays on your device stays under your control.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Cloud backup still available": [
+  "/offline-document-scanner-android/"
+ ],
+ "Offline processing does not mean no backup. Turn on Google Drive backup and finished PDFs copy to your own Google account, on Wi-Fi only if you prefer.": [
+  "/offline-document-scanner-android/"
+ ],
+ "What you can do without a connection": [
+  "/offline-document-scanner-android/"
+ ],
+ "The tools that matter most to offline scanning, all part of the <a href=\"/\">Scannera document scanner</a>.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Automatic document detection": [
+  "/offline-document-scanner-android/"
+ ],
+ "Page boundaries are found as you frame the shot, and perspective skew is corrected so a photo taken at an angle comes out square.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Multi-page PDF scanning": [
+  "/offline-document-scanner-android/"
+ ],
+ "Batch mode captures page after page in one session, reviews them together, and exports the set as a single PDF. Free scans have a page limit per batch; Pro removes it. More on the <a href=\"/pdf-scanner-android/\">PDF scanner</a>.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Offline OCR": [
+  "/offline-document-scanner-android/"
+ ],
+ "Text is recognised with an OCR model bundled inside the app, so a scan can be turned into copyable text with no connection and no upload.": [
+  "/offline-document-scanner-android/"
+ ],
+ "PDF annotation and signatures": [
+  "/offline-document-scanner-android/"
+ ],
+ "Draw, highlight, add text, shapes, arrows, dates and sticky notes, and place a signature you drew, typed or photographed, on your scans or on PDFs you import.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Stamp your own text across exported PDFs and shared images, useful for marking a contract as a copy before you send it on.": [
+  "/offline-document-scanner-android/"
+ ],
+ "The camera reads standard QR code and barcode formats on device, and the generator turns any text or link into a QR code.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Require your device screen lock (PIN, pattern, password or fingerprint) before the app will open, so a borrowed phone does not open your paperwork.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Import and organise": [
+  "/offline-document-scanner-android/"
+ ],
+ "Pull in PDFs and images already on your device, sort everything into colour-coded folders, and find documents by the words inside them.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Five capture filters": [
+  "/offline-document-scanner-android/"
+ ],
+ "Original, Grayscale, Black &amp; White, Magic Color and Auto Enhance clean up contrast and readability before the page is exported.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Offline OCR on Android": [
+  "/offline-document-scanner-android/"
+ ],
+ "Scannera can recognise the text in a scanned page using an OCR model that ships inside the app. Because the model is on the device, recognition works with no connection and the page itself is never sent anywhere to be read.": [
+  "/offline-document-scanner-android/"
+ ],
+ "The bundled model recognises Latin-script text along with Hindi and Marathi, Chinese, Japanese and Korean. It is not a universal, every-language engine, and like any OCR its results depend on the quality of the scan: a flat, well-lit, in-focus page reads far better than a creased receipt photographed in the dark. Expect to proofread the output rather than trust it blindly.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Once a page has been recognised, the extracted text can be copied and shared as plain text, so it can go straight into an email, a note or a document. The in-app search also runs across the recognised text inside your scans, not just document and folder names. The <a href=\"/ocr-scanner-android/\">OCR scanner</a> page goes further into how recognition works and where its limits are.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Your documents stay on your device": [
+  "/offline-document-scanner-android/"
+ ],
+ "Scanning, editing and filtering, text recognition, annotation and signing, and PDF generation all happen locally on your Android phone. There is no account, no profile and no upload step in a normal scanning session. The file you export is written on your device and goes only where you send it.": [
+  "/offline-document-scanner-android/"
+ ],
+ "There is one deliberate exception, and it is worth stating plainly. <strong>Google Drive backup is optional and off by default.</strong> If you turn it on, Scannera signs in to your Google account and copies your scanned PDFs to <em>your</em> Drive automatically, and over Wi-Fi only if you prefer. It asks for access to the files it creates in your Drive, not the rest of your Drive. Nothing goes to a Scannera server; there isn't one for your documents.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Scannera is also not an app that never touches the internet. It uses a connection to verify a Pro purchase through Google Play, to sync Drive backups when you have enabled them, and to send anonymous crash reports and usage analytics that help fix problems across different Android devices. That diagnostic data contains no document content. The <a href=\"/privacy/\">Scannera privacy policy</a> spells out each of these in detail, and the <a href=\"/private-document-scanner/\">private document scanner</a> page covers the architecture behind them.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Comparison": [
+  "/offline-document-scanner-android/"
+ ],
+ "Offline scanner vs cloud-based scanner": [
+  "/offline-document-scanner-android/"
+ ],
+ "Both approaches are legitimate, and they trade off differently. Here is roughly how they compare.": [
+  "/offline-document-scanner-android/"
+ ],
+ "A general comparison of the two approaches. Individual apps differ, so check what any specific scanner actually does.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Offline processing": [
+  "/offline-document-scanner-android/"
+ ],
+ "Cloud-based processing": [
+  "/offline-document-scanner-android/"
+ ],
+ "Internet required": [
+  "/offline-document-scanner-android/"
+ ],
+ "Not needed for capture, editing, OCR or PDF export": [
+  "/offline-document-scanner-android/"
+ ],
+ "Needed for the steps that run on the provider's servers": [
+  "/offline-document-scanner-android/"
+ ],
+ "Document processing": [
+  "/offline-document-scanner-android/"
+ ],
+ "Runs on your phone's own hardware": [
+  "/offline-document-scanner-android/"
+ ],
+ "Runs on remote servers after the page is uploaded": [
+  "/offline-document-scanner-android/"
+ ],
+ "Privacy considerations": [
+  "/offline-document-scanner-android/"
+ ],
+ "Document content stays on the device unless you export or back it up": [
+  "/offline-document-scanner-android/"
+ ],
+ "Document content is transmitted to, and handled by, a third party": [
+  "/offline-document-scanner-android/"
+ ],
+ "Account requirement": [
+  "/offline-document-scanner-android/"
+ ],
+ "Often none; Scannera needs none": [
+  "/offline-document-scanner-android/"
+ ],
+ "Usually an account, since files are tied to it": [
+  "/offline-document-scanner-android/"
+ ],
+ "Works in poor connectivity": [
+  "/offline-document-scanner-android/"
+ ],
+ "Yes; speed depends on the device, not the signal": [
+  "/offline-document-scanner-android/"
+ ],
+ "Degrades or stalls when the connection is weak": [
+  "/offline-document-scanner-android/"
+ ],
+ "Cloud backup": [
+  "/offline-document-scanner-android/"
+ ],
+ "Optional and separate from processing; in Scannera, your own Google Drive": [
+  "/offline-document-scanner-android/"
+ ],
+ "Typically built in, and often the default place files live": [
+  "/offline-document-scanner-android/"
+ ],
+ "Who can use an offline document scanner?": [
+  "/offline-document-scanner-android/"
+ ],
+ "Students handing in assignments, professionals filing expenses, small businesses keeping their own records, travellers away from reliable data, teachers digitising handouts, office workers clearing a paper tray, and anyone whose paperwork is nobody else's business.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Assignments": [
+  "/offline-document-scanner-android/"
+ ],
+ "ID documents": [
+  "/offline-document-scanner-android/"
+ ],
+ "Offline scanning, answered": [
+  "/offline-document-scanner-android/"
+ ],
+ "Does Scannera work without internet?": [
+  "/offline-document-scanner-android/"
+ ],
+ "Yes. Capture, edge detection, filtering, OCR, annotation, signing, watermarking and PDF export all work with no connection, so you can complete a document in airplane mode. A connection is only needed to buy the one-time Pro upgrade through Google Play, to sync Google Drive backup if you have enabled it, and to send anonymous diagnostics.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Can I create PDFs offline?": [
+  "/offline-document-scanner-android/"
+ ],
+ "Yes. Scanned pages are assembled and written into a PDF on your device, including multi-page documents captured in batch mode. Free scans are limited to a set number of pages per batch and Pro removes that limit, but neither the free nor the Pro export needs a connection.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Does Scannera have offline OCR?": [
+  "/offline-document-scanner-android/"
+ ],
+ "Yes. Text recognition uses an OCR model bundled with the app, so it runs on the device with no upload. The bundled model covers Latin-script text plus Hindi and Marathi, Chinese, Japanese and Korean, and accuracy depends on how clear the scan is, so proofread anything important. Pick the script in Settings, under Text recognition: Latin (the default), Devanagari for Hindi and Marathi, Chinese, Japanese or Korean. Recognised text can be copied, shared and searched as plain text.": [
+  "/offline-document-scanner-android/"
+ ],
+ "No. There is no sign-up, no email and no profile. Install the app and start scanning. A Google sign-in is only involved if you choose to turn on Drive backup.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Are my documents uploaded anywhere?": [
+  "/offline-document-scanner-android/"
+ ],
+ "Not in normal use. Scanning, editing, OCR and PDF generation all happen on your device. The exception is Google Drive backup, which is off by default; when you enable it, your PDFs are copied to your own Google account and nowhere else, and Scannera can only see the files it creates there. Anonymous crash reports and usage analytics are sent, never your documents. See the <a href=\"/privacy/\">privacy policy</a> for the detail.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Can I annotate PDFs offline?": [
+  "/offline-document-scanner-android/"
+ ],
+ "Yes. Drawing, highlighting, text, shapes, arrows, dates, sticky notes and signatures all work without a connection, on scans you have just taken and on PDFs you import from your device.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Is Scannera available for Android?": [
+  "/offline-document-scanner-android/"
+ ],
+ "Yes. Scannera runs on Android 8.0 and later and is available on Google Play. It is free to use, with an optional one-time Pro upgrade and no subscription.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Scan offline. Keep the paperwork yours.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Get <a href=\"/\">Scannera for Android</a> and turn your phone into a document scanner that works with or without a signal.": [
+  "/offline-document-scanner-android/"
+ ],
+ "Offline document scanner for Android": [
+  "/offline-document-scanner-android/"
+ ],
+ "Not in normal use. Scanning, editing, OCR and PDF generation all happen on your device. The exception is Google Drive backup, which is off by default; when you enable it, your PDFs are copied to your own Google account and nowhere else, and Scannera can only see the files it creates there. Anonymous crash reports and usage analytics are sent, never your documents. See the privacy policy for the detail.": [
+  "/offline-document-scanner-android/"
+ ]
+}

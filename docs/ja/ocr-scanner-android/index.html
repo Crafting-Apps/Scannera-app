@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Android 向けOCRスキャナー | Scannera</title>
+<meta name="description" content="Android 向け Scannera の端末上のOCRで、スキャンしたページから文字を抽出。認識はオフラインで行われ、アップロードは不要。文字は自由にコピーや共有ができます。">
+<link rel="canonical" href="https://scannera.in/ja/ocr-scanner-android/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://scannera.in/ocr-scanner-android/">
+<link rel="alternate" hreflang="ja" href="https://scannera.in/ja/ocr-scanner-android/">
+<link rel="alternate" hreflang="ko" href="https://scannera.in/ko/ocr-scanner-android/">
+<link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/ocr-scanner-android/">
+<link rel="alternate" hreflang="es" href="https://scannera.in/es/ocr-scanner-android/">
+<link rel="alternate" hreflang="it" href="https://scannera.in/it/ocr-scanner-android/">
+<link rel="alternate" hreflang="de" href="https://scannera.in/de/ocr-scanner-android/">
+<link rel="alternate" hreflang="fr" href="https://scannera.in/fr/ocr-scanner-android/">
+<link rel="alternate" hreflang="x-default" href="https://scannera.in/ocr-scanner-android/">
+<!--/hreflang-->
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#FAF6EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A1022" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/assets/icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scannera">
+<meta property="og:url" content="https://scannera.in/ja/ocr-scanner-android/">
+<meta property="og:title" content="Android 向けOCRスキャナー | Scannera">
+<meta property="og:description" content="Android 向け Scannera の端末上のOCRで、スキャンしたページから文字を抽出。認識はオフラインで、アップロードなし。">
+<meta property="og:image" content="https://scannera.in/assets/icon.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="Scannera アプリのアイコン">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Android 向けOCRスキャナー | Scannera">
+<meta name="twitter:description" content="Android 向け Scannera の端末上のOCRで、スキャンしたページから文字を抽出。認識はオフラインで、アップロードなし。">
+<meta name="twitter:image" content="https://scannera.in/assets/icon.png">
+<meta name="twitter:image:alt" content="Scannera アプリのアイコン">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<!--cjk-font--><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet"><!--/cjk-font-->
+
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/ja/"><img src="/assets/icon-64.png" alt="" width="30" height="30">Scannera</a>
+    <nav>
+      <a href="/ja/#how" class="hide-sm">機能</a>
+      <a href="/ja/#privacy" class="hide-sm">プライバシー</a>
+      <a href="/ja/#pricing" class="hide-sm">料金</a>
+      <a class="hide-sm" href="/blog/">ブログ</a>
+      <!--lang-switch--><details class="lang-switch"><summary aria-label="言語: 日本語" title="言語"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg><span class="lang-code">JA</span></summary><ul><li><a href="/ocr-scanner-android/" hreflang="en" lang="en">English</a></li><li><a href="/ja/ocr-scanner-android/" hreflang="ja" lang="ja" aria-current="true">日本語</a></li><li><a href="/ko/ocr-scanner-android/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/zh/ocr-scanner-android/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/es/ocr-scanner-android/" hreflang="es" lang="es">Español</a></li><li><a href="/it/ocr-scanner-android/" hreflang="it" lang="it">Italiano</a></li><li><a href="/de/ocr-scanner-android/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/ocr-scanner-android/" hreflang="fr" lang="fr">Français</a></li></ul></details><!--/lang-switch-->
+      <a class="btn sm" href="https://play.google.com/store/apps/details?id=com.craftingapps.scannera">アプリを入手</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <nav class="wrap crumbs" aria-label="パンくずリスト">
+    <a href="/ja/">Scannera</a><span aria-hidden="true">/</span>Android 向けOCRスキャナー
+  </nav>
+
+  <section class="hero wrap">
+    <span class="pill"><span class="dot"></span>文字認識はスマートフォン上で</span>
+    <h1>Android 向け<em>OCRスキャナー</em></h1>
+    <p class="lede">Scannera は、アプリに内蔵されたOCRモデルでスキャンしたページの文字を読み取ります。認識はスマートフォン上で行われ、アップロードも接続も不要です。結果はプレーンテキストとして返され、どこにでもコピー、共有、貼り付けできます。</p>
+    <div class="cta">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.craftingapps.scannera">Scannera をダウンロード</a>
+      <a class="btn ghost" href="/ja/">Scannera を見る</a>
+    </div>
+    <p class="meta">Android 8.0 以降 · 無料で使える · 買い切りの Pro アップグレード（任意）</p>
+    <div class="hero-shot">
+      <div class="phone"><img src="/assets/ui/ocr.webp" alt="Scannera のオフラインOCR：スキャンした請求書で認識した文字を選択し、コピーオプションを表示" width="731" height="1463" fetchpriority="high" decoding="async"></div>
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-top:24px">
+    <div class="strip">
+      <div><b>端末上</b><span>文字認識はスマートフォン上で</span></div>
+      <div><b>オフライン</b><span>接続不要、アップロードなし</span></div>
+      <div><b>6種類の文字</b><span>ラテン文字、デーヴァナーガリー文字、中国語、日本語、韓国語</span></div>
+      <div><b>プレーンテキスト</b><span>結果をコピーまたは共有</span></div>
+    </div>
+  </section>
+
+
+  <section class="wrap">
+    <div class="head">
+      <div class="eyebrow">基本</div>
+      <h2>OCRスキャナーとは？</h2>
+    </div>
+    <div class="prose">
+      <p>ページを撮影すると、スマートフォンは文字の「画像」を保存します。何が書いてあるかはわかりません。ソフトウェアにとって、その文は明暗のパターンにすぎず、木の写真と変わりません。</p>
+      <p>OCR（光学文字認識）は、その隔たりを埋めるステップです。ページ上の形を見て、それがどの文字かを判断し、実際のテキストを返します。眺めるだけのピクセルではなく、選択、コピー、貼り付け、検索ができる文字です。</p>
+      <p>OCRスキャナーとは、そのステップを組み込んだスキャナーのことです。印刷されたページに向ければ、画像だけでなく言葉も手に入ります。</p>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="head">
+      <div class="eyebrow">端末上</div>
+      <h2>オフラインで動くOCR</h2>
+      <p>ここが、Scannera の文字認識をほかの多くのアプリと違うものにしている部分です。</p>
+    </div>
+    <div class="prose">
+      <p>OCRアプリの多くは、Web サービスの薄い外側にすぎません。ページはアップロードされ、他社のサーバーで認識され、テキストが送り返されます。それでも動きますが、読み取る書類はすべて外部へ送られ、電波が途切れれば何も起きません。</p>
+      <p>Scannera は認識モデルをアプリに内蔵しています。処理はスマートフォン自身のプロセッサで行われ、それによって次の2つが言えます：</p>
+      <ul>
+        <li><strong>接続なしで動きます。</strong>機内モードでも、地下でも、トンネルを走る電車の中でも文字を認識できます。</li>
+        <li><strong>ページはどこにも送られません。</strong>認識にアップロードの工程はありません。アップロード先がないのですから。</li>
+      </ul>
+      <p>トレードオフは、モデルがアプリに同梱できるほど小さくなければならないことで、それがこのページの後半で説明する制限につながっています。Scannera のほかのどの機能が同じように動くかは、<a href="/ja/offline-document-scanner-android/">オフライン書類スキャナー</a>のページで紹介しています。</p>
+    </div>
+    <figure class="shot">
+      <div class="phone"><img src="/assets/ui/ocr.webp" alt="Scannera のオフラインOCR：スキャンした請求書で認識した文字を選択し、コピーオプションを表示" width="731" height="1463" loading="lazy" decoding="async"></div>
+      <figcaption>スキャンした請求書で認識した文字を選択し、コピーできる状態に。</figcaption>
+    </figure>
+  </section>
+
+  <section class="wrap">
+    <div class="head">
+      <div class="eyebrow">ワークフロー</div>
+      <h2>スキャンした書類から文字を抽出</h2>
+    </div>
+    <div class="prose">
+      <ol class="steps">
+        <li><strong>ページをスキャンまたは取り込み。</strong>カメラで撮影するか、端末にあるPDFや画像を取り込みます。まず輪郭検出と台形補正でまっすぐにします。これは思っている以上に認識の精度を左右します。</li>
+        <li><strong>認識を実行。</strong>内蔵モデルがスマートフォン上でページを読み取ります。アップロードも、サーバーの待ち時間もありません。</li>
+        <li><strong>結果を確認。</strong>返ってきた文字をページと照らし合わせて読みます。OCRは最善を尽くすものであり、保証ではありません。そして、多くの人が飛ばしてしまうのがこのステップです。</li>
+        <li><strong>コピーまたは共有。</strong>認識した文字をプレーンテキストとして、メール、メモ、メッセージなど、画像ではなく言葉が必要な場所に持ち出せます。</li>
+      </ol>
+      <p>スキャンそのものには何の影響もありません。いつもどおりフィルターや注釈を加えたページの<a href="/ja/pdf-scanner-android/">PDF</a>はそのまま手元に残ります。認識した文字はそれに代わるものではなく、それに加えて手に入るものです。</p>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="band">
+      <div class="head">
+        <div class="eyebrow">プライバシー</div>
+        <h2>書類をアップロードしないOCR</h2>
+      </div>
+      <div class="prose">
+        <p>OCRにかける価値のある書類は、たいてい軽いものではありません。口座番号の入った請求書、医師からの手紙、契約書、住所の書かれた書式など。認識が端末上で行われるということは、それらのページを読み取りのためにどこかへ送るのではなく、今ある場所で読み取るということです。</p>
+        <p>スマートフォンから何も出ていかないと言えば言い過ぎなので、正直にお伝えします。Scannera がネットワークを使うのは3か所で、どれも文字認識ではありません：Google Play での Pro 購入の確認、オンにした場合の Google ドライブ バックアップの同期、匿名のクラッシュレポートと利用状況の分析データの送信です。その診断データに書類の内容は含まれません。</p>
+        <p>Google ドライブ バックアップは任意で初期設定ではオフ、有効にするとファイルはご自身の Google アカウントにコピーされます。仕組みは<a href="/ja/private-document-scanner/">プライベート書類スキャナー</a>のページで、各ネットワーク利用の詳細は<a href="/privacy/">プライバシーポリシー</a>で説明しています。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="head">
+      <div class="eyebrow">正直にお伝えします</div>
+      <h2>OCRの制限</h2>
+      <p>文字認識は本当に便利で、本当に完璧ではありません。限界を知っておけば、思わぬがっかりを避けられます。</p>
+    </div>
+    <div class="prose">
+      <h3>内蔵モデルが対応する文字</h3>
+      <p>認識にはアプリに内蔵されたモデルを使います。英語をはじめとするラテン文字で書かれる言語に加え、デーヴァナーガリー文字のヒンディー語とマラーティー語、中国語、日本語、韓国語に対応しています。読み取る文字の種類は［設定］の<em>［文字認識］</em>で選べます。初期設定はラテン文字なので、ヒンディー語やマラーティー語のページをスキャンする前にデーヴァナーガリー文字に切り替えてください。あらゆる言語に対応する万能エンジンではなく、Scannera は内蔵モデルが想定していない文字を認識できるとは主張していません。</p>
+      <h3>結果はスキャン次第</h3>
+      <p>平らで明るく、ピントの合った印刷文書のページは、薄暗い場所で斜めに撮ったしわくちゃのレシートよりはるかによく読み取れます。期待外れのOCR結果の多くは、実は撮影の問題です。出力と格闘するより、撮り直すほうが価値があります。</p>
+      <h3>精度の数値はうたいません</h3>
+      <p>認識精度を何パーセントと宣伝するスキャンアプリもあります。Scannera はそうしません。正直な答えは目の前のページ次第だからです。出力は速くて便利な下書きとして扱い、重要なものは必ず確認してください：請求書の金額、参照番号、名前など。</p>
+      <h3>検索で見つかるのは認識された文字だけ</h3>
+      <p>アプリ内検索は、書類名やフォルダ名に加え、スキャン内で認識した文字も対象にするので、書かれている内容からページを見つけられます。ただし一致するのは正しく読み取れた言葉だけです。薄いページやしわのあるページで誤認識された言葉は検索に出てきません。あとで探す必要のある書類は、鮮明にスキャンし、内容がわかる書類名を付けておくと役立ちます。</p>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="head">
+      <div class="eyebrow">活用例</div>
+      <h2>文字の抽出によく使われるもの</h2>
+      <p>打ち直すのが手間になるあらゆる場面で：請求書から数字を拾う、印刷されたレポートから段落を抜き出す、ノートを編集できる形にする。</p>
+    </div>
+    <ul class="tags">
+      <li>請求書</li>
+      <li>レシート</li>
+      <li>印刷文書</li>
+      <li>ノート</li>
+      <li>申込書・書式</li>
+      <li>ビジネス文書</li>
+      <li>レポート</li>
+      <li>名刺</li>
+    </ul>
+  </section>
+
+
+  <section id="faq" class="wrap">
+    <div class="head">
+      <div class="eyebrow">よくある質問</div>
+      <h2>文字認識のよくある質問</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>Scannera にOCRはありますか？</summary>
+        <p>はい。Scannera はスキャンしたページの文字を認識し、コピーや共有ができるプレーンテキストとして返します。認識には Web サービスではなく、アプリに内蔵されたモデルを使います。</p>
+      </details>
+      <details>
+        <summary>OCRはオフラインで動きますか？</summary>
+        <p>はい。認識モデルがアプリに内蔵されているので、文字認識はスマートフォン上で、接続なし・アップロードなしで動きます。機内モードでも文字を認識できます。</p>
+      </details>
+      <details>
+        <summary>OCRはどの言語に対応していますか？</summary>
+        <p>内蔵モデルは、英語をはじめとするラテン文字の言語に加え、ヒンディー語とマラーティー語、中国語、日本語、韓国語に対応しています。文字の種類は［設定］の［文字認識］で選べます：ラテン文字（初期設定）、ヒンディー語・マラーティー語用のデーヴァナーガリー文字、中国語、日本語、韓国語。Scannera は内蔵モデルが想定していない文字を認識できるとは主張していません。</p>
+      </details>
+      <details>
+        <summary>文字認識の精度はどのくらいですか？</summary>
+        <p>Scannera は精度の数値を公表していません。正直な答えはページ次第だからです。平らで明るく、ピントの合った印刷文書のページは、薄暗い場所で撮ったしわくちゃのレシートよりはるかによく読み取れます。出力は速い下書きとして扱い、重要なものは必ず確認してください。</p>
+      </details>
+      <details>
+        <summary>文字認識のために書類がアップロードされますか？</summary>
+        <p>いいえ。認識は端末上で行われるので、アップロードの工程はありません。Scannera がネットワークを使うのはほかの3か所です：Google Play での Pro 購入の確認、有効にした場合の Google ドライブ バックアップの同期、書類の内容を含まない匿名のクラッシュレポートと利用状況の分析データの送信。</p>
+      </details>
+      <details>
+        <summary>認識した文字で何ができますか？</summary>
+        <p>抽出した文字はプレーンテキストとしてコピー、共有、検索できるので、そのままメール、メモ、メッセージ、文書に使えます。スキャンしたページそのものは変わらないので、PDFと文字の両方が手元に残ります。</p>
+      </details>
+      <details>
+        <summary>スキャンした書類の中を検索できますか？</summary>
+        <p>はい。アプリ内検索は、書類名やフォルダ名に加え、スキャン内で認識した文字も対象にするので、書かれている内容からページを見つけられます。</p>
+      </details>
+      <details>
+        <summary>手持ちのPDFにOCRをかけられますか？</summary>
+        <p>端末にある既存のPDFや画像を Scannera に取り込み、スキャンと一緒に扱えます。どちらの場合も認識は端末上で行われ、アップロードはありません。</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="wrap final dark">
+    <h2>画像だけでなく、言葉を手に入れよう。</h2>
+    <p><a href="/ja/">Android 版 Scannera</a> をインストールして、印刷されたページの文字を、どこにも送らずに取り出しましょう。</p>
+    <div class="cta">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.craftingapps.scannera">Google Play でダウンロード</a>
+      <a class="btn ghost" href="/ja/">Scannera を見る</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Crafting Apps · Scannera · Android 向け書類スキャナー</div>
+    <nav>
+      <a href="/ja/">ホーム</a>
+      <a href="/ja/#how">機能</a>
+      <a href="/ja/#pricing">料金</a>
+      <a href="/ja/compare/">比較</a>
+      <a href="/blog/">ブログ</a>
+      <a href="/ja/pdf-scanner-android/">PDFスキャナー</a>
+      <a href="/ja/ocr-scanner-android/">OCRスキャナー</a>
+      <a href="/ja/private-document-scanner/">プライベートスキャナー</a>
+      <a href="/ja/offline-document-scanner-android/">オフラインスキャン</a>
+      <a href="/privacy/">プライバシーポリシー</a>
+      <a href="https://play.google.com/store/apps/details?id=com.craftingapps.scannera">Google Play</a>
+      <a href="https://www.youtube.com/@ScanneraApp">YouTube</a>
+      <a href="mailto:scannera.support@gmail.com">メールでサポート</a>
+    </nav>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://scannera.in/ja/ocr-scanner-android/#webpage",
+      "url": "https://scannera.in/ja/ocr-scanner-android/",
+      "name": "Android 向けOCRスキャナー | Scannera",
+      "description": "Android 向け Scannera の端末上のOCRで、スキャンしたページから文字を抽出。認識はオフラインで行われ、アップロードは不要。文字は自由にコピーや共有ができます。",
+      "inLanguage": "ja",
+      "isPartOf": {
+        "@id": "https://scannera.in/#website"
+      },
+      "about": {
+        "@id": "https://scannera.in/#app"
+      },
+      "primaryImageOfPage": "https://scannera.in/assets/screenshots/4_en-US_ocr.png",
+      "breadcrumb": {
+        "@id": "https://scannera.in/ja/ocr-scanner-android/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://scannera.in/ja/ocr-scanner-android/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Scannera",
+          "item": "https://scannera.in/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Android 向けOCRスキャナー"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "SoftwareApplication",
+        "MobileApplication"
+      ],
+      "@id": "https://scannera.in/#app",
+      "name": "Scannera",
+      "applicationCategory": "ProductivityApplication",
+      "applicationSubCategory": "Document Scanner",
+      "operatingSystem": "Android 8.0 and later",
+      "url": "https://scannera.in/",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.craftingapps.scannera",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.craftingapps.scannera",
+      "image": "https://scannera.in/assets/icon.png",
+      "privacyPolicy": "https://scannera.in/privacy/",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://play.google.com/store/apps/details?id=com.craftingapps.scannera"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://scannera.in/ja/ocr-scanner-android/#faq",
+      "isPartOf": {
+        "@id": "https://scannera.in/ja/ocr-scanner-android/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Scannera にOCRはありますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。Scannera はスキャンしたページの文字を認識し、コピーや共有ができるプレーンテキストとして返します。認識には Web サービスではなく、アプリに内蔵されたモデルを使います。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "OCRはオフラインで動きますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。認識モデルがアプリに内蔵されているので、文字認識はスマートフォン上で、接続なし・アップロードなしで動きます。機内モードでも文字を認識できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "OCRはどの言語に対応していますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "内蔵モデルは、英語をはじめとするラテン文字の言語に加え、ヒンディー語とマラーティー語、中国語、日本語、韓国語に対応しています。文字の種類は［設定］の［文字認識］で選べます：ラテン文字（初期設定）、ヒンディー語・マラーティー語用のデーヴァナーガリー文字、中国語、日本語、韓国語。Scannera は内蔵モデルが想定していない文字を認識できるとは主張していません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "文字認識の精度はどのくらいですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Scannera は精度の数値を公表していません。正直な答えはページ次第だからです。平らで明るく、ピントの合った印刷文書のページは、薄暗い場所で撮ったしわくちゃのレシートよりはるかによく読み取れます。出力は速い下書きとして扱い、重要なものは必ず確認してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "文字認識のために書類がアップロードされますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。認識は端末上で行われるので、アップロードの工程はありません。Scannera がネットワークを使うのはほかの3か所です：Google Play での Pro 購入の確認、有効にした場合の Google ドライブ バックアップの同期、書類の内容を含まない匿名のクラッシュレポートと利用状況の分析データの送信。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "認識した文字で何ができますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "抽出した文字はプレーンテキストとしてコピーや共有ができるので、そのままメール、メモ、メッセージ、文書に使えます。スキャンしたページそのものは変わらないので、PDFと文字の両方が手元に残ります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "スキャンした書類の中を検索できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。アプリ内検索は、書類名やフォルダ名に加え、スキャン内で認識した文字も対象にするので、書かれている内容からページを見つけられます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "手持ちのPDFにOCRをかけられますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "端末にある既存のPDFや画像を Scannera に取り込み、スキャンと一緒に扱えます。どちらの場合も認識は端末上で行われ、アップロードはありません。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>

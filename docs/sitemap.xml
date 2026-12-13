@@ -1,40 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://scannera.in/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/"/>
   </url>
   <url>
     <loc>https://scannera.in/compare/</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/compare/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/compare/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/compare/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/compare/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/compare/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/compare/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/compare/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/compare/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/compare/"/>
   </url>
   <url>
     <loc>https://scannera.in/offline-document-scanner-android/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/offline-document-scanner-android/"/>
   </url>
   <url>
     <loc>https://scannera.in/pdf-scanner-android/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/pdf-scanner-android/"/>
   </url>
   <url>
     <loc>https://scannera.in/ocr-scanner-android/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/ocr-scanner-android/"/>
   </url>
   <url>
     <loc>https://scannera.in/private-document-scanner/</loc>
     <lastmod>2026-10-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/private-document-scanner/"/>
   </url>
   <url>
     <loc>https://scannera.in/blog/</loc>
@@ -95,5 +149,635 @@
     <lastmod>2026-10-26</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://scannera.in/ja/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/ko/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/zh/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/es/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/it/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/de/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/fr/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/ja/compare/</loc>
+    <lastmod>2026-11-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/compare/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/compare/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/compare/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/compare/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/compare/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/compare/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/compare/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/compare/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/compare/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/ko/compare/</loc>
+    <lastmod>2026-11-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/compare/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/compare/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/compare/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/compare/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/compare/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/compare/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/compare/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/compare/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/compare/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/zh/compare/</loc>
+    <lastmod>2026-11-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/compare/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/compare/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/compare/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/compare/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/compare/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/compare/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/compare/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/compare/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/compare/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/es/compare/</loc>
+    <lastmod>2026-11-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/compare/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/compare/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/compare/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/compare/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/compare/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/compare/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/compare/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/compare/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/compare/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/it/compare/</loc>
+    <lastmod>2026-11-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/compare/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/compare/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/compare/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/compare/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/compare/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/compare/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/compare/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/compare/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/compare/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/de/compare/</loc>
+    <lastmod>2026-11-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/compare/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/compare/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/compare/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/compare/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/compare/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/compare/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/compare/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/compare/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/compare/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/fr/compare/</loc>
+    <lastmod>2026-11-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/compare/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/compare/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/compare/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/compare/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/compare/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/compare/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/compare/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/compare/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/compare/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/ja/pdf-scanner-android/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/pdf-scanner-android/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/ko/pdf-scanner-android/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/pdf-scanner-android/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/zh/pdf-scanner-android/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/pdf-scanner-android/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/es/pdf-scanner-android/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/pdf-scanner-android/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/it/pdf-scanner-android/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/pdf-scanner-android/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/de/pdf-scanner-android/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/pdf-scanner-android/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/fr/pdf-scanner-android/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/pdf-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/pdf-scanner-android/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/ja/ocr-scanner-android/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/ocr-scanner-android/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/ko/ocr-scanner-android/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/ocr-scanner-android/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/zh/ocr-scanner-android/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/ocr-scanner-android/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/es/ocr-scanner-android/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/ocr-scanner-android/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/it/ocr-scanner-android/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/ocr-scanner-android/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/de/ocr-scanner-android/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/ocr-scanner-android/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/fr/ocr-scanner-android/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/ocr-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/ocr-scanner-android/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/ja/private-document-scanner/</loc>
+    <lastmod>2026-10-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/private-document-scanner/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/ko/private-document-scanner/</loc>
+    <lastmod>2026-10-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/private-document-scanner/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/zh/private-document-scanner/</loc>
+    <lastmod>2026-10-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/private-document-scanner/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/es/private-document-scanner/</loc>
+    <lastmod>2026-10-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/private-document-scanner/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/it/private-document-scanner/</loc>
+    <lastmod>2026-10-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/private-document-scanner/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/de/private-document-scanner/</loc>
+    <lastmod>2026-10-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/private-document-scanner/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/fr/private-document-scanner/</loc>
+    <lastmod>2026-10-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/private-document-scanner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/private-document-scanner/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/ja/offline-document-scanner-android/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/offline-document-scanner-android/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/ko/offline-document-scanner-android/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/offline-document-scanner-android/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/zh/offline-document-scanner-android/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/offline-document-scanner-android/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/es/offline-document-scanner-android/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/offline-document-scanner-android/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/it/offline-document-scanner-android/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/offline-document-scanner-android/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/de/offline-document-scanner-android/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/offline-document-scanner-android/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/fr/offline-document-scanner-android/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scannera.in/ja/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://scannera.in/ko/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://scannera.in/zh/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://scannera.in/es/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://scannera.in/it/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/offline-document-scanner-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/offline-document-scanner-android/"/>
   </url>
 </urlset>
