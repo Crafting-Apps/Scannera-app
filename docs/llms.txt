@@ -24,6 +24,7 @@ Get the app: https://play.google.com/store/apps/details?id=com.craftingapps.scan
   - [How to scan multiple pages into one PDF on Android](https://scannera.in/blog/scan-multiple-pages-one-pdf/): Google Drive, Files by Google, Samsung Multi-Scan and Scannera batch mode, plus keeping multi-page PDFs small
   - [How to convert photos to PDF on Android](https://scannera.in/blog/convert-photos-to-pdf-android/): Print to PDF with no app, Samsung Gallery, combining photos into one PDF with Scannera, and sending PDFs on WhatsApp
   - [How to copy text from a photo on Android (including Hindi and Marathi)](https://scannera.in/blog/copy-text-from-photo-android/): free ways to copy text from a photo on Android with Google Lens, Samsung Gallery and Google Keep, tips for accurate Hindi and Marathi text, and an on-device option for private documents.
+  - [How to sign a PDF on your Android phone, and when you need a DSC](https://scannera.in/blog/sign-pdf-android/): free ways to sign a PDF on Android with Adobe Acrobat Reader, Google Drive and Scannera, the difference between a signature image and a DSC or Aadhaar eSign, and tips to keep your signature safe.
 - [Privacy policy](https://scannera.in/privacy/)
 
 ## Notes
