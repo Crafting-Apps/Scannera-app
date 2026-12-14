@@ -63,6 +63,11 @@ Add to the description: `Full guide: https://scannera.in<link>?utm_source=youtub
 3. Links: Website (scannera.in), Google Play
 4. Feature the main video as the channel trailer
 
+### Short 8: messy paper to clean scan (made to get downloads)
+`short-8-messy-paper.mp4`, 25 s, no voice: sound effects and a beat, with big on-screen text, so it works muted. A made-up, creased rent receipt on a dim table → edges found → flat, clean page (straightened, shadow removed, Auto Enhance) → before/after wipe → text recognised, including a Hindi line → copied into a chat → offline, nothing uploaded, no account → "Free on Google Play". Shows only features listed on scannera.in, with a small "Illustration" note on the before/after. Sources: `video/messy/` (receipt.html → shoot.js → messy.py → gen.py → render.js → mix8.py).
+- **Title:** Scan Messy Documents with Your Phone (Clean PDF + Copy Text) #shorts
+- **Description:** A creased, shadowy paper becomes a clean, straight scan, then the text (even Hindi) is copied out, all on the phone, offline, with no account. Scannera is free on Google Play. #documentscanner #android #pdf
+
 ### Searchable titles (Shorts 4–7)
 Titles start with the exact words people type into YouTube search (checked with YouTube autocomplete, India): "how to copy text from photo in android", "how to sign pdf on android phone", "how to scan multiple pages into one pdf in mobile", "camscanner alternative app". The hook is on screen from the first frame, so the Shorts feed thumbnail is never blank.
 
