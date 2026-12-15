@@ -60,5 +60,15 @@
   "Sign and edit PDFs.",
   "All on your phone. No account. Works offline.",
   "Scannera. Free on Google Play."
+ ],
+ "short-scan-from-camera": [
+  "Still taking photos of documents? Scan them instead.",
+  "One. Point your camera. The edges are found for you.",
+  "Two. The page is cropped and straightened.",
+  "Three. Pick a filter, for clean, sharp text.",
+  "Save it as a PDF, even many pages in one file.",
+  "It all happens on your phone. No account, and it works offline.",
+  "Photo, or scan? Easy choice.",
+  "Scannera. Free on Google Play."
  ]
 }

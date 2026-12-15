@@ -82,6 +82,15 @@ The QR code in scene 5 is real and opens scannera.in. Same file works as an Inst
 
 Tags: `all in one scanner app, document scanner, qr code scanner, barcode scanner, qr code generator, add watermark to pdf, ocr app, copy text from image, sign pdf on phone, pdf scanner android, scanner app, scannera`.
 
+### Scan from your phone camera (`scan_camera.py` → `short-scan-from-camera.mp4`, 27 s)
+Targets the searches "how to scan documents from mobile camera" and "how to scan on android phone".
+A plain photo of a page on a table, crossed out, then 3 steps (edges lock on, page straightens,
+filter wipe), one PDF, on-device, photo vs. scan, Google Play end card. Free features only.
+
+**Title:** How to scan documents from mobile camera 📸 (3 steps) #shorts
+
+Tags: `how to scan documents from mobile camera, how to scan on android phone, scan documents with phone, mobile scanner, document scanner app, scan to pdf, phone camera scanner, scan without scanner, android tips, scannera`.
+
 ## Channel setup (once)
 1. Banner: `out/channel-banner-2560x1440.png` (the text sits inside the 1546×423 area that shows on phones)
 2. Profile picture: `docs/assets/icon.png`
