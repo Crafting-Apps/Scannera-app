@@ -91,6 +91,16 @@ filter wipe), one PDF, on-device, photo vs. scan, Google Play end card. Free fea
 
 Tags: `how to scan documents from mobile camera, how to scan on android phone, scan documents with phone, mobile scanner, document scanner app, scan to pdf, phone camera scanner, scan without scanner, android tips, scannera`.
 
+### Phone as a barcode scanner (`barcode_short.py` → `short-barcode-scanner.mp4`, 22 s)
+Targets "bluetooth barcode scanner for mobile" and "how to make barcode scanner at home". Claims only
+what the app does: reads standard barcodes and QR codes on the device; open, copy or share the result;
+history; offline. No price lookup or checkout/inventory claims. Free code scans are limited (end card
+says "Pro for unlimited scans"). New Shorts share `shortkit.py` (base CSS, timing, end card).
+
+**Title:** Don't buy a barcode scanner: use your phone 📱 #shorts
+
+Tags: `barcode scanner for mobile, bluetooth barcode scanner for mobile, how to make barcode scanner at home, phone barcode scanner, barcode scanner app, qr code scanner, scan barcode with phone, android barcode scanner, scannera`.
+
 ## Channel setup (once)
 1. Banner: `out/channel-banner-2560x1440.png` (the text sits inside the 1546×423 area that shows on phones)
 2. Profile picture: `docs/assets/icon.png`

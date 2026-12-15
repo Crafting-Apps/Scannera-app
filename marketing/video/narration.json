@@ -70,5 +70,14 @@
   "It all happens on your phone. No account, and it works offline.",
   "Photo, or scan? Easy choice.",
   "Scannera. Free on Google Play."
+ ],
+ "short-barcode-scanner": [
+  "Thinking of buying a barcode scanner? Don't.",
+  "Your phone camera already is one.",
+  "Point it at any barcode, and the number pops up instantly.",
+  "QR codes work too. Open, copy or share the result.",
+  "Every scan is saved in your history.",
+  "And it all works offline, right on your phone.",
+  "Scannera. Free on Google Play."
  ]
 }
