@@ -101,6 +101,15 @@ says "Pro for unlimited scans"). New Shorts share `shortkit.py` (base CSS, timin
 
 Tags: `barcode scanner for mobile, bluetooth barcode scanner for mobile, how to make barcode scanner at home, phone barcode scanner, barcode scanner app, qr code scanner, scan barcode with phone, android barcode scanner, scannera`.
 
+### QR code with your details (`qr_details.py` → `short-qr-details.mp4`, 19 s)
+Targets "how to create qr code for personal details". The generator makes codes for links and text
+(Pro), so details go in as text; no contact-card claim. Placeholder details only; the QR codes in the
+video are real and decode to that text.
+
+**Title:** How to create a QR code for your personal details 📇 #shorts
+
+Tags: `how to create qr code for personal details, qr code generator, make qr code on phone, qr code for business card, qr code for contact details, text to qr code, link to qr code, qr code maker android, scannera`.
+
 ## Channel setup (once)
 1. Banner: `out/channel-banner-2560x1440.png` (the text sits inside the 1546×423 area that shows on phones)
 2. Profile picture: `docs/assets/icon.png`
