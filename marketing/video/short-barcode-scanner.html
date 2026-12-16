@@ -64,27 +64,25 @@ h1 em,h2 em{font-style:normal;color:var(--orange2)}
 @keyframes rlaser{from{left:80px}to{left:540px}}
 .hit{position:absolute;left:60px;top:180px;width:500px;height:320px;border:8px solid #22C55E;border-radius:20px;box-shadow:0 0 50px rgba(34,197,94,.7);animation:lock .4s ease-out var(--d) both}
 @keyframes lock{from{opacity:0;transform:scale(1.2)}to{opacity:1;transform:none}}
-.sheet{position:absolute;left:0;right:0;bottom:0;height:300px;background:#F6EEE3;border-radius:40px 40px 0 0;padding:40px 50px;animation:sheet .45s cubic-bezier(.2,.8,.2,1) var(--d) both}
+.sheet{position:absolute;left:0;right:0;bottom:0;height:410px;background:#F1E9DE;border-radius:40px 40px 0 0;padding:30px 46px;animation:sheet .45s cubic-bezier(.2,.8,.2,1) var(--d) both;font-family:Inter;color:#0A1022}
 @keyframes sheet{from{transform:translateY(100%)}to{transform:none}}
-.sheet .k{font:800 26px Inter;letter-spacing:.12em;color:#C2410C}
-.sheet .v{font:800 58px Inter;letter-spacing:.06em;color:#0A1022;margin-top:8px}
-.btns{display:flex;gap:18px;margin-top:28px}
-.btns span{font:800 32px Inter;padding:16px 34px;border-radius:999px;border:3px solid #E7DDD1;color:#C2410C}
-.btns span.on{background:#E8500F;border-color:#E8500F;color:#fff}
+.sheet .hd{display:flex;justify-content:space-between;align-items:center;font:500 42px Inter}
+.sheet .hd b{font:400 54px Inter;line-height:1}
+.sheet .v{font:500 54px Inter;letter-spacing:.04em;margin-top:18px}
+.btns{display:flex;gap:24px;margin-top:24px}
+.btns span{flex:1;text-align:center;font:500 36px Inter;padding:20px 0;border-radius:999px;border:3px solid #D9CFC3;color:#E8500F}
+.again{margin-top:20px;text-align:center;font:500 36px Inter;padding:24px 0;border-radius:999px;background:#E8500F;color:#fff}
 .corners{position:absolute;left:24%;top:42%;width:52%;height:24%;animation:lock .5s ease-out var(--d) both}
 .corners i{position:absolute;width:70px;height:70px;border:10px solid #22C55E}
 .corners i:nth-child(1){left:0;top:0;border-right:0;border-bottom:0;border-radius:18px 0 0 0}.corners i:nth-child(2){right:0;top:0;border-left:0;border-bottom:0;border-radius:0 18px 0 0}
 .corners i:nth-child(3){left:0;bottom:0;border-right:0;border-top:0;border-radius:0 0 0 18px}.corners i:nth-child(4){right:0;bottom:0;border-left:0;border-top:0;border-radius:0 0 18px 0}
 .acts{position:absolute;left:90px;right:130px;top:1400px;display:flex;justify-content:center;gap:20px}
 .act{font:800 38px Inter;padding:20px 36px;border-radius:999px;background:var(--orange);color:#fff}
-/* history */
-.hist{position:absolute;left:90px;right:130px;top:560px;display:flex;flex-direction:column;gap:26px}
-.row{display:flex;align-items:center;gap:30px;background:#F6EEE3;border-radius:32px;padding:30px 36px;box-shadow:0 20px 40px rgba(0,0,0,.35);animation:rowin .45s cubic-bezier(.2,.8,.2,1) var(--d) both}
-@keyframes rowin{from{transform:translateX(-120%)}to{transform:none}}
-.row .ic{width:110px;height:110px;border-radius:26px;background:#0A1022;color:#fff;display:grid;place-items:center;font-size:58px;flex:none}
-.row .k{font:800 26px Inter;letter-spacing:.1em;color:#C2410C}
-.row .v{font:800 42px Inter;color:#0A1022;margin-top:6px}
-.row .t{margin-left:auto;font:700 26px Inter;color:#6B7184;white-space:nowrap}
+/* history (real Recent scans screen) */
+.ph4{position:absolute;left:320px;top:500px;width:440px;height:857px;background:#0A1022;border-radius:60px;padding:14px;box-shadow:0 50px 90px rgba(0,0,0,.55),0 0 0 3px rgba(255,255,255,.1);overflow:hidden}
+.ph4 img{width:412px;height:803px;border-radius:46px;display:block}
+.rowglow{position:absolute;left:18px;right:18px;top:700px;height:84px;border:6px solid #FF7A33;border-radius:20px;box-shadow:0 0 30px rgba(255,122,51,.6);animation:lock .45s ease-out var(--d) both}
+.histlab{position:absolute;left:0;right:0;margin:0 auto;width:max-content;top:1410px;font:800 38px Inter;padding:20px 36px;border-radius:999px;background:#141C33;border:2px solid #26304F;color:#F7EFE4}
 /* offline */
 .toggle{position:absolute;left:50%;top:700px;transform:translateX(-50%) scale(1.35);display:flex;align-items:center;gap:34px;background:#141C33;border:2px solid #26304F;border-radius:48px;padding:44px 56px;color:#F7EFE4;white-space:nowrap}
 .toggle .pl{width:100px;height:100px;border-radius:50%;background:#FF7A33;color:#0A1022;display:grid;place-items:center}
@@ -115,13 +113,15 @@ h1 em,h2 em{font-style:normal;color:var(--orange2)}
 <section class="scene " style="--s:5.41s;--e:9.23s"><div class="punch"><h2 style="top:250px">Any barcode,<br><em>instantly</em></h2>
 <div class="view"><div class="carton"><div class="stripe"></div><div class="sticker"><svg viewBox="0 0 440 190" width="440" height="190" fill="#0A1022"><rect x="0" y="0" width="9" height="190"/><rect x="17" y="0" width="9" height="190"/><rect x="31" y="0" width="12" height="190"/><rect x="51" y="0" width="4" height="190"/><rect x="59" y="0" width="12" height="190"/><rect x="76" y="0" width="12" height="190"/><rect x="92" y="0" width="4" height="190"/><rect x="101" y="0" width="6" height="190"/><rect x="111" y="0" width="4" height="190"/><rect x="123" y="0" width="4" height="190"/><rect x="135" y="0" width="9" height="190"/><rect x="149" y="0" width="12" height="190"/><rect x="169" y="0" width="4" height="190"/><rect x="181" y="0" width="4" height="190"/><rect x="193" y="0" width="4" height="190"/><rect x="201" y="0" width="4" height="190"/><rect x="209" y="0" width="4" height="190"/><rect x="221" y="0" width="4" height="190"/><rect x="230" y="0" width="6" height="190"/><rect x="241" y="0" width="12" height="190"/><rect x="257" y="0" width="12" height="190"/><rect x="273" y="0" width="6" height="190"/><rect x="284" y="0" width="4" height="190"/><rect x="296" y="0" width="4" height="190"/><rect x="305" y="0" width="6" height="190"/><rect x="316" y="0" width="12" height="190"/><rect x="332" y="0" width="6" height="190"/><rect x="343" y="0" width="4" height="190"/><rect x="355" y="0" width="6" height="190"/><rect x="365" y="0" width="4" height="190"/><rect x="377" y="0" width="4" height="190"/><rect x="386" y="0" width="4" height="190"/><rect x="395" y="0" width="9" height="190"/><rect x="408" y="0" width="4" height="190"/><rect x="420" y="0" width="4" height="190"/><rect x="428" y="0" width="4" height="190"/></svg><div class="num">8 901234 567890</div></div>
 <div class="rlaser" style="--d:5.61s"></div><div class="hit" style="--d:6.71s"></div></div>
-<div class="sheet" style="--d:7.01s"><div class="k">BARCODE · EAN-13</div><div class="v">8 901234 567890</div>
-<div class="btns"><span>Copy</span><span class="on">Share</span></div></div></div></div><div class="flash"></div></section>
+<div class="sheet" style="--d:7.01s"><div class="hd">Scan result<b>&times;</b></div><div class="v">8901234567890</div>
+<div class="btns"><span>Copy</span><span>Share</span></div><div class="again">Scan again</div></div></div></div><div class="flash"></div></section>
 <section class="scene " style="--s:9.23s;--e:13.29s"><div class="punch"><h2>QR codes <em>too</em></h2>
 <div class="stagephone" style="top:500px"><div class="phone swing" style="--d:9.28s"><img src="src/qr-screen.png">
 <div class="corners" style="--d:9.83s"><i></i><i></i><i></i><i></i></div></div></div>
 <div class="acts"><div class="act pop" style="--d:10.33s">Open</div><div class="act pop" style="--d:10.48s">Copy</div><div class="act pop" style="--d:10.63s">Share</div></div></div><div class="flash"></div></section>
-<section class="scene " style="--s:13.29s;--e:15.89s"><div class="punch"><h2>Every scan,<br><em>saved</em></h2><div class="hist" style="top:600px"><div class="row" style="--d:13.44s"><div class="ic" style="font-size:40px;letter-spacing:-4px">▮▮▮</div><div><div class="k">BARCODE · EAN-13</div><div class="v">8 901234 567890</div></div><div class="t">Just now</div></div><div class="row" style="--d:13.64s"><div class="ic" style="">🔳</div><div><div class="k">QR CODE</div><div class="v">scannera.in</div></div><div class="t">2 min ago</div></div><div class="row" style="--d:13.84s"><div class="ic" style="font-size:40px;letter-spacing:-4px">▮▮▮</div><div><div class="k">BARCODE · CODE 128</div><div class="v">ABC-12345</div></div><div class="t">Yesterday</div></div></div></div><div class="flash"></div></section>
+<section class="scene " style="--s:13.29s;--e:15.89s"><div class="punch"><h2>Every scan,<br><em>saved</em></h2>
+<div class="ph4 swing" style="--d:13.34s"><img src="src/real/recent-scans.png"><div class="rowglow" style="--d:14.09s"></div></div>
+<div class="histlab up" style="--d:14.39s">Copy · Share · Delete</div></div><div class="flash"></div></section>
 <section class="scene " style="--s:15.89s;--e:18.77s"><div class="punch"><h2>Works <em>offline</em></h2>
 <div class="toggle"><div class="pl"><svg viewBox="0 0 24 24" width="46" height="46"><path fill="currentColor" d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg></div><div class="t">Airplane mode</div><div class="sw" style="--d:16.29s"><b style="--d:16.29s"></b></div></div>
 <div class="facts"><div class="fact up" style="--d:16.69s">On your phone</div><div class="fact up" style="--d:16.89s">No account</div></div></div><div class="flash"></div></section>

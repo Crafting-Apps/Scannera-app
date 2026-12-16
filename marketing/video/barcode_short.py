@@ -43,27 +43,25 @@ CSS = """
 @keyframes rlaser{from{left:80px}to{left:540px}}
 .hit{position:absolute;left:60px;top:180px;width:500px;height:320px;border:8px solid #22C55E;border-radius:20px;box-shadow:0 0 50px rgba(34,197,94,.7);animation:lock .4s ease-out var(--d) both}
 @keyframes lock{from{opacity:0;transform:scale(1.2)}to{opacity:1;transform:none}}
-.sheet{position:absolute;left:0;right:0;bottom:0;height:300px;background:#F6EEE3;border-radius:40px 40px 0 0;padding:40px 50px;animation:sheet .45s cubic-bezier(.2,.8,.2,1) var(--d) both}
+.sheet{position:absolute;left:0;right:0;bottom:0;height:410px;background:#F1E9DE;border-radius:40px 40px 0 0;padding:30px 46px;animation:sheet .45s cubic-bezier(.2,.8,.2,1) var(--d) both;font-family:Inter;color:#0A1022}
 @keyframes sheet{from{transform:translateY(100%)}to{transform:none}}
-.sheet .k{font:800 26px Inter;letter-spacing:.12em;color:#C2410C}
-.sheet .v{font:800 58px Inter;letter-spacing:.06em;color:#0A1022;margin-top:8px}
-.btns{display:flex;gap:18px;margin-top:28px}
-.btns span{font:800 32px Inter;padding:16px 34px;border-radius:999px;border:3px solid #E7DDD1;color:#C2410C}
-.btns span.on{background:#E8500F;border-color:#E8500F;color:#fff}
+.sheet .hd{display:flex;justify-content:space-between;align-items:center;font:500 42px Inter}
+.sheet .hd b{font:400 54px Inter;line-height:1}
+.sheet .v{font:500 54px Inter;letter-spacing:.04em;margin-top:18px}
+.btns{display:flex;gap:24px;margin-top:24px}
+.btns span{flex:1;text-align:center;font:500 36px Inter;padding:20px 0;border-radius:999px;border:3px solid #D9CFC3;color:#E8500F}
+.again{margin-top:20px;text-align:center;font:500 36px Inter;padding:24px 0;border-radius:999px;background:#E8500F;color:#fff}
 .corners{position:absolute;left:24%;top:42%;width:52%;height:24%;animation:lock .5s ease-out var(--d) both}
 .corners i{position:absolute;width:70px;height:70px;border:10px solid #22C55E}
 .corners i:nth-child(1){left:0;top:0;border-right:0;border-bottom:0;border-radius:18px 0 0 0}.corners i:nth-child(2){right:0;top:0;border-left:0;border-bottom:0;border-radius:0 18px 0 0}
 .corners i:nth-child(3){left:0;bottom:0;border-right:0;border-top:0;border-radius:0 0 0 18px}.corners i:nth-child(4){right:0;bottom:0;border-left:0;border-top:0;border-radius:0 0 18px 0}
 .acts{position:absolute;left:90px;right:130px;top:1400px;display:flex;justify-content:center;gap:20px}
 .act{font:800 38px Inter;padding:20px 36px;border-radius:999px;background:var(--orange);color:#fff}
-/* history */
-.hist{position:absolute;left:90px;right:130px;top:560px;display:flex;flex-direction:column;gap:26px}
-.row{display:flex;align-items:center;gap:30px;background:#F6EEE3;border-radius:32px;padding:30px 36px;box-shadow:0 20px 40px rgba(0,0,0,.35);animation:rowin .45s cubic-bezier(.2,.8,.2,1) var(--d) both}
-@keyframes rowin{from{transform:translateX(-120%)}to{transform:none}}
-.row .ic{width:110px;height:110px;border-radius:26px;background:#0A1022;color:#fff;display:grid;place-items:center;font-size:58px;flex:none}
-.row .k{font:800 26px Inter;letter-spacing:.1em;color:#C2410C}
-.row .v{font:800 42px Inter;color:#0A1022;margin-top:6px}
-.row .t{margin-left:auto;font:700 26px Inter;color:#6B7184;white-space:nowrap}
+/* history (real Recent scans screen) */
+.ph4{position:absolute;left:320px;top:500px;width:440px;height:857px;background:#0A1022;border-radius:60px;padding:14px;box-shadow:0 50px 90px rgba(0,0,0,.55),0 0 0 3px rgba(255,255,255,.1);overflow:hidden}
+.ph4 img{width:412px;height:803px;border-radius:46px;display:block}
+.rowglow{position:absolute;left:18px;right:18px;top:700px;height:84px;border:6px solid #FF7A33;border-radius:20px;box-shadow:0 0 30px rgba(255,122,51,.6);animation:lock .45s ease-out var(--d) both}
+.histlab{position:absolute;left:0;right:0;margin:0 auto;width:max-content;top:1410px;font:800 38px Inter;padding:20px 36px;border-radius:999px;background:#141C33;border:2px solid #26304F;color:#F7EFE4}
 /* offline */
 .toggle{position:absolute;left:50%;top:700px;transform:translateX(-50%) scale(1.35);display:flex;align-items:center;gap:34px;background:#141C33;border:2px solid #26304F;border-radius:48px;padding:44px 56px;color:#F7EFE4;white-space:nowrap}
 .toggle .pl{width:100px;height:100px;border-radius:50%;background:#FF7A33;color:#0A1022;display:grid;place-items:center}
@@ -99,8 +97,8 @@ s = ST[2]
 parts.append(scene(ST, 2, f'''<h2 style="top:250px">Any barcode,<br><em>instantly</em></h2>
 <div class="view"><div class="carton"><div class="stripe"></div><div class="sticker">{bars()}<div class="num">8 901234 567890</div></div>
 <div class="rlaser" style="--d:{s + .2:.2f}s"></div><div class="hit" style="--d:{s + 1.3:.2f}s"></div></div>
-<div class="sheet" style="--d:{s + 1.6:.2f}s"><div class="k">BARCODE · EAN-13</div><div class="v">8 901234 567890</div>
-<div class="btns"><span>Copy</span><span class="on">Share</span></div></div></div>'''))
+<div class="sheet" style="--d:{s + 1.6:.2f}s"><div class="hd">Scan result<b>&times;</b></div><div class="v">8901234567890</div>
+<div class="btns"><span>Copy</span><span>Share</span></div><div class="again">Scan again</div></div></div>'''))
 # 3 QR codes too (real app screen)
 s = ST[3]
 parts.append(scene(ST, 3, f'''<h2>QR codes <em>too</em></h2>
@@ -109,10 +107,9 @@ parts.append(scene(ST, 3, f'''<h2>QR codes <em>too</em></h2>
 <div class="acts">{"".join(f'<div class="act pop" style="--d:{s + 1.1 + j * .15:.2f}s">{a}</div>' for j, a in enumerate(["Open", "Copy", "Share"]))}</div>'''))
 # 4 history
 s = ST[4]
-rows = [("▮▮▮", "BARCODE · EAN-13", "8 901234 567890", "Just now"), ("🔳", "QR CODE", "scannera.in", "2 min ago"), ("▮▮▮", "BARCODE · CODE 128", "ABC-12345", "Yesterday")]
-hist = "".join(f'<div class="row" style="--d:{s + .15 + j * .2:.2f}s"><div class="ic" style="{"font-size:40px;letter-spacing:-4px" if ic.startswith("▮") else ""}">{ic}</div>'
-               f'<div><div class="k">{k}</div><div class="v">{v}</div></div><div class="t">{t}</div></div>' for j, (ic, k, v, t) in enumerate(rows))
-parts.append(scene(ST, 4, f'''<h2>Every scan,<br><em>saved</em></h2><div class="hist" style="top:600px">{hist}</div>'''))
+parts.append(scene(ST, 4, f'''<h2>Every scan,<br><em>saved</em></h2>
+<div class="ph4 swing" style="--d:{s + .05:.2f}s"><img src="src/real/recent-scans.png"><div class="rowglow" style="--d:{s + .8:.2f}s"></div></div>
+<div class="histlab up" style="--d:{s + 1.1:.2f}s">Copy · Share · Delete</div>'''))
 # 5 offline
 s = ST[5]
 parts.append(scene(ST, 5, f'''<h2>Works <em>offline</em></h2>
