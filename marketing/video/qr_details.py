@@ -10,7 +10,7 @@ NAME = "short-qr-details"
 ST, TOTAL = timeline(NAME, [3.0, 2.8, 3.0, 3.2, 3.4, 3.2])
 M = json.load(open('src/qr-details.json'))
 N = len(M)
-LINES = ["Your Name", "Phone: +91 00000 00000", "example.com"]
+LINES = ["Your Name", "Phone: +91 00000 00000", "example.com"]  # in the QR as "Your Name / Phone: ... / example.com"
 rnd = random.Random(5)
 
 
@@ -26,6 +26,23 @@ def qr(cell, d=None, spread=1.0):
 
 
 CSS = """
+
+/* real screenshots (1080x2104 after cropping the status and navigation bars) */
+.shot1{position:absolute;left:90px;top:560px;width:900px;height:600px;border-radius:40px;overflow:hidden;box-shadow:0 50px 90px rgba(0,0,0,.55);background:#F1E9DE}
+.shot1 img{width:900px;display:block}
+.cover{position:absolute;background:#F1E9DE;transform-origin:right;animation:typecov .8s steps(var(--n),end) var(--d) both}
+.cover::before{content:"";position:absolute;left:0;top:10%;width:5px;height:80%;background:#E8500F}
+@keyframes typecov{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+.ph2,.ph3{position:absolute;left:320px;top:520px;width:440px;height:857px;background:#0A1022;border-radius:60px;padding:14px;box-shadow:0 50px 90px rgba(0,0,0,.55),0 0 0 3px rgba(255,255,255,.1);overflow:hidden}
+.ph3{left:470px;top:540px}
+.ph2 img,.ph3 img{width:412px;height:803px;border-radius:46px;display:block}
+.qrcover{position:absolute;left:38px;top:360px;width:364px;height:363px;background:#F1E9DE;animation:unveil .8s cubic-bezier(.6,0,.4,1) var(--d) both}
+.qrcover::after{content:"";position:absolute;left:-10px;right:-10px;bottom:-6px;height:8px;border-radius:4px;background:#FF7A33;box-shadow:0 0 24px 8px rgba(255,122,51,.6)}
+@keyframes unveil{from{clip-path:inset(0 0 0 0)}to{clip-path:inset(100% 0 0 0)}}
+.tap{position:absolute;left:220px;top:240px;width:20px;height:20px;margin:-10px;border-radius:50%;border:8px solid #FF7A33;opacity:0;animation:ring .6s ease-out var(--d) both}
+@keyframes ring{0%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(6)}}
+.glowbox{position:absolute;left:22px;right:22px;top:590px;height:66px;border:6px solid #FF7A33;border-radius:20px;box-shadow:0 0 30px rgba(255,122,51,.6);animation:lockb .45s ease-out var(--d) both}
+@keyframes lockb{from{opacity:0;transform:scale(1.15)}to{opacity:1;transform:none}}
 .qr{position:relative}.qr i{position:absolute;background:#0A1022}
 .pro{display:inline-block;vertical-align:middle;margin-left:16px;font:800 34px Inter;letter-spacing:.1em;padding:10px 22px;border-radius:999px;background:var(--orange2);color:var(--navy);position:relative;top:-10px}
 /* business card */
@@ -79,23 +96,22 @@ parts = []
 parts.append(scene(ST, 0, f'''<h1 style="font-size:92px">Put your details<br>in a <em>QR code</em> 📇</h1>
 <div class="bcard"><div class="who"><div class="nm">{LINES[0]}</div><div class="acc"></div>
 <div class="ln">{LINES[1].replace("Phone: ", "")}</div><div class="ln">{LINES[2]}</div></div><div class="qrw">{qr(9)}</div></div>''', "first"))
-# 1 type your details
+# 1 type your details: the real generator screen (top part), text revealed as if typed
 s = ST[1]
-typed = "".join(f'<div class="tl" style="--d:{s + .3 + j * .6:.2f}s">{t}</div>' for j, t in enumerate(LINES))
 parts.append(scene(ST, 1, f'''<div class="kick">Step 1</div><h2>Type your <em>details</em></h2>
-<div class="inbox"><div class="k">QR GENERATOR · TEXT</div><div class="tabs"><span>Link</span><span class="on">Text</span></div>
-<div class="field">{typed}<span class="caret"></span></div></div>'''))
-# 2 tap create: the code builds itself
+<div class="shot1"><img src="src/real/qr-generator.png">
+<div class="cover" style="left:75px;top:255px;width:770px;height:80px;--d:{s + .3:.2f}s;--n:30"></div>
+<div class="cover" style="left:75px;top:324px;width:330px;height:72px;--d:{s + 1.2:.2f}s;--n:12"></div></div>'''))
+# 2 tap Enter: the real screen in a phone; the QR code wipes in
 s = ST[2]
-parts.append(scene(ST, 2, f'''<div class="kick">Step 2</div><h2>Tap create<span class="pro">PRO</span></h2>
-<div class="gen pop" style="--d:{s + .05:.2f}s">{qr(14, s + .35, 1.1)}</div>
-<div class="btn" style="--d:{s + .1:.2f}s">Create QR code</div><div class="ripple" style="--d:{s + .15:.2f}s"></div>'''))
-# 3 anyone can scan it
+parts.append(scene(ST, 2, f'''<div class="kick">Step 2</div><h2>Tap Enter<span class="pro">PRO</span></h2>
+<div class="ph2 swing" style="--d:{s:.2f}s"><img src="src/real/qr-generator.png">
+<div class="qrcover" style="--d:{s + .6:.2f}s"></div><div class="tap" style="--d:{s + .35:.2f}s"></div></div>'''))
+# 3 anyone can scan it: the real scan result
 s = ST[3]
 parts.append(scene(ST, 3, f'''<div class="kick">Step 3</div><h2>Anyone can <em>scan it</em></h2>
-<div class="mini">{qr(11)}</div><div class="beam" style="--d:{s + .3:.2f}s"></div>
-<div class="scanph swing" style="--d:{s + .05:.2f}s"><div class="scr"><div class="lab">Scan QR</div>
-<div class="res" style="--d:{s + 1.1:.2f}s"><div class="k">TEXT</div><div class="v">{"<br>".join(LINES)}</div></div></div></div>'''))
+<div class="mini">{qr(10)}</div><div class="beam" style="--d:{s + .3:.2f}s"></div>
+<div class="ph3 swing" style="--d:{s + .05:.2f}s"><img src="src/real/qr-scan-result.png"><div class="glowbox" style="--d:{s + 1.0:.2f}s"></div></div>'''))
 # 4 link or text
 s = ST[4]
 parts.append(scene(ST, 4, f'''<h2>Link <em>or</em> text</h2>
