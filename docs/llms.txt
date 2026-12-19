@@ -26,6 +26,7 @@ Get the app: https://play.google.com/store/apps/details?id=com.craftingapps.scan
   - [How to copy text from a photo on Android (including Hindi and Marathi)](https://scannera.in/blog/copy-text-from-photo-android/): free ways to copy text from a photo on Android with Google Lens, Samsung Gallery and Google Keep, tips for accurate Hindi and Marathi text, and an on-device option for private documents.
   - [How to sign a PDF on your Android phone, and when you need a DSC](https://scannera.in/blog/sign-pdf-android/): free ways to sign a PDF on Android with Adobe Acrobat Reader, Google Drive and Scannera, the difference between a signature image and a DSC or Aadhaar eSign, and tips to keep your signature safe.
   - [CamScanner alternatives for Android without ads](https://scannera.in/blog/camscanner-alternatives-android/): Free CamScanner alternatives for Android with no ads (Files by Google, Google Drive, Genius Scan, Adobe Scan, FairScan, MakeACopy, Scannera), where each saves scans, and how to switch without losing documents.
+  - [Keep Aadhaar, PAN and Passport Copies Safe on Your Phone](https://scannera.in/blog/keep-aadhaar-pan-passport-safe-phone/): Keep Aadhaar, PAN and passport copies safe on Android: DigiLocker, masked Aadhaar, biometric lock, locked folders and watermarked copies.
 - [Privacy policy](https://scannera.in/privacy/)
 
 ## Other languages
