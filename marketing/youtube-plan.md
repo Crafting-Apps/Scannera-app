@@ -119,6 +119,17 @@ end card. Same file for Shorts and Reels; cover `out/short-brand-cover.jpg`.
 
 Tags: `scanner app, document scanner, pdf scanner app, no subscription scanner, offline scanner app, scan documents with phone, hindi ocr, qr code generator, sign pdf on phone, camscanner alternative, scannera`.
 
+### Long video: 10 phone scanning tricks (`tricks_video.py` → `video-10-scan-tricks.mp4`, 1:48, 16:9)
+Listicle for search ("how to scan documents with phone", "scanning tips"). Hook with before/after, a
+TRICK n/10 counter, outro with room on the right for end-screen elements (last 15 s).
+Thumbnail: `out/video-10-scan-tricks-thumbnail.jpg` (from `thumb-10-tricks.html`).
+
+**Title:** You're Scanning Documents WRONG — 10 Phone Scanning Tricks
+
+Chapters: 0:00 Intro · 0:09 Daylight, not flash · 0:18 Dark surface · 0:26 Any angle · 0:32 Filters ·
+0:41 One PDF · 0:51 Copy the text · 1:01 Search inside scans · 1:09 Card modes · 1:15 Sign without
+printing · 1:24 Keep it private · 1:33 Which trick was new?
+
 ## Channel setup (once)
 1. Banner: `out/channel-banner-2560x1440.png` (the text sits inside the 1546×423 area that shows on phones)
 2. Profile picture: `docs/assets/icon.png`
