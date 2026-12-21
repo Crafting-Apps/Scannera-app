@@ -110,6 +110,15 @@ video are real and decode to that text.
 
 Tags: `how to create qr code for personal details, qr code generator, make qr code on phone, qr code for business card, qr code for contact details, text to qr code, link to qr code, qr code maker android, scannera`.
 
+### Brand Short, YouTube + Instagram (`brand_short.py` → `short-brand.mp4`, 21 s)
+Hook at frame 0: "This scanner app has NO subscription / NO account / NO internet needed" stamps, then
+scan → clean, copy text (Hindi too), QR generator (real screen), sign PDFs (Pro), "Pay once. Keep it.",
+end card. Same file for Shorts and Reels; cover `out/short-brand-cover.jpg`.
+
+**Title:** This scanner app has NO subscription 🤯 #shorts
+
+Tags: `scanner app, document scanner, pdf scanner app, no subscription scanner, offline scanner app, scan documents with phone, hindi ocr, qr code generator, sign pdf on phone, camscanner alternative, scannera`.
+
 ## Channel setup (once)
 1. Banner: `out/channel-banner-2560x1440.png` (the text sits inside the 1546×423 area that shows on phones)
 2. Profile picture: `docs/assets/icon.png`
