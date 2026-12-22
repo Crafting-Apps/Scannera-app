@@ -211,6 +211,18 @@ def find_units(src):
     return units
 
 
+EN_ONLY = re.compile(r"\n?[ \t]*<!--[^>]*English only[^>]*-->\s*<section\b[^>]*\bdata-en-only\b.*?</section>\n?|\n?[ \t]*<section\b[^>]*\bdata-en-only\b.*?</section>\n?", re.S)
+
+
+def strip_en_only(src):
+    """Drop sections marked data-en-only (links to English-only pages such as the blog)."""
+    return EN_ONLY.sub("", src)
+
+
+# Translated pages first went live on this date: their lastmod is never earlier.
+TRANSLATED_SINCE = "2026-12-13"
+
+
 # ---------------------------------------------------------------- JSON-LD
 
 JSONLD_TEXT_KEYS = {"text", "description", "slogan", "caption", "headline", "alternateName"}
@@ -450,6 +462,7 @@ def sitemap():
         xml = xml.replace(m.group(0), f"<url>\n    <loc>{SITE}{path}</loc>{rest}{alts(path)}\n  </url>")
         for c, *_ in LANGS[1:]:
             pr = re.sub(r"<priority>([\d.]+)</priority>", lambda p: f"<priority>{max(0.5, float(p.group(1)) - 0.1):.1f}</priority>", rest)
+            pr = re.sub(r"<lastmod>([\d-]+)</lastmod>", lambda d: f"<lastmod>{max(d.group(1), TRANSLATED_SINCE)}</lastmod>", pr)
             new.append(f"  <url>\n    <loc>{SITE}{localise_path(path, c)}</loc>{pr}{alts(path)}\n  </url>")
     xml = xml.replace("</urlset>", "\n".join(new) + "\n</urlset>")
     xml = re.sub(r"\n\s*\n", "\n", xml)
@@ -459,7 +472,7 @@ def sitemap():
 def cmd_extract():
     seen, order = {}, []
     for path in PAGES:
-        for s in page_strings(page_file(path).read_text()):
+        for s in page_strings(strip_en_only(page_file(path).read_text())):
             if s not in seen:
                 seen[s] = []
                 order.append(s)
@@ -479,7 +492,7 @@ def cmd_build():
     for c, *_ in LANGS[1:]:
         d, missing = load_dict(c), {}
         for path in PAGES:
-            src = page_file(path).read_text()
+            src = strip_en_only(page_file(path).read_text())
             out = translate_page(src, path, c, d, missing)
             out = put_head(out, path, c)
             out = put_switcher(out, path, c)

@@ -616,6 +616,9 @@ table.compare tbody th{color:var(--title);font-weight:600;width:26%}
 .post .related a{text-decoration:none}
 .related a:hover{border-color:color-mix(in srgb, var(--brand) 40%, var(--border))}
 .related a span{display:block;margin-top:4px;font-weight:400;font-size:15px;color:var(--hint)}
+/* Blog guides on the landing pages: the same cards as a post's "Keep reading" list. */
+.guides .related{max-width:760px;margin:0 auto}
+.guides .related a{text-decoration:none}
 .author-note{margin:48px 0 0;padding:20px 24px;border-radius:16px;background:var(--surface);border:1px solid var(--border);font-size:15.5px;color:var(--body)}
 .post .author-note{font-size:15.5px;line-height:1.6}
 .author-note + .sources{margin-top:32px}

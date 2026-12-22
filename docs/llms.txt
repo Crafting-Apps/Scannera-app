@@ -23,11 +23,31 @@ Get the app: https://play.google.com/store/apps/details?id=com.craftingapps.scan
   - [Are document scanner apps safe?](https://scannera.in/blog/do-scanner-apps-upload-documents/): where scanner apps process and store scans, the CamScanner incidents, and how to check an app's Data safety section
   - [How to scan multiple pages into one PDF on Android](https://scannera.in/blog/scan-multiple-pages-one-pdf/): Google Drive, Files by Google, Samsung Multi-Scan and Scannera batch mode, plus keeping multi-page PDFs small
   - [How to convert photos to PDF on Android](https://scannera.in/blog/convert-photos-to-pdf-android/): Print to PDF with no app, Samsung Gallery, combining photos into one PDF with Scannera, and sending PDFs on WhatsApp
-  - [How to copy text from a photo on Android (including Hindi and Marathi)](https://scannera.in/blog/copy-text-from-photo-android/): free ways to copy text from a photo on Android with Google Lens, Samsung Gallery and Google Keep, tips for accurate Hindi and Marathi text, and an on-device option for private documents.
-  - [How to sign a PDF on your Android phone, and when you need a DSC](https://scannera.in/blog/sign-pdf-android/): free ways to sign a PDF on Android with Adobe Acrobat Reader, Google Drive and Scannera, the difference between a signature image and a DSC or Aadhaar eSign, and tips to keep your signature safe.
-  - [CamScanner alternatives for Android without ads](https://scannera.in/blog/camscanner-alternatives-android/): Free CamScanner alternatives for Android with no ads (Files by Google, Google Drive, Genius Scan, Adobe Scan, FairScan, MakeACopy, Scannera), where each saves scans, and how to switch without losing documents.
-  - [Keep Aadhaar, PAN and Passport Copies Safe on Your Phone](https://scannera.in/blog/keep-aadhaar-pan-passport-safe-phone/): Keep Aadhaar, PAN and passport copies safe on Android: DigiLocker, masked Aadhaar, biometric lock, locked folders and watermarked copies.
+  - [How to copy text from a photo on Android (including Hindi and Marathi)](https://scannera.in/blog/copy-text-from-photo-android/): free ways to copy text from a photo on Android with Google Lens, Samsung Gallery and Google Keep, tips for accurate Hindi and Marathi text, and an on-device option for private documents
+  - [How to sign a PDF on your Android phone, and when you need a DSC](https://scannera.in/blog/sign-pdf-android/): free ways to sign a PDF on Android with Adobe Acrobat Reader, Google Drive and Scannera, the difference between a signature image and a DSC or Aadhaar eSign, and tips to keep your signature safe
+  - [CamScanner alternatives for Android without ads](https://scannera.in/blog/camscanner-alternatives-android/): free, ad-free options (Files by Google, Google Drive, Genius Scan, Adobe Scan, FairScan, MakeACopy, Scannera), where each saves scans, and how to switch without losing documents
+  - [How to keep Aadhaar, PAN and passport copies safe on your phone](https://scannera.in/blog/keep-aadhaar-pan-passport-safe-phone/): DigiLocker, masked Aadhaar, a biometric lock, locked folders and watermarked copies
 - [Privacy policy](https://scannera.in/privacy/)
+
+## Features
+
+- Document scanning with automatic edge detection, perspective correction and shadow removal
+- Capture modes for documents, agreements, ID cards, driving licences, passports and business cards
+- Multi-page batch scanning into one PDF; import of existing PDFs and images
+- Filters: Original, Grayscale, Black & White, Magic Color, Auto Enhance
+- On-device OCR text extraction
+- PDF annotation (drawing, highlighting, text, shapes, arrows, dates, notes), form filling, and drawn, typed or imported signatures
+- Custom text watermarks on exports
+- QR code and barcode scanning; QR code generation for links and text
+- Folders with full-text search across recognised text, not just file names
+- App Lock using the device screen lock
+- Optional Google Drive backup to the user's own account
+- Works offline
+
+## Pricing
+
+- Free: scan, crop and enhance; on-device OCR and text extraction; QR and barcode scanning; basic drawing. Exported PDFs carry a small Scannera watermark, and there are limits on pages per scan, saved documents and code scans
+- Scannera Pro: US$9.99 one-time through Google Play, with lifetime access (the local price is shown in the app). Adds unlimited pages, documents and scans; watermark-free export and custom watermarks; signatures, highlights, notes and form filling; the QR code generator; automatic Google Drive backup. Restorable on any device signed in to the same Google Play account
 
 ## Other languages
 
