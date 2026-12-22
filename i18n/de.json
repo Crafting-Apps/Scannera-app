@@ -686,5 +686,14 @@
  "Get <a href=\"/\">Scannera for Android</a> and turn your phone into a document scanner that works with or without a signal.": "Hol dir <a href=\"/\">Scannera für Android</a> und mach dein Handy zu einem Dokumentenscanner, der mit und ohne Empfang funktioniert.",
  "Offline document scanner for Android": "Offline-Dokumentenscanner für Android",
  "Not in normal use. Scanning, editing, OCR and PDF generation all happen on your device. The exception is Google Drive backup, which is off by default; when you enable it, your PDFs are copied to your own Google account and nowhere else, and Scannera can only see the files it creates there. Anonymous crash reports and usage analytics are sent, never your documents. See the privacy policy for the detail.": "Nicht bei normaler Nutzung. Scannen, Bearbeiten, OCR und PDF-Erstellung passieren alle auf deinem Gerät. Die Ausnahme ist die Google-Drive-Sicherung, die standardmäßig aus ist; wenn du sie einschaltest, werden deine PDFs in dein eigenes Google-Konto kopiert und nirgendwo anders hin, und Scannera sieht nur die Dateien, die es dort erstellt. Anonyme Absturzberichte und Nutzungsstatistiken werden gesendet, niemals deine Dokumente. Details findest du in der Datenschutzerklärung.",
- "Scannera: Private Document Scanner, PDF &amp; OCR for Android": "Scannera – PDF-Scanner, OCR und QR-Scanner"
+ "Scannera: Private Document Scanner, PDF &amp; OCR for Android": "Scannera – PDF-Scanner, OCR und QR-Scanner",
+ "Up to 3 saved documents, with unlimited pages in each": "Bis zu 3 gespeicherte Dokumente, jeweils mit unbegrenzten Seiten",
+ "Limits on code scans": "Begrenzte Code-Scans",
+ "Unlimited documents and code scans": "Unbegrenzte Dokumente und Code-Scans",
+ "Scan, crop, enhance, on-device OCR, QR scanning, basic drawing and App Lock, with up to 3 saved documents and a small export watermark": "Scannen, Zuschneiden, Optimieren, OCR auf dem Gerät, QR-Scan, einfaches Zeichnen und App-Sperre, mit bis zu 3 gespeicherten Dokumenten und einem kleinen Export-Wasserzeichen",
+ "What does the free version include?": "Was ist in der kostenlosen Version enthalten?",
+ "Scanning, cropping and enhancement, on-device OCR, QR and barcode scanning, basic drawing and App Lock. You can keep up to 3 saved documents, with unlimited pages in each, and exported PDFs carry a small Scannera watermark. Pro removes the watermark and the document limit.": "Scannen, Zuschneiden und Optimieren, OCR auf dem Gerät, QR- und Barcode-Scan, einfaches Zeichnen und die App-Sperre. Du kannst bis zu 3 Dokumente speichern, jeweils mit unbegrenzten Seiten, und exportierte PDFs tragen ein kleines Scannera-Wasserzeichen. Pro entfernt das Wasserzeichen und das Dokumentlimit.",
+ "About": "Über uns",
+ "Instagram": "Instagram",
+ "Capture page after page in one session, review them together at the end, and export the lot as a single PDF. There is no page limit on either plan.": "Nimm in einer Sitzung Seite für Seite auf, prüfe sie am Ende gemeinsam und exportiere alles als ein einziges PDF. In keiner der beiden Versionen gibt es ein Seitenlimit."
 }

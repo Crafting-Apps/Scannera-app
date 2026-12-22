@@ -686,5 +686,14 @@
  "Get <a href=\"/\">Scannera for Android</a> and turn your phone into a document scanner that works with or without a signal.": "<a href=\"/\">Android용 Scannera</a>를 받아 신호가 있든 없든 작동하는 문서 스캐너로 휴대폰을 바꾸세요.",
  "Offline document scanner for Android": "Android용 오프라인 문서 스캐너",
  "Not in normal use. Scanning, editing, OCR and PDF generation all happen on your device. The exception is Google Drive backup, which is off by default; when you enable it, your PDFs are copied to your own Google account and nowhere else, and Scannera can only see the files it creates there. Anonymous crash reports and usage analytics are sent, never your documents. See the privacy policy for the detail.": "일반적인 사용에서는 아닙니다. 스캔, 편집, OCR, PDF 생성은 모두 기기에서 이루어집니다. 예외는 기본적으로 꺼져 있는 Google 드라이브 백업이며, 켜면 PDF가 내 Google 계정으로만 복사되고, Scannera는 그곳에서 자신이 만든 파일만 볼 수 있습니다. 익명의 비정상 종료 보고서와 사용 분석 데이터는 전송되지만, 문서는 절대 전송되지 않습니다. 자세한 내용은 개인정보처리방침을 참고하세요.",
- "Scannera: Private Document Scanner, PDF &amp; OCR for Android": "Scannera – PDF 스캐너, OCR 및 QR 스캐너"
+ "Scannera: Private Document Scanner, PDF &amp; OCR for Android": "Scannera – PDF 스캐너, OCR 및 QR 스캐너",
+ "Up to 3 saved documents, with unlimited pages in each": "문서는 최대 3개까지 저장(문서당 페이지 수는 무제한)",
+ "Limits on code scans": "코드 스캔 횟수 제한",
+ "Unlimited documents and code scans": "문서 및 코드 스캔 무제한",
+ "Scan, crop, enhance, on-device OCR, QR scanning, basic drawing and App Lock, with up to 3 saved documents and a small export watermark": "스캔, 자르기, 보정, 기기 내 OCR, QR 스캔, 기본 그리기, 앱 잠금. 문서는 최대 3개까지 저장, 작은 내보내기 워터마크 있음",
+ "What does the free version include?": "무료 버전에는 무엇이 포함되나요?",
+ "Scanning, cropping and enhancement, on-device OCR, QR and barcode scanning, basic drawing and App Lock. You can keep up to 3 saved documents, with unlimited pages in each, and exported PDFs carry a small Scannera watermark. Pro removes the watermark and the document limit.": "스캔, 자르기, 보정, 기기 내 OCR, QR 코드 및 바코드 스캔, 기본 그리기, 앱 잠금이 포함됩니다. 문서는 최대 3개까지 저장할 수 있고 문서당 페이지 수는 무제한이며, 내보낸 PDF에는 작은 Scannera 워터마크가 들어갑니다. Pro에서는 워터마크와 문서 수 제한이 없어집니다.",
+ "About": "소개",
+ "Instagram": "Instagram",
+ "Capture page after page in one session, review them together at the end, and export the lot as a single PDF. There is no page limit on either plan.": "한 번의 세션에서 페이지를 연달아 촬영하고, 마지막에 함께 검토한 뒤, 전부 하나의 PDF로 내보내세요. 무료 버전과 Pro 모두 페이지 수 제한이 없습니다."
 }

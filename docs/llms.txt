@@ -6,8 +6,11 @@ Get the app: https://play.google.com/store/apps/details?id=com.craftingapps.scan
 
 - Platform: Android 8.0 and later
 - Price: free to use; Scannera Pro is a one-time US$9.99 purchase with lifetime access, no subscription
-- Publisher: Crafting Apps
+- Publisher: Crafting Apps, an app developer based in India, founded by Sravani
+- Launched: late August 2026, on Google Play
 - Support: scannera.support@gmail.com
+- YouTube: https://www.youtube.com/@ScanneraApp
+- Instagram: https://www.instagram.com/scanneraapp/
 
 ## Pages
 
@@ -27,6 +30,7 @@ Get the app: https://play.google.com/store/apps/details?id=com.craftingapps.scan
   - [How to sign a PDF on your Android phone, and when you need a DSC](https://scannera.in/blog/sign-pdf-android/): free ways to sign a PDF on Android with Adobe Acrobat Reader, Google Drive and Scannera, the difference between a signature image and a DSC or Aadhaar eSign, and tips to keep your signature safe
   - [CamScanner alternatives for Android without ads](https://scannera.in/blog/camscanner-alternatives-android/): free, ad-free options (Files by Google, Google Drive, Genius Scan, Adobe Scan, FairScan, MakeACopy, Scannera), where each saves scans, and how to switch without losing documents
   - [How to keep Aadhaar, PAN and passport copies safe on your phone](https://scannera.in/blog/keep-aadhaar-pan-passport-safe-phone/): DigiLocker, masked Aadhaar, a biometric lock, locked folders and watermarked copies
+- [About](https://scannera.in/about/): who makes Scannera, where the company is based, and how to get in touch
 - [Privacy policy](https://scannera.in/privacy/)
 
 ## Features
@@ -46,8 +50,8 @@ Get the app: https://play.google.com/store/apps/details?id=com.craftingapps.scan
 
 ## Pricing
 
-- Free: scan, crop and enhance; on-device OCR and text extraction; QR and barcode scanning; basic drawing. Exported PDFs carry a small Scannera watermark, and there are limits on pages per scan, saved documents and code scans
-- Scannera Pro: US$9.99 one-time through Google Play, with lifetime access (the local price is shown in the app). Adds unlimited pages, documents and scans; watermark-free export and custom watermarks; signatures, highlights, notes and form filling; the QR code generator; automatic Google Drive backup. Restorable on any device signed in to the same Google Play account
+- Free: scan, crop and enhance; on-device OCR and text extraction; QR and barcode scanning; basic drawing; App Lock. Up to 3 saved documents, with unlimited pages in each, and a limit on code scans. Exported PDFs carry a small Scannera watermark
+- Scannera Pro: US$9.99 one-time through Google Play, with lifetime access (the local price is shown in the app). Adds unlimited documents and code scans; watermark-free export and custom watermarks; signatures, highlights, notes and form filling; the QR code generator; automatic Google Drive backup. Restorable on any device signed in to the same Google Play account
 
 ## Other languages
 
