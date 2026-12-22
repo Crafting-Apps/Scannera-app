@@ -18,6 +18,8 @@ Get the app: https://play.google.com/store/apps/details?id=com.craftingapps.scan
 
 - [Scannera home](https://scannera.in/): features, pricing and FAQ
 - [Compare scanner apps](https://scannera.in/compare/): Scannera against CamScanner, Adobe Scan, Genius Scan and the OneDrive scanner on privacy, features and price
+  - [Scannera vs CamScanner](https://scannera.in/compare/scannera-vs-camscanner/): storage and sync, ads and watermark, OCR, price, and when CamScanner is the better choice
+  - [Scannera vs Adobe Scan](https://scannera.in/compare/scannera-vs-adobe-scan/): sign-in, Adobe cloud storage, offline OCR, price, and when Adobe Scan is the better choice
 - [PDF scanner](https://scannera.in/pdf-scanner-android/): scanning to multi-page PDFs, annotation, signing and watermarks
 - [OCR scanner](https://scannera.in/ocr-scanner-android/): on-device text recognition and its language coverage and limits
 - [Private document scanner](https://scannera.in/private-document-scanner/): what runs locally and what does not
