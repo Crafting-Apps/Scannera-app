@@ -74,3 +74,7 @@ The home page and the five main pages above are also published in Japanese, Kore
 - OCR covers Latin-script languages plus Hindi, Marathi, Chinese, Japanese and Korean, and runs from a model bundled in the app.
 - Google Drive backup is optional and off by default; it writes to the user's own Drive, not to a Scannera server.
 - Anonymous crash reports and usage analytics are sent; document content never is.
+
+## Optional
+
+- [Full text of the site](https://scannera.in/llms-full.txt): every English page above in one plain-text file, generated from the site

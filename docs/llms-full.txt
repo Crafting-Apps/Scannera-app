@@ -1,0 +1,2618 @@
+# Scannera: full text
+
+> The text of every English page on scannera.in, generated from the site. For a short index with one line per page, see https://scannera.in/llms.txt
+
+Pages: 20. The home page and the five main pages are also published in Japanese, Korean, Simplified Chinese, Spanish, Italian, German and French; this file has the English versions only.
+
+# Scannera: Private Document Scanner, PDF & OCR for Android
+
+URL: https://scannera.in/
+
+> Scannera is a privacy-focused Android scanner for documents, PDFs, OCR and QR codes. Scan, edit, sign and export documents with fast on-device processing.
+
+## Your paperwork stays yours.
+
+Scannera is a private, offline document scanner and PDF maker for Android. Scan to PDF, pull out text with OCR, sign, watermark and share, all on your device.
+
+Android 8.0 and later · Free to use · Optional one-time Pro upgrade
+
+**100%** – On-device processing
+
+**Offline** – Works with no signal
+
+**0** – Accounts required
+
+**One-time** – Pro purchase, never a subscription
+
+How it works
+
+### Paper in. Finished PDF out.
+
+Three steps, and every one of them runs on your phone.
+
+Fig 01 · Capture
+
+#### Point the camera. Scannera does the rest.
+
+It finds the page borders, straightens the angle you actually shot it at, and lifts the shadow your hand was casting. Keep going and every page lands in the same document.
+
+### Edge detection and perspective correction
+
+Page borders are found instantly and the skew is corrected, so a photo taken at an angle comes out square. You can adjust the crop by hand whenever the automatic guess is not what you wanted.
+
+### Shadow removal and enhancement
+
+Uneven lighting and hand shadows are removed. Five filters sharpen contrast and readability: Original, Grayscale, B&W, Magic Color and Auto Enhance.
+
+### Multi-page batch scanning
+
+Capture page after page in one session, review them together at the end, and export the lot as a single PDF. There is no page limit on either plan.
+
+### Dedicated capture modes
+
+Modes for documents, agreements, ID cards, driving licences, passports and business cards, so the crop and enhancement suit what you are actually scanning.
+
+Fig 02 · Read
+
+#### Your scan becomes text you can use.
+
+On-device OCR reads the page back as selectable text you can copy, share and search. The recognition model ships inside the app, so the page never goes anywhere to be read.
+
+### Six scripts, recognised offline
+
+Latin-script languages along with Hindi and Marathi, Chinese, Japanese and Korean. It is not a universal, every-language engine, and results depend on how clear the scan is.
+
+### Search the words inside your documents
+
+Full-text search runs across the text recognised in your scans, not just file and folder names, so you can find a page by something written on it.
+
+### Copy, paste, share
+
+Recognised text comes back as plain text, ready for an email, a note or a message. The scanned page is untouched, so you keep the PDF as well as the words.
+
+Fig 03 · Finish
+
+#### Sign it, stamp it, send it.
+
+Mark up the page, drop in your signature, add a watermark and export. Import PDFs you already have and edit those the same way. The whole edit happens locally.
+
+### Annotate and fill
+
+Draw, highlight, add text, shapes, arrows, dates, images and sticky notes directly on a page, and fill out PDF forms.
+
+### Signatures
+
+Draw a signature, type one, or photograph one on white paper and have the background removed. Saved signatures live in a library and can be placed on any document.
+
+### Custom watermarks
+
+Stamp your own text on exported PDFs and shared images before they leave your phone. Reuse the ones you use often.
+
+### Import and export
+
+Bring in existing PDFs and images, re-export after editing, or share a single page as an image.
+
+A look around
+
+### Every screen, up close.
+
+Swipe through the app as it looks today.
+
+Private from the first screen
+
+Multi-page scans
+
+Copy text off any page
+
+Annotate and sign
+
+Colour-coded folders
+
+Your own watermark
+
+Backup to your own Drive
+
+Also included
+
+### What else Scannera does
+
+#### QR and barcode tools
+
+On-device recognition for every standard QR and barcode format, plus a generator for links and text.
+
+#### Folders and full-text search
+
+Colour-coded folders, real page thumbnails and dates, and search that looks inside your scans as well as at their names.
+
+#### App Lock
+
+Require your device screen lock, so a PIN, pattern, password or fingerprint stands between anyone else and your documents.
+
+#### Optional Google Drive backup
+
+Off by default. Turn it on and PDFs back up to your Google account, on Wi-Fi only if you prefer. Scannera only ever sees the files it creates there.
+
+#### Light and dark themes
+
+Fast rendering, a layout that stays out of your way, and an interface available in 15 languages.
+
+#### Deeper reading
+
+More on the [PDF scanner](https://scannera.in/pdf-scanner-android/), the [OCR scanner](https://scannera.in/ocr-scanner-android/), the [private document scanner](https://scannera.in/private-document-scanner/) and [offline scanning](https://scannera.in/offline-document-scanner-android/).
+
+Video
+
+### See Scannera in two minutes
+
+A short tour: scanning, cleaning up a page, copying its text and exporting a PDF, all on the phone.
+
+Why Scannera
+
+### The documents you least want to lose are the ones you least want to upload.
+
+Passports. Tax forms. Medical records. Contracts. Most scanner apps send them to a server and ask you to make an account first. Scannera does neither.
+
+#### It runs on your phone
+
+Edge detection, filtering, OCR, annotation, signing and PDF export all happen on your device's own hardware. Nothing is sent away to be processed.
+
+#### It works in airplane mode
+
+Scanning, OCR, signing, watermarking and export need no connection at all. A connection is only used to buy Pro or to sync Drive backup, if you switch it on.
+
+#### It never asks who you are
+
+No email, no account, no profile. Install it and start scanning. A Google sign-in is only needed if you choose to turn on Drive backup.
+
+Being precise about it: Scannera sends anonymous crash reports and usage analytics, which contain no document content. Your scans are never among them. The full detail is in the [privacy policy](https://scannera.in/privacy/).
+
+Pricing
+
+### Pay once, or not at all.
+
+No subscription, no renewals, no per-scan fees. Pro is US$9.99, a single purchase through Google Play with lifetime access.
+
+FREE
+
+#### Free
+
+Everything you need to scan a document today
+
+- Scan, crop and enhance
+- On-device OCR and text extraction
+- QR and barcode scanning
+- Basic drawing
+- App Lock
+- PDF export carries a small Scannera watermark
+- Up to 3 saved documents, with unlimited pages in each
+- Up to 3 code scans
+
+Start free
+
+LIFETIME
+
+#### Scannera Pro
+
+US$9.99, one-time · Your local price is shown in the app
+
+- Unlimited documents and code scans
+- Watermark-free export, plus your own custom watermarks
+- Signatures, highlights, notes and form filling
+- QR code generator
+- Automatic Google Drive backup
+- Restorable on any device on the same Play account
+
+Get Scannera Pro
+
+FAQ
+
+### Questions, answered
+
+### Are my scans uploaded anywhere?
+
+No. Scanning, editing, filtering, text recognition and PDF export all happen on your device. The one exception is Google Drive backup, which is off by default and goes to your own account. Anonymous crash reports and usage analytics are sent, never your documents.
+
+### Does Scannera work offline?
+
+Yes, in airplane mode. A connection is only needed to buy Pro or to sync Drive backups.
+
+### Which languages does the OCR read?
+
+Latin-script languages, plus Hindi and Marathi, Chinese, Japanese and Korean. Pick the script in Settings, under Text recognition: Latin (the default), Devanagari for Hindi and Marathi, Chinese, Japanese or Korean. Accuracy depends on how clear the scan is, so proofread anything important.
+
+### Can I search the text inside my scans?
+
+Yes. Search runs across the recognised text as well as document and folder names.
+
+### Can I sign documents?
+
+Yes. Draw a signature, type one, or photograph one on white paper and have the background removed. Saved signatures can be placed on any document. Signing is a Pro feature.
+
+### Do I need an account?
+
+No. No sign-up, no email, no profile. A Google sign-in is only needed if you turn on Drive backup.
+
+### Is there a subscription?
+
+No. Scannera is free to use, and Pro is a single one-time purchase of US$9.99 with lifetime access, restorable on any device signed in to the same Google Play account.
+
+### What does the free version include?
+
+Scanning, cropping and enhancement, on-device OCR, QR and barcode scanning, basic drawing and App Lock. You can keep up to 3 saved documents, with unlimited pages in each, and make up to 3 code scans. Exported PDFs carry a small Scannera watermark. Pro removes the watermark and these limits.
+
+### What can it scan?
+
+Contracts, receipts, invoices, whiteboards, lecture notes, business cards, warranties and identity documents, with dedicated capture modes for each.
+
+---
+
+# Scannera vs CamScanner, Adobe Scan & Genius Scan | Comparison
+
+URL: https://scannera.in/compare/
+
+> How Scannera compares with CamScanner, Adobe Scan, Genius Scan and the OneDrive scanner on privacy, offline use, features and price.
+
+## Scannera vs the subscription scanners
+
+CamScanner, Adobe Scan and Genius Scan are capable apps with real engineering behind them. They also process your pages on their servers, ask you to sign in, and charge you again every year. Scannera does the work on your phone, needs no account, and asks for one payment or none at all.
+
+Android 8.0 and later · Free to use · Optional one-time Pro upgrade
+
+**On device** – Scanning, OCR and export run locally
+
+**0** – Accounts required
+
+**One-time** – Pro purchase, never a subscription
+
+**Offline** – Everything works in airplane mode
+
+The short version
+
+### Three questions worth asking before you install a scanner
+
+#### Where does the page go?
+
+A scanner that enhances, reads or stores your page on a server has to receive the page first. Passports, tax forms and contracts are exactly the documents you would rather not hand to a third party. Scannera processes them on your phone's own hardware.
+
+#### Who are you to the app?
+
+Most of the big scanners want an account before you can scan: an email, a profile, a file history tied to your identity. Scannera has no sign-up at all. A Google sign-in appears only if you choose to turn on Drive backup to your own account.
+
+#### What does it cost in five years?
+
+A yearly plan is not a price, it is a direction of travel. At around US$60 a year, five years of a scanner subscription runs to roughly US$300. Scannera Pro is US$9.99, paid once, restorable on any device on the same Google Play account.
+
+Feature and price comparison
+
+### Scannera vs CamScanner, Adobe Scan and Genius Scan
+
+How the main Android document scanners differ on the things that decide where your paperwork ends up, and what each one costs.
+
+|  | Scannera | CamScanner | Adobe Scan | Genius Scan | OneDrive scanner |
+| --- | --- | --- | --- | --- | --- |
+| Account required to scan | No account, ever | Account expected for sync and most paid features | Adobe account required | No account for local scanning; account for cloud features | Microsoft account required |
+| What it costs | Free to use, or one lifetime purchase of US$9.99 | Subscription: around US$60 a year, or about US$10 a month | Subscription: Premium commonly listed around US$70 a year | Subscription: Ultra listed around US$40 a year; the old one-time plan is retired | Free with a Microsoft account; more OneDrive storage sold separately |
+| Where processing happens | On the device: capture, filters, OCR, annotation, signing and PDF export | Cloud services for OCR and several conversion features | Cloud OCR and Adobe Document Cloud storage | On the device, with optional cloud exports | Scans save to OneDrive; there is no local-only option |
+| Works fully offline | Yes, in airplane mode | Core capture yes; server-side features no | Capture yes; OCR and cloud features no | Largely yes for capture and export | No; the scan is a OneDrive upload |
+| Text recognition (OCR) | On-device, bundled model: Latin scripts plus Hindi, Marathi, Chinese, Japanese, Korean | Cloud OCR, many languages, page quotas on paid plans | Cloud OCR, page limits by plan | OCR included in the paid plans | Cloud OCR through Microsoft 365 |
+| Watermark on free exports | Small Scannera mark on free; gone on Pro | Watermark on the free tier | No watermark | Free tier is limited rather than watermarked | No watermark |
+| Annotate, fill and sign | Draw, highlight, text, shapes, arrows, dates, notes, forms and signatures (Pro) | Annotation and signing on paid plans | Signing via Adobe Acrobat sign-in | Annotation and signing on paid plans | Handled in other Microsoft apps, not the scanner |
+| Custom watermarks | Your own text, reusable (Pro) | On paid plans | Not a focus of the app | Not a focus of the app | Not included |
+| QR and barcode tools | Scanner for standard formats, plus a generator (Pro) | Separate feature set, plan dependent | Not included | Not included | Not included |
+| Backup | Optional, off by default, to your Google Drive | Provider's own cloud, central to the product | Adobe Document Cloud, central to the product | Exports to your own cloud services | OneDrive, and only OneDrive |
+| App lock | Uses your device screen lock | Available on paid plans | Not a separate feature | Available | Not a separate feature |
+| Cost over five years | US$9.99, paid once, then nothing | Roughly US$300 | Roughly US$350 | Roughly US$200 | Free, at the price of cloud-only storage |
+| What the free tier gives you | Scan, crop, enhance, on-device OCR, QR scanning, basic drawing and App Lock, with up to 3 saved documents and a small export watermark | Scanning with a watermark on exports and feature limits | Scanning with limited OCR pages and cloud storage | Scanning and export, with the advanced features held back | Free scanning, but only with an account and only into the cloud |
+
+Compiled from the apps' own published descriptions, help pages and store listings in November 2026. Prices are typical US list prices, rounded; they differ by country, change without notice, and promotional trials are common, so the figure in your own store is the one that counts. Scannera is our app, so read the Scannera column as a claim we are accountable for and the others as a summary of what their makers publish.
+
+Microsoft Lens, long the free default on Android, was retired from the stores in February 2026 and stopped working the following month. Microsoft points former users to the scanner built into the OneDrive app, which needs a Microsoft account and saves scans to the cloud rather than to the phone. If you came looking for a Lens replacement that keeps files local, that is the gap Scannera fills.
+
+Being fair about it
+
+### When one of the others is the better choice
+
+No app wins on every axis, and we would rather you installed the right one than ours.
+
+**You need iPhone, desktop or web as well.** Scannera is Android only. CamScanner, Adobe Scan and Genius Scan all run across platforms and keep a copy of everything in sync, which is genuinely useful if you scan on a phone and file on a laptop.
+
+**You need OCR in a language we do not bundle.** An on-device model is a fixed size, so ours covers Latin scripts plus Hindi, Marathi, Chinese, Japanese and Korean. Cloud OCR has no such ceiling and reads far more languages.
+
+**You are buying for a team.** Shared folders, admin controls, seat management and audit trails are what the business tiers of the subscription apps are for. Scannera is built for one person and their own paperwork.
+
+**You want your scans in a provider's cloud by default.** Some people do, and it is a reasonable preference. Scannera's backup is optional, off by default, and goes to your own Google Drive rather than to us.
+
+Scannera pricing
+
+### Pay once, or not at all.
+
+No subscription, no renewals, no per-scan fees. Pro is US$9.99, a single purchase through Google Play with lifetime access.
+
+FREE
+
+#### Free
+
+Everything you need to scan a document today
+
+- Scan, crop and enhance
+- On-device OCR and text extraction
+- QR and barcode scanning
+- Basic drawing
+- App Lock
+- PDF export carries a small Scannera watermark
+- Up to 3 saved documents, with unlimited pages in each
+- Up to 3 code scans
+
+Start free
+
+LIFETIME
+
+#### Scannera Pro
+
+US$9.99, one-time · Your local price is shown in the app
+
+- Unlimited documents and code scans
+- Watermark-free export, plus your own custom watermarks
+- Signatures, highlights, notes and form filling
+- QR code generator
+- Automatic Google Drive backup
+- Restorable on any device on the same Play account
+
+Get Scannera Pro
+
+FAQ
+
+### Questions people ask when switching
+
+### Is Scannera a good CamScanner alternative?
+
+If what you want is scanning, OCR, PDF editing and signing without a subscription or an account, yes. If you rely on CamScanner's cloud sync across phone, desktop and web, or on its team features, it still does things Scannera does not.
+
+### Can I move my existing scans across?
+
+Export your documents as PDFs or images from your current app, then import them into Scannera from your device. Imported PDFs can be annotated, signed and watermarked like anything you scan here.
+
+### Why is Scannera cheaper than the others?
+
+Because there are no servers to pay for. Processing runs on your phone, so there is no per-scan cloud cost to recover from you every year. That is the trade: no cloud bill, and no cloud.
+
+### Is Pro really one payment?
+
+Yes. One purchase through Google Play with lifetime access, restorable on any device signed in to the same Play account. There is no renewal and no second tier above it.
+
+### What replaced Microsoft Lens?
+
+Microsoft retired Lens in early 2026 and points users to the scanner inside the OneDrive app, which requires a Microsoft account and saves scans to OneDrive. Scannera needs no account and keeps files on the device, with Google Drive backup available if you want it.
+
+### Does Scannera show ads?
+
+The free tier is limited rather than ad-funded: page and document caps and a small export watermark, which Pro removes. Your documents are never used to target anything.
+
+---
+
+# Offline Document Scanner for Android | Scannera
+
+URL: https://scannera.in/offline-document-scanner-android/
+
+> Scan documents, create PDFs and extract text offline with Scannera for Android. Your scans stay on your device with no account or cloud upload required.
+
+## Offline Document Scanner for Android
+
+Scannera turns your Android phone into a document scanner that captures, cleans up, reads and exports paperwork without an internet connection. Scanning, OCR and PDF export all run on the device, there is no account to create, and nothing is uploaded unless you switch on Google Drive backup yourself.
+
+Android 8.0 and later · Free to use · Optional one-time Pro upgrade
+
+**Offline** – Capture, edit and export with no signal
+
+**On device** – OCR and PDF creation run locally
+
+**0** – Accounts required
+
+**Optional** – Google Drive backup, off by default
+
+How it works
+
+### What makes Scannera an offline document scanner?
+
+“Offline” only means something if the work actually happens on your phone. In Scannera, it does.
+
+Every step of a normal scanning session runs on your Android device, using the phone's own camera and processor. With the app installed you can put the phone in airplane mode and still complete a full document from capture to exported PDF:
+
+- **Document capture.** The camera preview and shutter, including the dedicated modes for documents, agreements, ID cards, licences, passports and business cards.
+- **Edge detection and perspective correction.** Page borders are found and the skew is straightened locally.
+- **Image filtering.** Original, Grayscale, Black & White, Magic Color and Auto Enhance are applied on the device.
+- **OCR.** Text recognition uses a model bundled with the app, so no page is sent away to be read.
+- **Annotation and signatures.** Drawing, highlighting, text, shapes, notes and signature placement.
+- **Watermarking.** Your own text is stamped onto exports before they leave the app.
+- **PDF creation and export.** Single and multi-page PDFs are assembled and written locally, then shared wherever you choose.
+
+A connection is only needed for two things: buying the one-time [Pro upgrade](https://scannera.in/#pricing) through Google Play, and syncing Google Drive backup if you have turned it on. Scannera also sends anonymous crash reports and usage analytics, never your documents. The [privacy policy](https://scannera.in/privacy/) sets out exactly what that covers.
+
+The case for it
+
+### Why use an offline document scanner?
+
+#### No internet required
+
+Aeroplanes, basements, site offices, classrooms, trains and patchy rural coverage are all ordinary places to need a scan. Scannera does not wait for a signal to finish the job.
+
+#### Better privacy
+
+Tax forms, medical letters, contracts and IDs are processed on your own hardware rather than being handed to someone else's scanning service to read.
+
+#### No account required
+
+There is no sign-up, no email and no profile. Install the app and the scanner is ready. Nothing is gated behind registration.
+
+#### Fast local processing
+
+Pages are not uploaded and downloaded again to be enhanced or read, so a batch of scans finishes at the speed of your phone rather than your connection.
+
+#### Fewer places for data to sit
+
+Files that were never uploaded do not need to be tracked down and deleted later. What stays on your device stays under your control.
+
+#### Cloud backup still available
+
+Offline processing does not mean no backup. Turn on Google Drive backup and finished PDFs copy to your own Google account, on Wi-Fi only if you prefer.
+
+Features
+
+### What you can do without a connection
+
+The tools that matter most to offline scanning, all part of the Scannera document scanner.
+
+#### Automatic document detection
+
+Page boundaries are found as you frame the shot, and perspective skew is corrected so a photo taken at an angle comes out square.
+
+#### Multi-page PDF scanning
+
+Batch mode captures page after page in one session, reviews them together, and exports the set as a single PDF. Free scans have a page limit per batch; Pro removes it. More on the [PDF scanner](https://scannera.in/pdf-scanner-android/).
+
+#### Offline OCR
+
+Text is recognised with an OCR model bundled inside the app, so a scan can be turned into copyable text with no connection and no upload.
+
+#### PDF annotation and signatures
+
+Draw, highlight, add text, shapes, arrows, dates and sticky notes, and place a signature you drew, typed or photographed, on your scans or on PDFs you import.
+
+#### Custom watermarks
+
+Stamp your own text across exported PDFs and shared images, useful for marking a contract as a copy before you send it on.
+
+#### QR and barcode tools
+
+The camera reads standard QR code and barcode formats on device, and the generator turns any text or link into a QR code.
+
+#### App Lock
+
+Require your device screen lock (PIN, pattern, password or fingerprint) before the app will open, so a borrowed phone does not open your paperwork.
+
+#### Import and organise
+
+Pull in PDFs and images already on your device, sort everything into colour-coded folders, and find documents by the words inside them.
+
+#### Five capture filters
+
+Original, Grayscale, Black & White, Magic Color and Auto Enhance clean up contrast and readability before the page is exported.
+
+Text recognition
+
+### Offline OCR on Android
+
+Scannera can recognise the text in a scanned page using an OCR model that ships inside the app. Because the model is on the device, recognition works with no connection and the page itself is never sent anywhere to be read.
+
+The bundled model recognises Latin-script text along with Hindi and Marathi, Chinese, Japanese and Korean. It is not a universal, every-language engine, and like any OCR its results depend on the quality of the scan: a flat, well-lit, in-focus page reads far better than a creased receipt photographed in the dark. Expect to proofread the output rather than trust it blindly.
+
+Once a page has been recognised, the extracted text can be copied and shared as plain text, so it can go straight into an email, a note or a document. The in-app search also runs across the recognised text inside your scans, not just document and folder names. The [OCR scanner](https://scannera.in/ocr-scanner-android/) page goes further into how recognition works and where its limits are.
+
+Privacy
+
+### Your documents stay on your device
+
+Scanning, editing and filtering, text recognition, annotation and signing, and PDF generation all happen locally on your Android phone. There is no account, no profile and no upload step in a normal scanning session. The file you export is written on your device and goes only where you send it.
+
+There is one deliberate exception, and it is worth stating plainly. **Google Drive backup is optional and off by default.** If you turn it on, Scannera signs in to your Google account and copies your scanned PDFs to your Drive automatically, and over Wi-Fi only if you prefer. It asks for access to the files it creates in your Drive, not the rest of your Drive. Nothing goes to a Scannera server; there isn't one for your documents.
+
+Scannera is also not an app that never touches the internet. It uses a connection to verify a Pro purchase through Google Play, to sync Drive backups when you have enabled them, and to send anonymous crash reports and usage analytics that help fix problems across different Android devices. That diagnostic data contains no document content. The [Scannera privacy policy](https://scannera.in/privacy/) spells out each of these in detail, and the [private document scanner](https://scannera.in/private-document-scanner/) page covers the architecture behind them.
+
+Comparison
+
+### Offline scanner vs cloud-based scanner
+
+Both approaches are legitimate, and they trade off differently. Here is roughly how they compare.
+
+|  | Offline processing | Cloud-based processing |
+| --- | --- | --- |
+| Internet required | Not needed for capture, editing, OCR or PDF export | Needed for the steps that run on the provider's servers |
+| Document processing | Runs on your phone's own hardware | Runs on remote servers after the page is uploaded |
+| Privacy considerations | Document content stays on the device unless you export or back it up | Document content is transmitted to, and handled by, a third party |
+| Account requirement | Often none; Scannera needs none | Usually an account, since files are tied to it |
+| Works in poor connectivity | Yes; speed depends on the device, not the signal | Degrades or stalls when the connection is weak |
+| Cloud backup | Optional and separate from processing; in Scannera, your own Google Drive | Typically built in, and often the default place files live |
+
+A general comparison of the two approaches. Individual apps differ, so check what any specific scanner actually does.
+
+Use cases
+
+### Who can use an offline document scanner?
+
+Students handing in assignments, professionals filing expenses, small businesses keeping their own records, travellers away from reliable data, teachers digitising handouts, office workers clearing a paper tray, and anyone whose paperwork is nobody else's business.
+
+- Receipts
+- Invoices
+- Contracts
+- Assignments
+- Lecture notes
+- Forms
+- Business cards
+- ID documents
+- Certificates
+- Whiteboards
+
+FAQ
+
+### Offline scanning, answered
+
+### Does Scannera work without internet?
+
+Yes. Capture, edge detection, filtering, OCR, annotation, signing, watermarking and PDF export all work with no connection, so you can complete a document in airplane mode. A connection is only needed to buy the one-time Pro upgrade through Google Play, to sync Google Drive backup if you have enabled it, and to send anonymous diagnostics.
+
+### Can I create PDFs offline?
+
+Yes. Scanned pages are assembled and written into a PDF on your device, including multi-page documents captured in batch mode. Free scans are limited to a set number of pages per batch and Pro removes that limit, but neither the free nor the Pro export needs a connection.
+
+### Does Scannera have offline OCR?
+
+Yes. Text recognition uses an OCR model bundled with the app, so it runs on the device with no upload. The bundled model covers Latin-script text plus Hindi and Marathi, Chinese, Japanese and Korean, and accuracy depends on how clear the scan is, so proofread anything important. Pick the script in Settings, under Text recognition: Latin (the default), Devanagari for Hindi and Marathi, Chinese, Japanese or Korean. Recognised text can be copied, shared and searched as plain text.
+
+### Do I need an account to use Scannera?
+
+No. There is no sign-up, no email and no profile. Install the app and start scanning. A Google sign-in is only involved if you choose to turn on Drive backup.
+
+### Are my documents uploaded anywhere?
+
+Not in normal use. Scanning, editing, OCR and PDF generation all happen on your device. The exception is Google Drive backup, which is off by default; when you enable it, your PDFs are copied to your own Google account and nowhere else, and Scannera can only see the files it creates there. Anonymous crash reports and usage analytics are sent, never your documents. See the [privacy policy](https://scannera.in/privacy/) for the detail.
+
+### Can I annotate PDFs offline?
+
+Yes. Drawing, highlighting, text, shapes, arrows, dates, sticky notes and signatures all work without a connection, on scans you have just taken and on PDFs you import from your device.
+
+### Is Scannera available for Android?
+
+Yes. Scannera runs on Android 8.0 and later and is available on Google Play. It is free to use, with an optional one-time Pro upgrade and no subscription.
+
+---
+
+# PDF Scanner for Android | Scannera
+
+URL: https://scannera.in/pdf-scanner-android/
+
+> Scan documents into clear multi-page PDFs with Scannera for Android. Annotate, sign and watermark them, import your own files, and work fully offline.
+
+## PDF Scanner for Android
+
+Scannera turns paper into a proper PDF using your phone camera: finding the page, straightening it, sharpening the contrast, and combining as many pages as you need into a single file. Editing, signing and export all happen on the device.
+
+Android 8.0 and later · Free to use · Optional one-time Pro upgrade
+
+**Multi-page** – Batch scanning into one PDF
+
+**5** – Image filters for readable pages
+
+**Offline** – Capture to export with no signal
+
+**Import** – Edit PDFs already on your device
+
+The workflow
+
+### What makes Scannera a PDF scanner?
+
+A camera app gives you a photo of a page. A PDF scanner gives you a document. These are the steps in between.
+
+Scannera takes a sheet of paper through a complete production run, from the moment you frame it in the camera to the finished file you send on. Every step below happens inside the app, on your phone.
+
+1. **Capture.** Frame the page in the camera. There are dedicated modes for documents, agreements, ID cards, driving licences, passports and business cards, so the app knows roughly what shape it is looking for.
+2. **Detect and correct.** Page borders are found automatically, perspective skew is straightened, and shadows are removed, so a page photographed at an angle comes out square and evenly lit.
+3. **Enhance.** Five filters clean up contrast and legibility before anything is written to a file.
+4. **Review and organise.** Batch mode gathers the pages you captured and lets you look at them together at the end. Finished documents drop into colour-coded folders, searchable by name or by the text inside them.
+5. **Edit.** Annotate, mark up and sign the document, on scans you just took, or on PDFs you imported from elsewhere.
+6. **Watermark.** Optionally stamp your own text across the export before it leaves the app.
+7. **Export and share.** Write the pages out as a single PDF, or share an individual page as an image.
+
+None of these steps need a connection. If you want the detail on what that means in practice, the [offline document scanner](https://scannera.in/offline-document-scanner-android/) page walks through it.
+
+A multi-page agreement after capture, correction and enhancement.
+
+Multi-page
+
+### Scan multiple pages into one PDF
+
+Most real documents are not one page. A contract runs to eight, a set of expense receipts to a dozen, a chapter of lecture notes to however many the lecturer filled.
+
+Batch mode is built for that. You capture page after page in a single session without stopping to save between shots, and the app holds them together as one document. At the end of the session you review the captured pages as a set, then export the whole thing as a single multi-page PDF rather than a folder of loose images.
+
+One limit worth knowing before you start a long document: free scans are capped at a set number of pages per batch. The one-time [Pro upgrade](https://scannera.in/#pricing) removes that cap. Neither the free nor the Pro export needs a connection; the page limit is the only difference to the workflow.
+
+For a step-by-step guide that also covers the free scanners built into Android, see [how to scan multiple pages into one PDF on Android](https://scannera.in/blog/scan-multiple-pages-one-pdf/).
+
+Image quality
+
+### Create clear, readable PDFs
+
+A scan is only useful if the person receiving it can read it. Five filters, each suited to a different kind of page.
+
+#### Original
+
+Leaves the captured colours alone. The right choice for anything where the colour carries meaning: a highlighted contract, a printed photo, a colour-coded form.
+
+#### Grayscale
+
+Drops the colour but keeps the shading. Useful for printed pages with photographs or diagrams, where pure black and white would lose the detail.
+
+#### Black & White
+
+Pushes everything to two tones for maximum text contrast, and produces the smallest files. Best for plain printed text you want to be unambiguous.
+
+#### Magic Color
+
+Lifts the page towards a clean white background with crisp dark text, the way a flatbed scanner would render it. A good default for everyday paperwork.
+
+#### Auto Enhance
+
+Lets the app judge the page and adjust for it. The quickest route when you are scanning a stack of mixed documents and do not want to choose per page.
+
+#### Before the filter runs
+
+Edge detection, perspective correction and shadow removal are applied first, so the filter works on a flat, square page rather than a skewed photograph of one.
+
+If what you actually need is the words rather than the picture of them, Scannera's [on-device OCR](https://scannera.in/ocr-scanner-android/) can pull recognised text out of a scanned page and hand it to you as plain text.
+
+PDF editor
+
+### Edit and annotate PDFs
+
+Scanning is half the job. Marking the document up is the other half.
+
+Scannera's editor works on the scans you have just taken and on PDFs you brought in from elsewhere. The full annotation set is:
+
+- **Drawing.** Freehand ink over any part of the page.
+- **Highlighting.** Mark the clause or figure that matters.
+- **Text.** Type directly onto the document.
+- **Shapes and arrows.** Box a section, point at a detail.
+- **Dates.** Stamp a date onto the page.
+- **Images.** Place an image onto the document.
+- **Sticky notes.** Attach a comment without covering the text underneath.
+
+#### Signatures
+
+You can draw a signature with your finger, type one, or photograph an existing signature on white paper and have the background removed automatically. Saved signatures live in a library, so the one you made last month can be placed on today's contract without redrawing it.
+
+#### Watermarks
+
+Custom text watermarks can be stamped across exported PDFs and shared images. The practical use is to mark a document as a copy, or as confidential, before you send it to someone.
+
+Annotation toolbar, a highlight and a placed signature.
+
+A live preview of your watermark before it goes on an export.
+
+Import
+
+### Import existing PDFs and images
+
+Not every document starts at your camera. Plenty arrive as email attachments, downloads or photos already sitting in your gallery.
+
+Scannera can bring in existing PDFs and images from your device, put them through the same editor as a fresh scan to annotate, sign and watermark, then export the result. That makes it useful as a plain PDF editor as well as a scanner: a contract that arrived by email can be signed and sent back without the round trip through a desktop.
+
+Imported documents sit in the same library as scanned ones, organised into colour-coded folders and searchable by name or by the text inside them.
+
+Scanned and imported documents share one folder library.
+
+No signal needed
+
+### Work offline
+
+The whole PDF workflow above (capture, correction, filtering, annotation, signing, watermarking and export) runs on your phone and needs no internet connection. You can build a finished multi-page PDF in airplane mode.
+
+A connection is only involved in three places: buying the one-time Pro upgrade through Google Play, syncing Google Drive backup if you have switched it on, and sending anonymous crash and usage diagnostics. None of those are part of making a PDF. There is more detail on the [offline document scanner](https://scannera.in/offline-document-scanner-android/) page.
+
+Privacy
+
+### Keep your documents private
+
+Contracts, invoices and identity documents are exactly the things you would rather not upload to a stranger's server just to turn them into a PDF. In Scannera, the scanning, enhancement, editing and PDF generation all happen on your device, and there is no account to create before you can start.
+
+The one deliberate exception is Google Drive backup, which is optional and off by default; when you turn it on, your PDFs go to your own Google account. Anonymous crash reports and usage analytics are sent too, never your documents. The [private document scanner](https://scannera.in/private-document-scanner/) page covers the architecture, and the [privacy policy](https://scannera.in/privacy/) has the full detail.
+
+Use cases
+
+### Who can use a PDF scanner?
+
+Anyone who has been asked to “send that over as a PDF” and did not want to find a scanner to do it. Students turning in written work, professionals filing expenses, small businesses keeping their own records, and anyone clearing a tray of paper into something searchable.
+
+- Receipts
+- Invoices
+- Contracts
+- Reports
+- Study notes
+- Business documents
+- Forms
+- Certificates
+- Business cards
+
+FAQ
+
+### PDF scanning, answered
+
+### Can Scannera scan documents to PDF?
+
+Yes. Scanned pages are written out as a PDF on your device, either one page at a time or as a multi-page document captured in batch mode. You can also share an individual page as an image instead.
+
+### Can I scan several pages into a single PDF?
+
+Yes. Batch mode captures page after page in one session without stopping to save between shots, reviews them together at the end, and exports the set as one multi-page PDF. Free scans are capped at a set number of pages per batch, and the one-time Pro upgrade removes that cap.
+
+### Does the PDF scanner work without internet?
+
+Yes. Capture, edge detection, perspective correction, filtering, annotation, signing, watermarking and PDF export all run on your phone with no connection. A connection is only needed to buy Pro through Google Play, to sync Google Drive backup if you have enabled it, and to send anonymous diagnostics.
+
+### Can I edit or annotate a PDF in Scannera?
+
+Yes. You can draw, highlight, add text, shapes, arrows, dates, images and sticky notes, and place a signature, on scans you have just taken and on PDFs you imported from your device.
+
+### Can I import a PDF that is already on my phone?
+
+Yes. Existing PDFs and images can be imported from your device, edited in the same editor as a fresh scan, and exported again. Imported files sit in the same folder library as scanned ones.
+
+### How do I make a scan easier to read?
+
+Five filters are available before export: Original, Grayscale, Black and White, Magic Color and Auto Enhance. Edge detection, perspective correction and shadow removal are applied first, so the filter works on a flat, square page rather than an angled photograph of one.
+
+### Can I add a watermark to an exported PDF?
+
+Yes. Custom text watermarks can be applied to exported PDFs and shared images, which is useful for marking a document as a copy or as confidential before sending it.
+
+### Can I sign a PDF on my phone?
+
+Yes. You can draw a signature, type one, or photograph an existing signature on white paper and have the background removed automatically. Saved signatures are kept in a library and can be placed on any document.
+
+---
+
+# OCR Scanner for Android | Scannera
+
+URL: https://scannera.in/ocr-scanner-android/
+
+> Extract text from scanned pages with Scannera's on-device OCR for Android. Recognition runs offline with no upload, and the text is yours to copy or share.
+
+## OCR Scanner for Android
+
+Scannera reads the text on a scanned page using an OCR model bundled inside the app, so recognition happens on your phone with no upload and no connection. The result comes back as plain text you can copy, share or paste anywhere.
+
+Android 8.0 and later · Free to use · Optional one-time Pro upgrade
+
+**On device** – Recognition runs on your phone
+
+**Offline** – No connection, no upload
+
+**6 scripts** – Latin, Devanagari, Chinese, Japanese, Korean
+
+**Plain text** – Copy or share the result
+
+The basics
+
+### What is an OCR scanner?
+
+When you photograph a page, your phone stores a picture of some words. It has no idea what they say. To the software, the sentence is just a pattern of light and dark, no different from a photograph of a tree.
+
+OCR, short for optical character recognition, is the step that closes that gap. It looks at the shapes on the page, works out which letters they are, and hands back actual text: characters you can select, copy, paste and search rather than pixels you can only look at.
+
+An OCR scanner is simply a scanner with that step built in. You point it at a printed page, and instead of only getting an image back, you get the words too.
+
+On device
+
+### OCR that works offline
+
+This is the part that makes Scannera's text recognition different from most of what you will find.
+
+A great many OCR apps are a thin shell around a web service: your page is uploaded, recognised on someone else's servers, and the text is sent back. That works, but it means every document you read has to travel, and nothing happens at all when the signal drops.
+
+Scannera ships the recognition model inside the app. The work happens on your phone's own processor, which has two consequences worth stating plainly:
+
+- **It works with no connection.** You can recognise text in airplane mode, in a basement, or on a train going through a tunnel.
+- **The page does not go anywhere.** There is no upload step in recognition, because there is nothing to upload to.
+
+The trade-off is that the model has to be small enough to ship with an app, which is what shapes the limitations further down this page. The [offline document scanner](https://scannera.in/offline-document-scanner-android/) page covers which other parts of Scannera work the same way.
+
+Recognised text selected on a scanned invoice, ready to copy.
+
+The workflow
+
+### Extract text from scanned documents
+
+1. **Scan or import the page.** Capture it with the camera, or bring in a PDF or image already on your device. Edge detection and perspective correction straighten it first, which matters more for recognition than people expect.
+2. **Run recognition.** The bundled model reads the page on your phone. No upload, no waiting on a server.
+3. **Review the result.** Read what came back against the page. OCR is a best effort, not a guarantee, and this is the step people skip.
+4. **Copy or share.** Take the recognised text out as plain text, into an email, a note, a message, or anywhere else you need the words rather than the picture.
+
+The scan itself is unaffected by any of this. You still have the [PDF](https://scannera.in/pdf-scanner-android/) of the page, filtered and annotated as usual; the recognised text is something you get in addition to it, not instead of it.
+
+Privacy
+
+### OCR without uploading your documents
+
+The documents worth running OCR on are rarely trivial: invoices with account numbers, letters from a doctor, contracts, forms with your address on them. Recognition happening on the device means those pages are read where they already are, rather than being sent somewhere to be read.
+
+It would be overstating it to say nothing ever leaves your phone, so here is the honest version. Scannera uses the network in three places, none of which is text recognition: verifying a Pro purchase through Google Play, syncing Google Drive backup when you have turned it on, and sending anonymous crash reports and usage analytics. That diagnostic data contains no document content.
+
+Google Drive backup is optional and off by default, and when enabled it copies files to your own Google account. The [private document scanner](https://scannera.in/private-document-scanner/) page goes through the architecture, and the [privacy policy](https://scannera.in/privacy/) states each network use in full.
+
+Being straight with you
+
+### OCR limitations
+
+Text recognition is genuinely useful and genuinely imperfect. Knowing where the edges are saves you a bad surprise.
+
+#### Which scripts the bundled model covers
+
+Recognition uses a model shipped inside the app. It covers English and the other languages written with the Latin alphabet, along with Hindi and Marathi in Devanagari, Chinese, Japanese and Korean. You choose which script to read in Settings, under Text recognition; Latin is the default, so switch to Devanagari before scanning a Hindi or Marathi page. It is not a universal, every-language engine, and Scannera does not claim to recognise scripts the bundled model was not built for.
+
+#### Results depend on the scan
+
+A flat, well-lit, in-focus page of printed text reads far better than a creased receipt photographed in dim light at an angle. Most disappointing OCR results are really disappointing capture results, so it is worth taking the shot again rather than fighting the output.
+
+#### No accuracy figure is claimed
+
+You will see scanning apps advertise a recognition accuracy percentage. Scannera does not, because the honest answer depends entirely on the page in front of you. Treat the output as a fast, useful draft and proofread anything that matters: a figure on an invoice, a reference number, a name.
+
+#### Search only finds what was recognised
+
+The in-app search looks through the text recognised inside your scans as well as document and folder names, so you can find a page by something written on it. It can only match words that were read correctly, though: a misread word on a faint or creased page won't turn up in search. For documents you'll need to find again, a clear scan helps, and so does a descriptive document name.
+
+Use cases
+
+### What people extract text from
+
+Anywhere retyping is the slow part of the job: pulling a figure off an invoice, lifting a paragraph out of a printed report, getting notes into something you can edit.
+
+- Invoices
+- Receipts
+- Printed documents
+- Notes
+- Forms
+- Business documents
+- Reports
+- Business cards
+
+FAQ
+
+### Text recognition, answered
+
+### Does Scannera have OCR?
+
+Yes. Scannera can recognise the text on a scanned page and return it as plain text you can copy or share. Recognition uses a model bundled inside the app rather than a web service.
+
+### Does the OCR work offline?
+
+Yes. Because the recognition model ships inside the app, text recognition runs on your phone with no connection and no upload. You can recognise text in airplane mode.
+
+### Which languages does the OCR support?
+
+The bundled model covers Latin-script languages, so English and the other languages written with the Latin alphabet, plus Hindi and Marathi, Chinese, Japanese and Korean. Pick the script in Settings, under Text recognition: Latin (the default), Devanagari for Hindi and Marathi, Chinese, Japanese or Korean. Scannera does not claim to recognise scripts the bundled model was not built for.
+
+### How accurate is the text recognition?
+
+Scannera does not publish an accuracy figure, because the honest answer depends on the page. A flat, well-lit, in-focus page of printed text reads far better than a creased receipt photographed in dim light. Treat the output as a fast draft and proofread anything that matters.
+
+### Are my documents uploaded for text recognition?
+
+No. Recognition happens on the device, so there is no upload step. Scannera does use the network in three other places: verifying a Pro purchase through Google Play, syncing Google Drive backup if you have enabled it, and sending anonymous crash reports and usage analytics that contain no document content.
+
+### What can I do with the recognised text?
+
+The extracted text can be copied, shared and searched as plain text, so it can go straight into an email, a note, a message or a document. The scanned page itself is unaffected, so you keep the PDF as well as the words.
+
+### Can I search inside my scanned documents?
+
+Yes. The in-app search runs across the text recognised inside your scans as well as document and folder names, so you can find a page by something written on it.
+
+### Can I run OCR on a PDF I already have?
+
+You can import existing PDFs and images from your device into Scannera and work with them alongside your scans. Recognition runs on the device either way, with no upload.
+
+---
+
+# Private Document Scanner | Scannera
+
+URL: https://scannera.in/private-document-scanner/
+
+> Scannera is a private document scanner for Android. Scanning, OCR and PDF export run on your device, no account is needed, and cloud backup stays optional.
+
+## Private Document Scanner
+
+Scannera processes your scans on your own phone. Capture, enhancement, text recognition, annotation and PDF export all run locally, there is no account to create, and cloud backup is something you switch on rather than something that happens to you.
+
+Android 8.0 and later · Free to use · Optional one-time Pro upgrade
+
+**On device** – Scanning, OCR and export run locally
+
+**0** – Accounts required
+
+**Off** – Drive backup, until you enable it
+
+**App Lock** – Uses your device screen lock
+
+The premise
+
+### A document scanner designed for privacy
+
+Think about what actually ends up in a scanning app. Passports and driving licences. Tax forms. Medical letters. Bank statements. Contracts with names and figures in them. The paperwork worth digitising is almost always the paperwork you would least like to hand to a stranger.
+
+Plenty of scanning apps treat that material as something to be uploaded: processed on a server, stored in an account, tied to an email address. Scannera is built the other way round. The processing happens on the phone that took the picture, there is no account to create, and there is no Scannera server holding your documents, because one was never built.
+
+What that leaves is an app that behaves like a tool rather than a service: your files sit in your device's own storage under Android's application sandbox, and they stay there until you export them, back them up deliberately, or delete them. Uninstalling the app clears its local files, cached data and settings from the device.
+
+On device
+
+### Your scans are processed on your device
+
+Not “encrypted in transit”, not “deleted after 24 hours”, simply never sent in the first place.
+
+#### Scanning
+
+The camera feed is processed in memory on the device as you frame the shot. It is not recorded or transmitted anywhere.
+
+#### Image processing
+
+Edge detection, perspective correction, shadow removal and the five image filters all run locally on your phone's own hardware.
+
+#### Text recognition
+
+OCR uses a model bundled inside the app, so pages are read on the device. There is more on how that works and where its limits are on the [OCR scanner](https://scannera.in/ocr-scanner-android/) page.
+
+#### Annotation and signing
+
+Drawing, highlighting, text, shapes, notes and signature placement happen in the app. Signatures you save stay in your device's own library.
+
+#### PDF export
+
+Pages are assembled into a PDF and written to your device. The finished file goes only where you choose to send it. See the [PDF scanner](https://scannera.in/pdf-scanner-android/) page for that workflow.
+
+#### QR and barcode reading
+
+Codes are decoded on device as the camera sees them, and generated QR codes are built inside the app. Their contents are not indexed or stored elsewhere.
+
+No sign-up
+
+### No account required
+
+There is no registration screen. No email address, no password, no profile, no phone number, and no “continue with” button before you can scan something. Install the app and the camera is ready.
+
+That is worth more than the convenience. An account is the thing that links a pile of documents to a person, and gives a company a reason to keep them. With no account, there is no user record to attach your scans to in the first place.
+
+The only place a sign-in appears at all is Google Drive backup, and only if you choose to switch it on, and that signs you in to your own Google account, not to Scannera.
+
+No signal needed
+
+### Works offline
+
+Because the processing is local, the whole scanning workflow runs with the network off. Capture, edge detection, filtering, OCR, annotation, signing, watermarking and PDF export all work in airplane mode, which is both a convenience and a fairly direct demonstration that the work really is happening on your phone.
+
+The [offline document scanner](https://scannera.in/offline-document-scanner-android/) page goes step by step through what runs locally and how that compares to cloud-based scanning.
+
+The exception
+
+### Optional Google Drive backup
+
+The one feature that deliberately sends your documents somewhere. Here is exactly how it behaves.
+
+- **It is optional.** Scannera works completely without it.
+- **It is off by default.** Nothing is backed up unless you turn it on yourself.
+- **You control it.** Automatic backup and Wi-Fi-only transfer are both settings you choose.
+- **Files go to your own Google Drive.** They are synced between your device and your personal Google account. Scannera's developers do not receive, store or have access to your Google credentials or your backed-up files.
+- **Access is limited.** Scannera requests access only to the files it creates in your Drive, so it cannot see the rest of your Drive.
+- **It uses the internet.** This is a cloud feature, and it needs a connection to sync. Turning it on means your PDFs travel to Google's servers under your own account.
+
+Files backed up this way stay in your Drive until you manage or delete them through your Google account. The full description is in the [privacy policy](https://scannera.in/privacy/).
+
+Backup is a screen of switches you set yourself, all off until you turn them on.
+
+Transparency
+
+### When Scannera does use the internet
+
+An app that claimed never to touch the network would be easy to write and untrue. Scannera connects in exactly three situations, and none of them involves the contents of your documents:
+
+- **Google Play Billing.** Verifying the one-time Pro purchase. Payments are handled entirely by Google Play, and Scannera does not collect or store card details, banking credentials or billing addresses.
+- **Google Drive sync.** Only when you have enabled backup, as described above.
+- **Diagnostics.** Anonymous crash reports and usage analytics (crash logs, hardware model, Android version) used to fix problems across different devices. This contains no document content and no location data.
+
+Everything else runs with the radio off.
+
+Access control
+
+### App Lock
+
+Keeping documents off the internet does not help much if anyone holding your unlocked phone can open them. App Lock closes that gap: switch it on and Scannera requires your device screen lock (PIN, pattern, password or fingerprint) before it will open.
+
+It uses Android's own authentication rather than a separate Scannera passcode, so there is no additional secret to set up, remember or lose, and the check is handled by the system rather than by the app.
+
+Documents
+
+### What can you scan?
+
+There are dedicated capture modes for documents, agreements, ID cards, driving licences, green cards, passports and business cards: the formats where getting the crop and the proportions right actually matters.
+
+- Contracts and agreements
+- Receipts and invoices
+- ID cards
+- Driving licences
+- Passports
+- Business cards
+- Warranty certificates
+- Whiteboards
+- Lecture notes
+- Forms
+
+FAQ
+
+### Privacy, answered
+
+### Are my scanned documents uploaded anywhere?
+
+Not in normal use. Scanning, image processing, text recognition, annotation and PDF export all happen on your device. The one exception is Google Drive backup, which is off by default; when you enable it, your PDFs are copied to your own Google account and nowhere else.
+
+### Do I need an account to use Scannera?
+
+No. There is no registration, no email address, no password and no profile. Install the app and start scanning. A Google sign-in appears only if you choose to turn on Drive backup, and that signs you in to your own Google account rather than to Scannera.
+
+### Is Google Drive backup on by default?
+
+No. It is optional and off until you switch it on. You also control whether backups happen automatically and whether they are restricted to Wi-Fi. When enabled, files go to your own Google Drive, and Scannera requests access only to the files it creates there.
+
+### Does Scannera ever use the internet?
+
+Yes, in three places, none of which involves the contents of your documents: verifying the one-time Pro purchase through Google Play, syncing Google Drive backup if you have enabled it, and sending anonymous crash reports and usage analytics. That diagnostic data contains no document content and no location data.
+
+### Can I lock the app itself?
+
+Yes. App Lock requires your device screen lock (PIN, pattern, password or fingerprint) before Scannera will open. It uses Android's own authentication rather than a separate passcode, so there is no extra secret to set up or lose.
+
+### What happens to my documents if I uninstall Scannera?
+
+Uninstalling removes the app's local files, cached data and settings from your device. Anything you exported elsewhere, or backed up to your own Google Drive, stays where you put it and is managed through your Google account.
+
+### Does Scannera sell or share my data?
+
+No. Scannera does not sell, rent or trade personal data or document content. The only third-party services involved are Google Play Billing for purchases and the Google Drive API for backups you have chosen to enable.
+
+### Can I use Scannera completely offline?
+
+Yes. With Drive backup left off, the entire scanning workflow (capture, correction, filtering, OCR, annotation, signing, watermarking and PDF export) runs in airplane mode.
+
+---
+
+# Scannera Blog: Document Scanning Tips for Android
+
+URL: https://scannera.in/blog/
+
+> Plain-English guides to scanning, PDFs, OCR and keeping your documents private on an Android phone, from the team behind Scannera.
+
+The Scannera Blog
+
+## Scanning, made simple
+
+Plain-English guides to scanning documents, making PDFs and keeping your papers private on an Android phone.
+
+1. [Privacy How to Keep Your Aadhaar, PAN and Passport Copies Safe on Your Phone DigiLocker, masked Aadhaar, a biometric lock and a locked folder: free steps that keep your ID copies under your control. 20 December 20267 min read Read the guide →](https://scannera.in/blog/keep-aadhaar-pan-passport-safe-phone/)
+2. [Guide The Best CamScanner Alternatives for Android, Without Ads Free scanner apps with no ads, where each one saves your scans, and the honest trade-offs: Files by Google, Google Drive, Genius Scan, FairScan and Scannera. 13 December 20267 min read Read the guide →](https://scannera.in/blog/camscanner-alternatives-android/)
+3. [How-to How to Sign a PDF on Your Android Phone, and When You Need a DSC Sign a PDF on your phone for free with Acrobat Reader, Google Drive or Scannera, and when you need a DSC or Aadhaar eSign instead. 13 December 20267 min read Read the guide →](https://scannera.in/blog/sign-pdf-android/)
+4. [How-to How to Copy Text from a Photo on Android (Including Hindi and Marathi) Google Lens, Samsung Gallery, Google Keep and an offline way to copy text from any photo, including Hindi and Marathi. 10 December 20266 min read Read the guide →](https://scannera.in/blog/copy-text-from-photo-android/)
+5. [How-to How to Convert Photos to PDF on Android, With or Without an App Print to PDF with no app, Samsung Gallery, or several photos into one PDF, plus how to send it on WhatsApp. 6 December 20266 min read Read the guide →](https://scannera.in/blog/convert-photos-to-pdf-android/)
+6. [How-to How to Scan Multiple Pages into One PDF on Android Four free ways to turn a stack of pages into a single PDF with your phone, and how to keep it small enough to email. 3 December 20267 min read Read the guide →](https://scannera.in/blog/scan-multiple-pages-one-pdf/)
+7. [Privacy Are Document Scanner Apps Safe? What Happens to Your Scans Where scanner apps process and store your pages, what went wrong with CamScanner, and a five-minute check for any app. 29 November 20268 min read Read the guide →](https://scannera.in/blog/do-scanner-apps-upload-documents/)
+8. [Comparison Microsoft Lens Has Been Retired: The Best Alternatives for Android Lens stopped scanning in March 2026. How to rescue your old scans, and the free Android scanners that replace it best. 26 November 20267 min read Read the guide →](https://scannera.in/blog/microsoft-lens-alternative-android/)
+9. [How-to How to Scan Documents on an Android Phone and Save Them as PDF Four free ways to turn paper into a PDF with your phone, three of them already installed, plus tips for a clean, readable scan. 22 November 20267 min read Read the guide →](https://scannera.in/blog/scan-documents-android-phone/)
+
+---
+
+# How to Scan Documents on Android and Save as PDF | Scannera
+
+URL: https://scannera.in/blog/scan-documents-android-phone/
+
+> How to scan documents with your Android phone and save them as PDF, free: Google Drive, Files by Google, Samsung camera or Scannera, step by step.
+
+**Short answer:** to scan documents with your Android phone, open a scanner app (Google Drive, Files by Google and Samsung's camera all have one built in), point the camera at the page, let the app find the edges and straighten it, add any extra pages, then save as PDF. The PDF is ready to email, WhatsApp or upload.
+
+That covers the basics. The rest of this guide shows each free option step by step, explains how to get a scan that is actually readable, and helps you pick the right tool depending on whether you are sending one page once a month or keeping copies of important papers on your phone.
+
+### Before you scan: five tips for a clean result
+
+Whichever app you use, these habits make more difference than the app itself:
+
+- **Use daylight or a bright room.** Avoid the phone's flash on glossy paper; it leaves a white glare spot.
+- **Put the page on a dark, plain surface.** A white sheet on a dark table gives the app a clear edge to detect.
+- **Flatten it.** Unfold creases and hold curled corners down with a finger outside the frame.
+- **Hold the phone directly above the page.** Scanner apps can correct a tilted angle, but the straighter you start, the sharper the text.
+- **Wipe the camera lens.** A smudged lens is the most common reason for a hazy scan.
+
+### How to scan documents on Android for free, without a new app
+
+If you only scan now and then, you may not need to install anything. Most Android phones already come with at least one of these free scanners.
+
+#### Google Drive
+
+Google Drive, which comes with most Android phones, has a document scanner built in. According to [Google's Drive help page](https://support.google.com/drive/answer/3145835), you start a new scan from the app, capture the page, add more pages if you need them, and save. The result is stored as a PDF in your Drive.
+
+Worth knowing: because the PDF is saved to Drive, it goes into your Google account online. That is handy for getting at it from a computer, but it also means you need to be signed in and, at some point, connected.
+
+#### Files by Google
+
+The Files by Google app, preinstalled on many Android phones and free on Google Play, added a scanner in 2024. [Google's Files help page](https://support.google.com/files/answer/15598575) explains how to scan a document and save it as a PDF. Scans are kept in a "Scanned" folder on your phone, and you can combine several pages into one file.
+
+#### Samsung Galaxy camera
+
+On many Galaxy phones, the Camera app recognises a document and offers to scan it. [Samsung's support guide](https://www.samsung.com/us/support/answer/ANS10003696) describes the flow: line the page up in the viewfinder, tap Scan when it appears, then save. The scan lands in your Gallery as an image. To turn it into a PDF, Samsung suggests adding it to a note in Samsung Notes and exporting the note as a PDF. Exact menu names vary by phone and software version.
+
+**Which free option should you use?**
+
+For an occasional single page, any of them is fine. Files by Google is the simplest if you want the PDF kept on your phone; Google Drive is the simplest if you want it online straight away. The Samsung camera route takes the most steps to reach a PDF.
+
+### How to scan a document to PDF on Android with Scannera
+
+A dedicated scanner app is worth it when you scan regularly, deal with multi-page documents, or want the scans organised, searchable and kept on your phone. Here is how it works in Scannera, our privacy-first scanner for Android:
+
+1. **Install and open the app.** There is no account to create and nothing to sign in to. You can start scanning straight away.
+2. **Pick a capture mode.** Choose the mode that matches what you are scanning: a document, an agreement, an ID card, a driving licence, a passport or a business card.
+3. **Frame the page.** Point the camera at the paper. Scannera detects the edges automatically and corrects the perspective, so a page shot at a slight angle comes out square.
+4. **Check the crop.** If the edges are off, for example on a page with a white background, drag the corners to adjust them.
+5. **Choose a filter.** Pick how the page should look: Original keeps the colours, Grayscale suits pages with photos, Black & White gives the sharpest text and the smallest file, Magic Color cleans the page to a bright white background, and Auto Enhance decides for you.
+6. **Add more pages.** For a multi-page document, keep scanning in batch mode. Each page joins the same document instead of becoming a separate file, and you can reorder the pages before you save.
+7. **Save as PDF.** Export the pages as a single PDF and, if you like, put it into a folder such as Work, Receipts or Study.
+8. **Share it.** Send the PDF by email, WhatsApp or any other app on your phone.
+
+A multi-page agreement after edge detection, perspective correction and a filter.
+
+One thing to know before you start: in the free version, exported PDFs carry a small Scannera mark and you can keep up to 3 saved documents, with unlimited pages in each. The one-time Pro upgrade removes both.
+
+Scanning, text recognition and PDF export all happen on your phone, so you can do all of the above with no internet connection. The [PDF scanner for Android](https://scannera.in/pdf-scanner-android/) page goes through the whole workflow in more detail.
+
+### What you can do with the PDF afterwards
+
+Saving the scan is often only the first step. In Scannera you can also:
+
+- **Search inside your scans.** On-device OCR (text recognition) reads the words on each page, so you can find a document by what it says, not only by its name. It works with English and other Latin-script languages, Hindi, Marathi, Chinese, Japanese and Korean. See [OCR scanner for Android](https://scannera.in/ocr-scanner-android/).
+- **Fill in and sign (Pro).** Fill in forms, add notes and highlights, and place a signature you draw, type, or photograph on white paper (the background is removed for you).
+- **Add your own watermark (Pro).** Stamp your own text, such as "Copy for bank KYC only", across a PDF before you send it.
+- **Import what you already have.** Bring in existing PDFs and photos from your gallery to organise or edit them alongside your scans.
+
+Scans sorted into folders, searchable by name or by the text inside them.
+
+### Where are your scans stored?
+
+This matters more than people expect, because the papers we scan are often personal: ID cards, bank letters, medical reports, rent agreements.
+
+Some scanner apps upload every page to their own servers to process it. Before you pick one, check its privacy policy or Play Store data safety section to see where your scans go. Our guide to [whether scanner apps are safe](https://scannera.in/blog/do-scanner-apps-upload-documents/) shows how.
+
+In Scannera, your scans stay on your phone. There is an optional Google Drive backup, but it is off by default, and when you turn it on, files go to your own Drive account, not to us. You can also put the app behind your phone's screen lock with App Lock. The [private document scanner](https://scannera.in/private-document-scanner/) page explains exactly what stays on the device.
+
+### Common problems and quick fixes
+
+- **The text is blurry.** Hold still for a moment before capturing, tap the screen to focus, and clean the lens.
+- **The page looks grey or yellowish.** Old paper and indoor light do this. Try a filter that whitens the background, such as Magic Color in Scannera.
+- **There's a shadow across the page.** Your hand or phone is blocking the light. Move so the light comes from the side, or turn on a second light.
+- **The edges aren't detected.** Put the page on a darker surface, or adjust the corners by hand.
+- **The PDF is too large to email.** Use a black and white or greyscale filter instead of colour, which usually makes the file much smaller. In Scannera, the Black & White filter gives the smallest files.
+- **The pages are in the wrong order.** Most scanner apps let you review the pages before you save. In Scannera you can reorder them there.
+
+### Frequently asked questions
+
+### Can I scan documents on Android without installing an app?
+
+Usually, yes. Google Drive and Files by Google both have a built-in document scanner and come preinstalled on many Android phones, and many Samsung Galaxy phones can scan documents from the Camera app. A dedicated scanner app is only needed if you want more features.
+
+### How do I scan multiple pages into one PDF on Android?
+
+Scan the first page, then add the next pages in the same session before saving. Google Drive, Files by Google and Scannera all let you combine several pages into a single PDF.
+
+### Is it free to scan documents on an Android phone?
+
+Yes. Google Drive, Files by Google and the Samsung camera scanner are free. Scannera is also free to use; the free version adds a small Scannera mark to exported PDFs and keeps up to 3 saved documents, and a one-time Pro purchase of US$9.99 removes both.
+
+### Can I scan documents without an internet connection?
+
+With Scannera, yes. Scanning, text recognition and PDF export all run on your phone, so no connection is needed.
+
+### How do I send a scanned PDF by email or WhatsApp?
+
+After saving, use the app's share option and pick Gmail, WhatsApp or any other app. The PDF is attached automatically.
+
+### Where are scanned documents saved on Android?
+
+It depends on the app. Google Drive saves scans to your Drive account online, Files by Google keeps them in a Scanned folder on your phone, the Samsung camera saves them to your Gallery, and Scannera keeps them in its own library on your phone.
+
+### Keep reading
+
+- [Microsoft Lens alternatives for Android – Lens has been retired. What to use instead.](https://scannera.in/blog/microsoft-lens-alternative-android/)
+- [PDF scanner for Android – Batch scanning, editing, signing and watermarks in one app.](https://scannera.in/pdf-scanner-android/)
+- [Private document scanner – What stays on your phone, and what doesn't.](https://scannera.in/private-document-scanner/)
+- [How to Keep Your Aadhaar, PAN and Passport Copies Safe on Your Phone – DigiLocker, masked Aadhaar, a biometric lock and a locked folder: free steps that keep your ID copies under your control.](https://scannera.in/blog/keep-aadhaar-pan-passport-safe-phone/)
+
+**About the author.** The Scannera Team builds Scannera, a privacy-first document scanner for Android that scans, reads and signs documents on your phone, with no account and no uploads. Questions or corrections: scannera.support@gmail.com.
+
+### Sources
+
+1. [Scan documents with Google Drive](https://support.google.com/drive/answer/3145835), Google Drive Help. Checked 6 December 2026.
+2. [How to scan documents with Files by Google](https://support.google.com/files/answer/15598575), Files by Google Help. Checked 6 December 2026.
+3. [Scan and edit documents on your Galaxy phone or tablet](https://www.samsung.com/us/support/answer/ANS10003696), Samsung Support. Checked 6 December 2026.
+
+---
+
+# Free Microsoft Lens Alternatives for Android | Scannera
+
+URL: https://scannera.in/blog/microsoft-lens-alternative-android/
+
+> Microsoft Lens (formerly Office Lens) was discontinued in 2026. Rescue old scans and pick a free Lens replacement for Android that keeps files on your phone.
+
+**Short answer:** Microsoft Lens (formerly Office Lens) has been discontinued. It was removed from the Google Play Store on 9 February 2026, and the app stopped making new scans on 9 March 2026. Microsoft suggests the scanner in its OneDrive app, but that saves every scan to OneDrive in the cloud. If you want a free Lens alternative that keeps scans on your phone, Files by Google covers the basics, and Scannera is a full replacement with OCR, folders and offline PDF export.
+
+Lens was the scanner a lot of people never had to think about: free, quick, and it simply worked. If you have just discovered it no longer scans, this guide explains what happened, how to rescue your old scans, and which Microsoft Lens alternative on Android fits the way you used it.
+
+### Microsoft Lens discontinued: what happened?
+
+Microsoft retired the Lens app on Android and iPhone, and now points users to the scanners in its OneDrive and Microsoft 365 Copilot apps. It moved the dates back once before settling on this timeline, published on its [Lens retirement support page](https://support.microsoft.com/en-us/lens/retirement-of-microsoft-lens):
+
+- **9 January 2026:** the retirement began.
+- **9 February 2026:** Lens was removed from the Google Play Store and the Apple App Store, and Microsoft stopped supporting it.
+- **9 March 2026:** the last day you could scan in the app. After that, it can no longer create new scans.
+
+If Lens is still installed on your phone, it will open, but it won't scan anything new.
+
+### How to get your old Lens scans back
+
+According to Microsoft, scans you made earlier stay accessible as long as the app is still installed, and you are signed in to the last account you used in Lens. So, before you uninstall Lens or move to a new phone:
+
+1. **Open Lens and sign in** with the same Microsoft account you used last.
+2. **Go through your past scans** and save the ones you want to keep to your phone or to cloud storage you control.
+3. **Check your phone's Gallery or Files app** as well. Scans you saved as images or PDFs to the phone in the past are already there, independent of Lens.
+4. **Only then uninstall Lens.** Once the app is gone, so is that route to your old scans.
+
+Whichever app you move to, make sure it can import existing PDFs and images, so your old scans can live alongside the new ones. Scannera can.
+
+### What to look for in a Microsoft Lens replacement
+
+People liked Lens for a few simple reasons. A good replacement should match them:
+
+- **It's free** for everyday scanning, without a subscription.
+- **It saves where you want.** Lens let you save scans on the phone. Many replacements push everything to their own cloud.
+- **It cleans the page up**: automatic edge detection, straightening and a readable result.
+- **It reads the text** (OCR), so you can copy words out of a scan or search for them later.
+- **It makes PDFs** you can email or upload anywhere.
+
+### The best Microsoft Lens alternatives for Android
+
+#### 1. OneDrive scanner: Microsoft's own suggestion
+
+Microsoft's support page recommends the OneDrive app, which has a built-in scanner. If you already keep everything in OneDrive and Microsoft 365, it is the natural next step. The catch, as the same page notes, is that OneDrive does not support saving scans locally on your device: every scan becomes a file in your OneDrive, so you need a Microsoft account and, eventually, a connection.
+
+#### 2. Files by Google: simple, free, and saves on the phone
+
+The Files by Google app, preinstalled on many Android phones, has a document scanner that saves PDFs into a "Scanned" folder on your phone, as [Google's help page](https://support.google.com/files/answer/15598575) explains. For the occasional receipt or form, it's a perfectly good Lens replacement.
+
+#### 3. Google Drive scanner: if you want scans in the cloud anyway
+
+Google Drive's scanner saves straight to Drive as a PDF (see [Google's Drive help](https://support.google.com/drive/answer/3145835)). It's the Google equivalent of Microsoft's OneDrive suggestion: convenient if you want your scans online, but they go to your account, not your phone.
+
+#### 4. Scannera: a full Lens replacement that stays on your phone
+
+Scannera is our Android scanner, built around the same idea Lens users valued: scan quickly, keep the files yourself. Scanning, OCR and PDF export run on your phone, there is no account to create, and nothing is uploaded unless you turn on the optional Google Drive backup to your own Drive.
+
+- **Capture modes** for documents, agreements, ID cards, driving licences, passports and business cards, with automatic edge detection and perspective correction.
+- **Multi-page scanning** into a single PDF, with five filters, from full colour to crisp black and white.
+- **On-device OCR** in English and other Latin-script languages, Hindi, Marathi, Chinese, Japanese and Korean. Copy the text out, or search across every scan.
+- **Folders and full-text search**, so scans don't pile up in your gallery.
+- **Import** your old Lens PDFs and images and keep them in the same library.
+- **App Lock** using your phone's screen lock.
+
+On-device OCR: select the recognised text and copy it out.
+
+Scannera is free to use. The free version adds a small Scannera mark to exported PDFs and keeps up to 3 saved documents, with unlimited pages in each; Pro removes the mark and the document limit, and adds signing, form filling and custom watermarks, for a one-time US$9.99. There is no subscription.
+
+### Lens alternatives at a glance
+
+| App | Where scans are saved | Account needed | Cost |
+| --- | --- | --- | --- |
+| OneDrive scanner | OneDrive (cloud) only | Microsoft account | Free |
+| Files by Google | On your phone | Not to scan | Free |
+| Google Drive scanner | Google Drive (cloud) | Google account | Free |
+| Scannera | On your phone; optional backup to your own Drive | No | Free, or US$9.99 once for Pro |
+
+Based on each app's own help pages, checked December 2026.
+
+For a closer look at Scannera against CamScanner, Adobe Scan, Genius Scan and the OneDrive scanner, see our [scanner comparison](https://scannera.in/compare/).
+
+### Moving from Lens to Scannera
+
+Most of what you did in Lens maps across directly:
+
+- **Lens Document mode** becomes Scannera's document and agreement modes, with filters to clean up the page.
+- **Lens Business Card mode** becomes Scannera's business card mode.
+- **Saving to your phone as a PDF** works the same way, and the PDF stays on your phone.
+- **Sending text to Word or OneNote** becomes copy and paste: Scannera recognises the text on the page, and you paste it into Word, OneNote or any other app.
+
+To be upfront about the gaps: Scannera has no dedicated whiteboard mode, and it does not save straight into Word, PowerPoint or OneNote files. If those were the main reasons you used Lens, OneDrive and the Microsoft 365 apps may suit you better.
+
+If you are new to scanning on Android, our step-by-step guide on [how to scan documents on an Android phone](https://scannera.in/blog/scan-documents-android-phone/) walks through the basics.
+
+### Frequently asked questions
+
+### Is Microsoft Lens still available on Android?
+
+No. Microsoft removed Lens from the Google Play Store on 9 February 2026, and the app stopped creating new scans on 9 March 2026.
+
+### Can I still use Microsoft Lens if it's already installed?
+
+You can open it and see your past scans, as long as you're signed in to the last account you used, but you can no longer make new scans.
+
+### What happened to my old Microsoft Lens scans?
+
+Microsoft says past scans stay accessible in the app while it is installed and you are signed in to your last account. Save the ones you want before uninstalling Lens or changing phones. Scans you already saved to your phone or OneDrive are unaffected.
+
+### What does Microsoft recommend instead of Lens?
+
+Microsoft recommends the scanner built into the OneDrive app. Note that OneDrive does not save scans locally on your device; they are stored in OneDrive.
+
+### Is there a free Microsoft Lens alternative that saves scans on my phone?
+
+Yes. Files by Google has a free scanner that saves PDFs on your phone, and Scannera is free to use, keeps scans on your phone and adds on-device OCR, folders and search.
+
+### Can I import my old Lens scans into Scannera?
+
+Yes. Save your Lens scans to your phone as PDFs or images, then import them into Scannera, where they sit in the same folders as your new scans.
+
+### Keep reading
+
+- [How to scan documents on an Android phone and save them as PDF – Free built-in options and a step-by-step guide.](https://scannera.in/blog/scan-documents-android-phone/)
+- [Compare scanner apps – Scannera against CamScanner, Adobe Scan, Genius Scan and OneDrive.](https://scannera.in/compare/)
+- [Offline document scanner – Scanning, OCR and PDF export with no connection.](https://scannera.in/offline-document-scanner-android/)
+- [The Best CamScanner Alternatives for Android, Without Ads – Free scanner apps with no ads, where each one saves your scans, and the honest trade-offs: Files by Google, Google Drive, Genius Scan, FairScan and Scannera.](https://scannera.in/blog/camscanner-alternatives-android/)
+
+**About the author.** The Scannera Team builds Scannera, a privacy-first document scanner for Android that scans, reads and signs documents on your phone, with no account and no uploads. Questions or corrections: scannera.support@gmail.com.
+
+### Sources
+
+1. [Retirement of Microsoft Lens](https://support.microsoft.com/en-us/lens/retirement-of-microsoft-lens), Microsoft Support. Checked 6 December 2026.
+2. [How to scan documents with Files by Google](https://support.google.com/files/answer/15598575), Files by Google Help. Checked 6 December 2026.
+3. [Scan documents with Google Drive](https://support.google.com/drive/answer/3145835), Google Drive Help. Checked 6 December 2026.
+
+---
+
+# Are Document Scanner Apps Safe? Where Scans Go | Scannera
+
+URL: https://scannera.in/blog/do-scanner-apps-upload-documents/
+
+> Are document scanner apps safe? Where your scans are processed and stored, what happened with CamScanner, and how to check any app in five minutes.
+
+**Short answer:** most well-known scanner apps are safe to install, but many of them do send your pages off your phone, to read the text, to store the PDF, or to sync it to your other devices. Whether that is "safe" depends on what you scan. For ID cards, bank papers and medical reports, pick an app that processes and stores scans on your phone, and check its Play Store Data safety section before you install.
+
+Scanner apps see some of the most personal paper we own: Aadhaar and PAN cards, passports, salary slips, property papers, prescriptions. This guide explains where a scan can go after you tap the shutter, what has gone wrong with scanner apps in the past, and a five-minute check you can run on any app.
+
+### Where does your scan actually go?
+
+Every scan passes through three stages, and each one can happen on your phone or on someone else's computer:
+
+1. **Capture.** The camera takes the picture. This always happens on your phone.
+2. **Processing.** The app finds the page edges, straightens it, cleans it up and, if it offers OCR (text recognition), reads the words. Some apps do this on the phone; others upload the image to their servers to do it.
+3. **Storage.** The finished PDF is saved somewhere: on your phone, in the app maker's cloud, or in a cloud account of your own, such as your Google Drive.
+
+These two questions, where is it processed? and where is it stored?, have different answers in different apps. A few examples from the makers' own documentation:
+
+- **Google Drive's scanner** uses Google's ML Kit document scanner, which, according to the [Android Developers Blog](https://android-developers.googleblog.com/2024/02/ml-kit-document-scanner-api.html), processes the page on the device. But the result is then saved to your Google Drive, online.
+- **Adobe Scan** saves each scan to Adobe's cloud storage, Adobe Document Cloud, according to [Adobe's documentation for the Android app](https://www.adobe.com/devnet-docs/adobescan/android/en/export.html). You can save a copy to your device as well.
+- **Microsoft's OneDrive scanner**, which Microsoft now recommends in place of the retired Lens app, does not support saving scans locally on your device, according to [Microsoft's support page](https://support.microsoft.com/en-us/lens/retirement-of-microsoft-lens).
+
+None of this makes those apps unsafe. Google, Adobe and Microsoft run large, well-secured clouds, and plenty of people want their scans backed up online. But it does mean a copy of your document lives on a server, tied to an account, and it is worth choosing that on purpose.
+
+### Is uploading scans risky?
+
+Uploading is a trade-off, not a disaster. The upside is real: you can reach your files from a laptop, and they survive a lost phone. The downsides are worth knowing:
+
+- **Your account becomes the lock.** If someone gets into your email or cloud account, every scan in it is exposed.
+- **You depend on the company's rules.** Storage limits, retention policies and terms can change after you have uploaded years of documents.
+- **More copies, more places.** A scan that exists on your phone, a server and its backups is harder to fully delete.
+
+For a takeaway menu, none of this matters. For a passport or an Aadhaar card, it is a good reason to prefer an app that keeps the file on your phone.
+
+### Is CamScanner safe? When scanner apps went wrong
+
+The best-known case is CamScanner. In August 2019, researchers at Kaspersky [found a malicious module](https://www.kaspersky.com/blog/camscanner-malicious-android-app/28156/) in a version of the Android app, which had more than 100 million downloads on Google Play. The module could download and run other malicious code. Google removed the app from Play; the developer removed the module, blamed a third-party advertising library, and the app returned to the store in September 2019.
+
+In India, CamScanner was one of 59 apps the government blocked on 29 June 2020 under Section 69A of the IT Act, citing concerns about the security of the state and public order ([Business Standard](https://www.business-standard.com/article/technology/chinese-apps-banned-in-india-know-apps-status-alternative-apps-and-more-120063000199_1.html)). [Rest of World reported in 2024](https://restofworld.org/2024/india-banned-camscanner-government-agencies/) that it was still banned at the time. If you are in India, check the app's current status before relying on it.
+
+The lesson is broader than one app: a scanner can be well made and still pick up a problem through an advertising or analytics component it bundles. Fewer third-party components, and fewer places your pages travel, mean fewer things that can go wrong.
+
+### How to check any scanner app in five minutes
+
+1. **Read the Data safety section.** On the app's Google Play page, tap Data safety ([Google explains the section here](https://support.google.com/googleplay/answer/11416267)). Look at what is collected and shared, especially "Photos and videos" and "Files and docs". Under [Google's rules for developers](https://support.google.com/googleplay/android-developer/answer/10787469), data that never leaves your phone does not count as collected, so an app that keeps scans on the device won't list them.
+2. **Search the privacy policy.** Open it from the same page and search for words like "upload", "server", "cloud" and "retain". A clear policy says plainly where your documents go and for how long.
+3. **Notice whether it wants an account.** An app that asks you to sign in before your first scan often stores your scans in its cloud. Check which it is.
+4. **Try it in airplane mode.** Turn on airplane mode and scan a test page, including text recognition if the app has it. If everything works, the processing happens on your phone. (It could still upload later, so combine this with steps 1 and 2.)
+5. **Check permissions.** In Settings, then Apps, look at what the app can access. A scanner needs the camera; it has no obvious reason to need your contacts or location.
+
+### What is the safest document scanner app?
+
+There is no single answer, because it depends on what you scan. For personal documents, the safest scanner app is one that:
+
+- **processes pages on your phone**, including text recognition, so the image never has to leave it;
+- **stores scans on your phone by default**, with cloud backup only if you switch it on, and only to an account you own;
+- **works without an account**, so your documents are not tied to a profile on someone else's server;
+- **collects little data**, as shown in its Data safety section, and has **no third-party ads**;
+- **locks** behind your phone's screen lock.
+
+Files by Google meets most of these for simple scanning. Scannera was designed to meet all of them; more on that below.
+
+### Good habits for sensitive documents
+
+- **Watermark copies you send.** Add a line such as "Copy for bank KYC only, 9 Dec 2026" so a leaked copy is harder to reuse.
+- **Lock the app.** Use an app lock so someone who borrows your unlocked phone can't browse your documents.
+- **Delete what you no longer need.** Old copies of IDs in chats and downloads are the ones that get forgotten.
+- **Send by the channel the recipient asked for.** Don't upload your documents to random "free PDF converter" websites to merge or compress them.
+
+### How Scannera handles your scans
+
+We built Scannera so that the answer to both questions is "your phone". Here is exactly what happens:
+
+- **Processing on the phone.** Edge detection, perspective correction, filters, OCR and PDF export all run on your device.
+- **Storage on the phone.** Your documents stay in the app's library on your device.
+- **No account.** You can scan from the first launch without signing up.
+- **Backup only if you want it.** Google Drive backup is optional and off by default. When you turn it on, files go to your own Google Drive, not to us.
+- **App Lock** uses your phone's screen lock, and custom watermarks (Pro) let you label copies before you send them.
+
+To be complete: the app sends anonymous crash reports and usage analytics, which help us fix bugs. Those never include your documents or their text. The [private document scanner](https://scannera.in/private-document-scanner/) page explains what runs locally, and our [privacy policy](https://scannera.in/privacy/) has the full detail.
+
+Scannera explains where your documents are processed on first launch.
+
+### Frequently asked questions
+
+### Are document scanner apps safe?
+
+Most well-known scanner apps are safe to install, but many upload your pages to the cloud for text recognition, storage or sync. For sensitive documents, choose an app that processes and stores scans on your phone, and check its Google Play Data safety section first.
+
+### What is the safest document scanner app?
+
+Look for an app that processes and stores scans on your phone, works without an account, collects little data according to its Google Play Data safety section, shows no third-party ads, and can be locked. Files by Google covers most of these for basic scanning; Scannera was built to meet all of them.
+
+### Do scanner apps upload your documents?
+
+Some do and some don't. Apps such as Adobe Scan and Microsoft's OneDrive scanner save scans to the company's cloud, Google Drive's scanner saves to your Drive, and apps like Files by Google and Scannera keep scans on your phone.
+
+### Is CamScanner safe?
+
+In August 2019, Kaspersky found a malicious module in a version of CamScanner's Android app; the developer removed it and the app returned to Google Play. In India, CamScanner was blocked on 29 June 2020, when the government blocked 59 apps under Section 69A of the IT Act.
+
+### How can I tell if a scanner app uploads my documents?
+
+Read the Data safety section and privacy policy on its Google Play page, notice whether it requires an account, and try scanning in airplane mode. If scanning and text recognition work offline, processing happens on your phone, though the app could still upload later.
+
+### Is it safe to scan my Aadhaar or PAN card with a phone app?
+
+It can be, if the app keeps the scan on your phone and you protect it: use an app lock, add a watermark saying who the copy is for, and delete copies you no longer need.
+
+### Does Scannera upload my scans?
+
+No. Scannera processes and stores your documents on your phone. Google Drive backup is optional, off by default, and goes to your own Drive. Anonymous crash reports and usage analytics are sent, but never your documents or their text.
+
+### Keep reading
+
+- [Private document scanner – What Scannera runs on your phone, and what it doesn't.](https://scannera.in/private-document-scanner/)
+- [Microsoft Lens alternatives for Android – Replacements that keep scans on your phone.](https://scannera.in/blog/microsoft-lens-alternative-android/)
+- [How to scan documents on an Android phone – Free built-in options and a step-by-step guide.](https://scannera.in/blog/scan-documents-android-phone/)
+- [The Best CamScanner Alternatives for Android, Without Ads – Free scanner apps with no ads, where each one saves your scans, and the honest trade-offs: Files by Google, Google Drive, Genius Scan, FairScan and Scannera.](https://scannera.in/blog/camscanner-alternatives-android/)
+
+**About the author.** The Scannera Team builds Scannera, a privacy-first document scanner for Android that scans, reads and signs documents on your phone, with no account and no uploads. Questions or corrections: scannera.support@gmail.com.
+
+### Sources
+
+1. [Malicious Android app had more than 100 million downloads in Google Play](https://www.kaspersky.com/blog/camscanner-malicious-android-app/28156/), Kaspersky, August 2019. Checked 6 December 2026.
+2. [Chinese apps banned in India: Know apps status, alternative apps, and more](https://www.business-standard.com/article/technology/chinese-apps-banned-in-india-know-apps-status-alternative-apps-and-more-120063000199_1.html), Business Standard, June 2020. Checked 6 December 2026.
+3. [India banned CamScanner, but government agencies never stopped using it](https://restofworld.org/2024/india-banned-camscanner-government-agencies/), Rest of World, 2024. Checked 6 December 2026.
+4. [ML Kit Document Scanner API](https://android-developers.googleblog.com/2024/02/ml-kit-document-scanner-api.html), Android Developers Blog, February 2024. Checked 6 December 2026.
+5. [Upload and Export Scans: Adobe Scan for Android](https://www.adobe.com/devnet-docs/adobescan/android/en/export.html), Adobe. Checked 6 December 2026.
+6. [Retirement of Microsoft Lens](https://support.microsoft.com/en-us/lens/retirement-of-microsoft-lens), Microsoft Support. Checked 6 December 2026.
+7. [Understand app privacy and security practices with Google Play's Data safety section](https://support.google.com/googleplay/answer/11416267), Google Play Help. Checked 6 December 2026.
+8. [Provide information for Google Play's Data safety section](https://support.google.com/googleplay/android-developer/answer/10787469), Play Console Help. Checked 6 December 2026.
+
+---
+
+# Scan Multiple Pages into One PDF on Android | Scannera
+
+URL: https://scannera.in/blog/scan-multiple-pages-one-pdf/
+
+> Scan multiple pages into one PDF on your Android phone, free: Google Drive, Files by Google, Samsung Multi-Scan or Scannera's batch mode, step by step.
+
+**Short answer:** to scan multiple pages into one PDF on Android, use a scanner app's multi-page mode: scan the first page, add the next pages in the same session instead of saving each one, check the order, then save once as PDF. Google Drive, Files by Google, newer Samsung Galaxy phones and Scannera can all do this for free.
+
+A contract, a set of exam answer sheets, a bank statement or a stack of receipts: most real documents are more than one page, and nobody wants to email eight separate photos. Below are four ways to put every page into a single PDF on your phone, plus tips for getting long documents right the first time.
+
+### Before you start: get the pages ready
+
+- **Put the pages in order** and take out staples and clips, so each sheet lies flat.
+- **Pick one spot and stay there.** Same table, same light, same distance. Every page then comes out looking the same.
+- **Use a dark surface.** It helps the app find the edges of each sheet, page after page.
+- **Double-sided pages?** Scan the front, turn the sheet over, scan the back, then move on, so the PDF reads in the right order.
+
+### Method 1: Google Drive
+
+The scanner in the Google Drive app, which comes with most Android phones, can add pages to one scan. According to [Google's Drive help page](https://support.google.com/drive/answer/3145835):
+
+1. **Start a new scan** in the Drive app and capture the first page.
+2. **Tap Add (+)** to scan the next page. Repeat for every page.
+3. **Save** and choose PDF as the format. All the pages go into one file.
+
+Google added a faster multi-page mode in 2026 that captures several pages in one go and warns you about duplicate pages. [Google's announcement](https://workspaceupdates.googleblog.com/2026/06/quickly-scan-multiple-pages-in-google-Drive-on-Android.html) says it needs an Android phone with at least 8 GB of RAM. Keep in mind that Drive saves the PDF to your Google Drive account online.
+
+### Method 2: Files by Google
+
+The Files by Google app has a document scanner that saves PDFs on your phone, in a "Scanned" folder, and lets you combine several pages into one document ([Google's Files help page](https://support.google.com/files/answer/15598575)). Scan the first page, keep adding pages, then tap done. It's the simplest free option if you want the PDF kept on your phone.
+
+### Method 3: Samsung Galaxy phones
+
+On recent Galaxy models, the Camera app's document scanner has a **Multi-Scan** option. [Samsung's camera guide on its Members community](https://r2.community.samsung.com/t5/CamCyclopedia/Document-Scan/ba-p/21857429) describes capturing pages one after another, tapping Next to review them, then Save as PDF to get a single file. If you don't see Multi-Scan, your model may not have it yet.
+
+On older models, the Camera saves each scanned page as an image in your Gallery. To combine them, [Samsung suggests](https://www.samsung.com/us/support/answer/ANS10003696) adding the images to a note in Samsung Notes and exporting the note as a PDF. It works, but it takes several steps, and menu names vary by phone.
+
+### Method 4: Scannera's batch mode
+
+If you regularly scan long documents, a dedicated scanner saves time. Scannera's batch mode is built for it:
+
+1. **Choose a capture mode**, such as documents or agreements, so the app knows what shape to look for.
+2. **Scan page after page.** Batch mode keeps capturing without stopping to save between shots. Edges are detected and each page is straightened automatically.
+3. **Review the set.** At the end you see all the pages together. Drag the corners on any page that's cropped wrongly, and delete or retake a page that came out blurry.
+4. **Fix the order.** Reorder pages if one went in out of sequence.
+5. **Pick a filter.** Black & White gives the sharpest text and the smallest file; Magic Color whitens yellowed paper; Original keeps colour for forms with stamps or highlights.
+6. **Export one PDF.** Save the whole set as a single multi-page PDF and file it in a folder.
+
+Every page of an agreement, captured in one batch and saved as one PDF.
+
+Everything happens on your phone, with no account and no upload, so a long contract never leaves your device. On-device OCR also reads the text on every page, so later you can search for a word and find the right document. One limit to know: the free version keeps up to 3 saved documents and adds a small Scannera mark to exported PDFs. There is no cap on pages, so a long document still fits in one PDF. The one-time Pro upgrade removes both. The [multi-page PDF scanner](https://scannera.in/pdf-scanner-android/) page has more detail.
+
+### Already have the pages as photos or PDFs?
+
+Sometimes the pages already exist: photos in your gallery, or several PDFs someone sent you. Scannera can import existing photos and PDFs and combine them into a single PDF, in the order you choose, without rescanning anything. Imported pages sit in the same library as your scans, so you can also add a freshly scanned page to them. Our guide on [converting photos to PDF on Android](https://scannera.in/blog/convert-photos-to-pdf-android/) covers this in detail, including free options with no app.
+
+### Keep the PDF small enough to send
+
+Ten colour pages can make a PDF too big to email. [Gmail's attachment limit](https://support.google.com/mail/answer/6584), for example, is 25 MB. To keep files small:
+
+- **Scan text pages in black and white.** It is the biggest single saving.
+- **Use colour only where it matters**, such as a page with a stamp, a photo or a signature in blue ink.
+- **Split very long documents** into two or three PDFs if a form or portal has a strict size limit.
+
+### Common problems with multi-page scans
+
+- **Pages are in the wrong order.** Fix it in the review step before you save. Most scanner apps show the pages before saving, and Scannera lets you reorder them there.
+- **One page is crooked or cropped.** Adjust that page's corners in the review step.
+- **Every page looks different.** The light changed as you moved. Stay in one spot and avoid scanning half by a window and half under a ceiling lamp.
+- **A page is missing or blurry.** Count the pages in the review screen against the paper stack before saving. In Scannera you can retake or delete a single page there without starting again.
+
+New to scanning on your phone? Start with our guide on [how to scan documents on an Android phone](https://scannera.in/blog/scan-documents-android-phone/).
+
+### Frequently asked questions
+
+### How do I scan multiple pages into one PDF on Android?
+
+Use a scanner app's multi-page mode: scan the first page, add the next pages in the same session, check the order, then save once as PDF. Google Drive, Files by Google, newer Samsung Galaxy phones and Scannera can all do this.
+
+### How do I scan multiple pages into one PDF on a Samsung phone?
+
+On recent Galaxy models, use the Camera app's document scanner with Multi-Scan, then tap Save as PDF. On older models, scan each page, add the images to a note in Samsung Notes and export the note as a PDF. Google Drive and Files by Google also work on Samsung phones.
+
+### Can I scan multiple pages into one PDF for free?
+
+Yes. Google Drive, Files by Google and Samsung's camera are free. Scannera is free to use too; the free version keeps up to 3 saved documents (with no page limit) and adds a small mark to exported PDFs, and a one-time Pro purchase removes both.
+
+### How do I change the order of pages in a scanned PDF?
+
+Fix the order in the review step before you save. In Scannera you can reorder the pages of a batch before exporting the PDF.
+
+### Can I combine photos or existing PDFs into one PDF?
+
+Yes. Scannera can import photos from your gallery and existing PDFs and combine them into a single PDF in the order you choose, without rescanning.
+
+### How do I make a multi-page PDF smaller?
+
+Scan text pages in black and white, use colour only for pages that need it, and split very long documents into two or three PDFs if a form has a size limit.
+
+### Do I need internet to scan multiple pages into one PDF?
+
+Not with Scannera: scanning and PDF export happen on your phone. Google Drive's scanner saves the PDF to your Drive account, so it needs a connection to upload.
+
+### Keep reading
+
+- [PDF scanner for Android – Batch scanning, editing, signing and watermarks in one app.](https://scannera.in/pdf-scanner-android/)
+- [How to scan documents on an Android phone – The basics, step by step, with free built-in options.](https://scannera.in/blog/scan-documents-android-phone/)
+- [Are document scanner apps safe? – Where your scans are processed and stored.](https://scannera.in/blog/do-scanner-apps-upload-documents/)
+- [How to Sign a PDF on Your Android Phone, and When You Need a DSC – Sign a PDF on your phone for free with Acrobat Reader, Google Drive or Scannera, and when you need a DSC or Aadhaar eSign instead.](https://scannera.in/blog/sign-pdf-android/)
+
+**About the author.** The Scannera Team builds Scannera, a privacy-first document scanner for Android that scans, reads and signs documents on your phone, with no account and no uploads. Questions or corrections: scannera.support@gmail.com.
+
+### Sources
+
+1. [Scan documents with Google Drive](https://support.google.com/drive/answer/3145835), Google Drive Help. Checked 6 December 2026.
+2. [Quickly scan multiple pages in Google Drive on Android](https://workspaceupdates.googleblog.com/2026/06/quickly-scan-multiple-pages-in-google-Drive-on-Android.html), Google Workspace Updates, June 2026. Checked 6 December 2026.
+3. [How to scan documents with Files by Google](https://support.google.com/files/answer/15598575), Files by Google Help. Checked 6 December 2026.
+4. [Document Scan](https://r2.community.samsung.com/t5/CamCyclopedia/Document-Scan/ba-p/21857429), Samsung Members CamCyclopedia. Checked 6 December 2026.
+5. [Scan and edit documents on your Galaxy phone or tablet](https://www.samsung.com/us/support/answer/ANS10003696), Samsung Support. Checked 6 December 2026.
+6. [Attach files to Gmail messages](https://support.google.com/mail/answer/6584), Gmail Help. Checked 6 December 2026.
+
+---
+
+# Convert Photo to PDF on Android, Free | Scannera
+
+URL: https://scannera.in/blog/convert-photos-to-pdf-android/
+
+> How to convert a photo to PDF on your Android phone for free: Print to PDF with no app, Samsung Gallery, or several photos into one PDF with Scannera.
+
+**Short answer:** to convert a photo to PDF on an Android phone without installing anything, open the photo, choose Print, set the printer to Save as PDF, and save. To turn several photos into one PDF, or to make a photo of a document look like a proper scan, use a scanner app such as Scannera, which imports photos from your gallery and combines them into a single PDF.
+
+Forms, portals and offices often ask for a PDF when all you have is a photo: a marksheet, a rent receipt, an ID card, a signed letter. Here are the free ways to convert photos to PDF on your phone, which one to use when, and why you should think twice before using a random website.
+
+### Method 1: Convert a photo to PDF without an app (Print to PDF)
+
+Android has a built-in "printer" that saves to a PDF file instead of paper. [Google's Chrome help](https://support.google.com/chrome/answer/1069693?co=GENIE.Platform%3DAndroid) shows it in Chrome's print screen, and most gallery apps that offer Print open the same screen:
+
+1. **Open the photo** in Google Photos or your phone's Gallery app.
+2. **Find Print.** It is usually in the three-dot menu, or under Share. In Google Photos you may need to swipe up on the photo to see it.
+3. **Choose Save as PDF** from the printer list at the top of the print screen.
+4. **Check paper size and orientation**, then tap the PDF button and pick where to save the file.
+
+This works well for a single photo. Its limits: menu names vary from phone to phone, there is no cropping or cleanup, and selecting several photos often gives you one PDF per photo rather than one combined file.
+
+### Method 2: Samsung Gallery
+
+On many Galaxy phones you can use the same Share, then Print, then Save as PDF route from the Gallery app. Some One UI versions also offer a Create option after you select pictures, with a PDF choice that can combine several images into one file. [Samsung Community users report](https://r2.community.samsung.com/t5/Galaxy-S/Create-pdf-from-gallery-images-in-s23/m-p/19819660/highlight/true) that it varies by model and software version, so if you don't see it, use the Print route.
+
+### Should you use an online "image to PDF" website?
+
+Search for "convert photo to PDF" and you'll find dozens of free websites. They work, but every one of them asks you to upload your photo to someone else's server. For a holiday picture, fine. For an Aadhaar card, a PAN card, a bank statement or a medical report, you are handing a copy of a sensitive document to a company you know nothing about. Our guide to [whether scanner apps are safe](https://scannera.in/blog/do-scanner-apps-upload-documents/) explains what to check. For documents, convert on your phone instead.
+
+### Method 3: Convert photos to one PDF with Scannera
+
+When you have several photos, or want a cleaner result, a scanner app is the easier route. In Scannera:
+
+1. **Import the photos** from your gallery. You can pick several at once.
+2. **Put them in order.** Arrange the pages the way they should appear in the PDF.
+3. **Add more if you need to.** Scan a missing page with the camera, or import an existing PDF, and it joins the same document.
+4. **Export one PDF** and save it to a folder, or share it straight to email or WhatsApp.
+
+Everything happens on your phone, with no account and no upload. The free version adds a small Scannera mark to exported PDFs and keeps up to 3 saved documents; the one-time Pro upgrade removes both. If the photo will be submitted somewhere official, you can also [annotate, sign and watermark the PDF](https://scannera.in/pdf-scanner-android/) before you send it.
+
+Imported photos and scans live in the same folders, searchable by name or by the text inside them.
+
+**Photo of a document? Scan it instead.**
+
+If the paper is still in front of you, scanning it gives a better PDF than converting an old photo. A scanner finds the page edges, straightens a page shot at an angle and cleans up the background, so the result looks like a real scan rather than a photo of a desk. Our guide on [how to scan documents on an Android phone](https://scannera.in/blog/scan-documents-android-phone/) shows how.
+
+### How to send a photo as a PDF on WhatsApp
+
+WhatsApp doesn't convert photos to PDF by itself. Convert the photo first with any method above, then in the chat tap the attachment icon, choose Document, and pick the PDF. [WhatsApp's help page](https://faq.whatsapp.com/453914586839706/?cms_platform=android) says documents can be up to 2 GB, far more than any photo PDF.
+
+### Tips for a PDF that gets accepted the first time
+
+- **Check the size limit.** Many government and university portals cap uploads at a few hundred kilobytes or a couple of megabytes. Black and white makes text documents much smaller.
+- **Crop out the background.** A photo with a table, fingers or a shadow in it is the most common reason a document gets rejected.
+- **One document per PDF**, unless the form asks otherwise. Front and back of an ID card usually belong together; your marksheet and your ID do not.
+- **Name the file clearly**, such as Priya-Sharma-Class12-Marksheet.pdf, so the person receiving it knows what it is.
+
+### Frequently asked questions
+
+### How do I convert a photo to PDF on Android without an app?
+
+Open the photo in Google Photos or your Gallery app, choose Print (often in the three-dot menu or under Share), select Save as PDF as the printer, then save. Menu names vary by phone.
+
+### How do I convert multiple photos into one PDF on Android?
+
+Use an app that combines images, such as Scannera: import the photos from your gallery, put them in order and export one PDF. Some Samsung Gallery versions can also create one PDF from several selected pictures.
+
+### How do I convert a photo to PDF on a Samsung phone?
+
+In the Gallery app, open the photo and use Share, then Print, then Save as PDF. Some One UI versions also offer a Create option with PDF after you select pictures.
+
+### How do I send a photo as a PDF on WhatsApp?
+
+WhatsApp doesn't convert photos to PDF. Convert the photo first, then in the chat tap the attachment icon, choose Document and pick the PDF.
+
+### Is it safe to use online photo to PDF converters?
+
+They upload your photo to someone else's server. That's fine for ordinary pictures, but for ID cards, bank papers or medical reports it's safer to convert on your phone.
+
+### Can I convert a photo to PDF offline?
+
+Yes. Android's Print to PDF works on the phone, and Scannera imports photos and exports PDFs on your device with no internet connection.
+
+### Keep reading
+
+- [How to scan multiple pages into one PDF – Four free ways to put every page into a single file.](https://scannera.in/blog/scan-multiple-pages-one-pdf/)
+- [Are document scanner apps safe? – Where your scans and photos really go.](https://scannera.in/blog/do-scanner-apps-upload-documents/)
+- [PDF scanner for Android – Import, edit, sign and export PDFs on your phone.](https://scannera.in/pdf-scanner-android/)
+- [How to Copy Text from a Photo on Android (Including Hindi and Marathi) – Google Lens, Samsung Gallery, Google Keep and an offline way to copy text from any photo, including Hindi and Marathi.](https://scannera.in/blog/copy-text-from-photo-android/)
+
+**About the author.** The Scannera Team builds Scannera, a privacy-first document scanner for Android that scans, reads and signs documents on your phone, with no account and no uploads. Questions or corrections: scannera.support@gmail.com.
+
+### Sources
+
+1. [Print from Chrome (Android)](https://support.google.com/chrome/answer/1069693?co=GENIE.Platform%3DAndroid), Google Chrome Help. Checked 6 December 2026.
+2. [Create pdf from gallery images in S23](https://r2.community.samsung.com/t5/Galaxy-S/Create-pdf-from-gallery-images-in-s23/m-p/19819660/highlight/true), Samsung Members Community. Checked 6 December 2026.
+3. [How to send media, contacts, or location](https://faq.whatsapp.com/453914586839706/?cms_platform=android), WhatsApp Help Center. Checked 6 December 2026.
+
+---
+
+# Copy Text from a Photo on Android (Hindi Too) | Scannera
+
+URL: https://scannera.in/blog/copy-text-from-photo-android/
+
+> How to extract and copy text from a photo on Android for free: Google Lens, Samsung Gallery, Google Keep, and an offline way for Hindi and Marathi documents.
+
+**Short answer:** to copy text from a photo on Android, open the photo in Google Photos (or the Google app's Lens), tap Lens, select the words you want and tap Copy. Lens reads Hindi and Marathi as well as English. If the photo is a private document, such as an ID card, a bank letter or a medical report, use an app that reads the text on your phone instead of sending the picture to a server.
+
+Maybe it's a phone number on a shop board, a paragraph from a textbook, an address on a courier slip or a notice written in Hindi or Marathi. Typing it out by hand is slow, and with Devanagari it's easy to get a matra wrong. Here are the free ways to extract and copy text from an image on your Android phone, how to get clean Hindi and Marathi text, and which method to use for which kind of photo.
+
+### Method 1: Google Lens (the quickest way)
+
+Google Lens is built into Google Photos, the Google app and the camera on many Android phones. Its [region selection](https://support.google.com/websearch/answer/14516623) lets you pick out just the text you want, then copy, listen to, translate or search it.
+
+1. **Open the photo** in Google Photos. If the photo is in another gallery app, open the Google app instead, tap the Lens (camera) icon in the search bar and choose the photo.
+2. **Tap Lens** at the bottom of the photo. In Lens, choose Text or Select text if it isn't selected already.
+3. **Select the words.** Tap a word, then drag the handles to cover the lines you need. Some versions also offer Select all.
+4. **Tap Copy**, then paste the text into WhatsApp, a note, an email or a document.
+
+**Hindi and Marathi:** Google added Hindi, Marathi, Tamil and Telugu to Lens's text translation [at its Google for India event in 2019](https://thenextweb.com/news/google-lens-now-translates-text-around-you-in-indic-languages), and [Google India later listed](https://india.googleblog.com/2020/07/use-google-to-read-and-translate.html) Bengali among the Indian languages it reads. You don't need to pick the language first; Lens works it out.
+
+**Text that's on your screen right now:** on phones that have [Circle to Search](https://support.google.com/android/answer/14508957), long-press the home button or navigation bar, then circle or tap the text, including text inside an image, and copy it. This is handy for screenshots and pictures inside other apps.
+
+**What to know about privacy:** Lens is a Google search, so the image you search with is sent to Google. Google says that if you turn on [Visual Search History](https://support.google.com/websearch/answer/14601082), Lens searches are saved in your Web & App Activity; it's off by default, and you can delete saved images there. For a menu or a signboard, none of that matters. For an Aadhaar card or a salary slip, think about whether you want a copy leaving your phone.
+
+### Method 2: Samsung Galaxy Gallery
+
+On many Galaxy phones you don't need Lens at all. [Samsung's support page](https://www.samsung.com/ae/support/mobile-devices/how-to-extract-text-from-a-photo) describes the steps:
+
+1. **Open the photo** in the Gallery app.
+2. **Tap the yellow T icon** at the bottom right of the photo.
+3. **Select and copy** all of the highlighted text, or just the part you need.
+
+The icon's position and the exact menus vary with the phone model and One UI version, and Samsung doesn't publish a list of languages for this feature. If Hindi or Marathi text comes out wrong or isn't highlighted, try Lens or Method 4 instead.
+
+### Method 3: Google Keep, if you want to save the text
+
+If you're collecting text rather than pasting it once, such as notes from a whiteboard or a recipe from a magazine, Google Keep can put it straight into a note. Add the image to a note, open it, tap the three-dot menu and choose Grab image text, as [TechRepublic's guide](https://www.techrepublic.com/article/how-to-take-advantage-of-optical-character-recognition-in-google-keep/) shows. The text appears under the image, where you can edit it. Keep notes are stored in your Google account, so the image and text sync online.
+
+### Method 4: Copy text privately, on your phone, with Scannera
+
+For personal documents, it's safer when the text is read on the phone itself and the picture never leaves it. Scannera recognises text on the device, with no account and no upload, in English and other Latin-alphabet languages, Hindi and Marathi, Chinese, Japanese and Korean.
+
+1. **Choose the script.** In Settings, under Text recognition, pick Devanagari for Hindi or Marathi. Latin, the default, covers English and other Latin-alphabet languages; Chinese, Japanese and Korean are there too.
+2. **Import the photo** from your gallery, or scan the page with the camera if the paper is in front of you. Scanning straightens and cleans up the page, which helps recognition.
+3. **Open the page** in your documents.
+4. **Long-press the text** you want, and drag the handles to adjust the selection.
+5. **Tap Copy** and paste it wherever you need it.
+
+Text recognition works without an internet connection, so you can try it in airplane mode to see for yourself that nothing is sent anywhere. The recognised text is also searchable inside the app, so later you can find the photo by a word written in it. Our [OCR scanner page](https://scannera.in/ocr-scanner-android/) explains how it works and where its limits are, and our guide to [whether scanner apps upload your documents](https://scannera.in/blog/do-scanner-apps-upload-documents/) shows how to check any app.
+
+Long-press the recognised text, adjust the selection, then tap Copy.
+
+### Tips for clean Hindi and Marathi text
+
+Devanagari is harder for text recognition than English because of matras, the headline (shirorekha) that joins letters, and conjuncts such as क्ष, त्र and ज्ञ. A few habits make a big difference with any app:
+
+- **Shoot straight and close.** Hold the phone flat above the page and fill the frame with the text. Small, angled text is where matras get lost.
+- **Use daylight, not flash.** Flash on glossy paper leaves a white patch that wipes out whole words.
+- **Crop to the text you need.** Logos, stamps and photos around the text can confuse recognition.
+- **Printed text works best.** Clear printed text gives the best results. Handwriting, decorative fonts and old faded print are much less reliable, especially in Devanagari.
+- **Proofread before you send it.** Check the vowel signs (ि and ी, ु and ू), half letters and the ् (halant), and any numbers. One wrong matra can change a name.
+- **Check where languages mix.** Bills, forms and notices often mix Hindi or Marathi with English. In an app where you choose the script, as in Scannera, pick the one most of the page is written in, then give the copied text a quick check where the languages meet.
+
+**Need it in English?**
+
+Copying and translating are separate steps. Lens can translate the text straight away with its Translate option. If you copied the text with another app, paste it into Google Translate. For anything official, such as a legal notice or a medical report, get a person to check the translation.
+
+### Which method should you use?
+
+- **A signboard, a menu, a page from a book:** Google Lens or Circle to Search. Fastest, and it can translate too.
+- **On a Samsung Galaxy:** try the Gallery's T icon first; it's already there.
+- **Notes you want to keep:** Google Keep's Grab image text.
+- **ID cards, bank, medical or legal papers:** an app that reads the text on your phone, such as Scannera, so the document isn't uploaded anywhere.
+
+### Frequently asked questions
+
+### How do I copy text from an image on Android?
+
+Open the image in Google Photos, tap Lens, select the words and tap Copy. On many Samsung Galaxy phones you can also tap the yellow T icon in the Gallery app. For private documents, use an app that recognises text on your phone, such as Scannera.
+
+### Can I copy Hindi or Marathi text from a photo?
+
+Yes. Google Lens reads Hindi and Marathi, and Scannera recognises Hindi and Marathi text on your phone without uploading the photo (choose Devanagari under Text recognition in its Settings). Printed text works best; proofread the vowel signs and half letters before you send it.
+
+### Can I extract text from a photo without internet?
+
+Google Lens needs an internet connection because it is a Google search. Scannera recognises text on the phone itself, so it works offline, even in airplane mode.
+
+### Is it safe to use Google Lens on ID cards?
+
+Lens sends the image to Google to search it. If you turn on Visual Search History, those searches are saved in your Google account. For Aadhaar, PAN, bank or medical documents, an app that reads text on your phone keeps the image off any server.
+
+### Can these apps read handwriting?
+
+Clear printed text gives the best results. Handwriting, decorative fonts and faded print are much less reliable, especially in Hindi and Marathi, so always check the copied text.
+
+### Keep reading
+
+- [Are document scanner apps safe? – Where your scans and photos really go.](https://scannera.in/blog/do-scanner-apps-upload-documents/)
+- [How to scan documents on Android – Free ways to turn paper into a clean PDF.](https://scannera.in/blog/scan-documents-android-phone/)
+- [OCR scanner for Android – How Scannera reads text on your phone, and its limits.](https://scannera.in/ocr-scanner-android/)
+- [How to Keep Your Aadhaar, PAN and Passport Copies Safe on Your Phone – DigiLocker, masked Aadhaar, a biometric lock and a locked folder: free steps that keep your ID copies under your control.](https://scannera.in/blog/keep-aadhaar-pan-passport-safe-phone/)
+
+**About the author.** The Scannera Team builds Scannera, a privacy-first document scanner for Android that scans, reads and signs documents on your phone, with no account and no uploads. Questions or corrections: scannera.support@gmail.com.
+
+### Sources
+
+1. [Region selection in Lens](https://support.google.com/websearch/answer/14516623), Google Search Help. Checked 7 December 2026.
+2. [Circle to Search](https://support.google.com/android/answer/14508957), Android Help. Checked 7 December 2026.
+3. [Manage your Visual Search History in your Web & App Activity](https://support.google.com/websearch/answer/14601082), Google Search Help. Checked 7 December 2026.
+4. [Google Lens now translates text around you in Indic languages](https://thenextweb.com/news/google-lens-now-translates-text-around-you-in-indic-languages), The Next Web, 19 September 2019. Checked 7 December 2026.
+5. [Use Google to read and translate text, now on KaiOS](https://india.googleblog.com/2020/07/use-google-to-read-and-translate.html), Google India Blog, July 2020. Checked 7 December 2026.
+6. [How to extract text from a photo?](https://www.samsung.com/ae/support/mobile-devices/how-to-extract-text-from-a-photo), Samsung Support. Checked 7 December 2026.
+7. [How to take advantage of optical character recognition in Google Keep](https://www.techrepublic.com/article/how-to-take-advantage-of-optical-character-recognition-in-google-keep/), TechRepublic. Checked 7 December 2026.
+
+---
+
+# How to Sign a PDF on Android, Free (and When You Need DSC)
+
+URL: https://scannera.in/blog/sign-pdf-android/
+
+> Sign a PDF on your Android phone for free with Adobe Acrobat Reader, Google Drive or Scannera, and learn when you need a DSC or Aadhaar eSign instead.
+
+**Short answer:** to sign a PDF on an Android phone for free, open it in Adobe Acrobat Reader, tap Fill & Sign, draw your signature with your finger, place it and save. Google Drive's pen tool works too. That kind of signature is fine for most everyday forms and letters. If an office, portal or company asks for a **digital signature (DSC)** or **Aadhaar eSign**, a drawn signature is not enough: you need a certified signature from a licensed provider.
+
+Your housing society wants a form back signed. Your college needs a signed declaration. HR has emailed an offer letter to "sign and return". You don't need a printer and a scanner for any of these. Here's how to sign a PDF on your phone, which free apps to use, and how to tell whether a simple signature is enough or you need a DSC.
+
+### First: which kind of signature do you need?
+
+"Signing a PDF" can mean two very different things, and the difference matters in India:
+
+- **A signature image** is a picture of your signature placed on the page: drawn with your finger, typed, or taken from a photo. It looks like your normal signature. This is what most apps do, and it's what most people mean by "sign a PDF on my phone".
+- **A digital signature (DSC or Aadhaar eSign)** is a cryptographic signature tied to a certificate that a licensed Certifying Authority issues under India's IT Act, 2000. The [Controller of Certifying Authorities (CCA)](https://cca.gov.in/about.html) licenses those providers. A PDF signed this way can be checked by software, which can show whether it was changed after signing. You can't create one just by drawing.
+
+For a college form, a reimbursement claim, a consent letter or an offer letter, a signature image is usually what's expected. Documents that must be registered or stamped, such as property papers, follow their own rules, so ask the office handling them. If the form says "digitally signed", or you're filing on a portal that asks for a DSC, read the DSC section below first.
+
+### Method 1: Adobe Acrobat Reader (free)
+
+Acrobat Reader's Fill & Sign tool is free and, according to [Adobe's Android guide](https://www.adobe.com/devnet-docs/acrobat/android/en/signing.html), works without an internet connection:
+
+1. **Open the PDF** in Acrobat Reader. If it came on WhatsApp or email, tap it and choose Acrobat Reader to open it.
+2. **Tap Fill & Sign** (in the edit or tools menu, depending on the app version).
+3. **Create your signature.** Draw it with your finger, or use a photo of your signature. You can also create initials.
+4. **Place it.** Tap where the signature goes, then drag and resize it to fit the line.
+5. **Save and share** the signed copy.
+
+Adobe offers to save your signature online so you can reuse it on other devices; that copy is stored in Adobe's cloud. If you'd rather keep your signature only on your phone, leave that option off.
+
+### Method 2: Google Drive's pen tool
+
+If the PDF is already in Google Drive, you can sign it there. Google's help page on [annotating PDFs on Android](https://support.google.com/drive/answer/13207179) describes the steps: open the PDF in the Drive app, tap the pen button at the bottom right, draw your signature with your finger or a stylus, then save. You can save over the original or as a new copy.
+
+It's quick, but you're drawing freehand on the page each time: there's no saved signature, and it's hard to keep it small and neat on a phone screen. Zoom in on the signature line before you draw. The signed file is saved in your Google Drive, so it's stored online.
+
+### Method 3: Print, sign with a pen, then scan
+
+Some offices still want a "wet" signature in ink. If you have a printer nearby, print the page, sign it, and scan it back with your phone. Our guide to [scanning documents on Android](https://scannera.in/blog/scan-documents-android-phone/) covers the free ways to do that, and [scanning several pages into one PDF](https://scannera.in/blog/scan-multiple-pages-one-pdf/) helps if the agreement is more than one page.
+
+### Method 4: Scan and sign in one app with Scannera
+
+If you scan paper documents often and sign them too, Scannera does both on your phone, with no account and no upload. Signing is part of Scannera Pro, the one-time US$9.99 upgrade; scanning itself is free.
+
+1. **Scan the document** with the camera, or import a PDF or photo you already have.
+2. **Open it in the editor** and choose to add a signature.
+3. **Create your signature** one of three ways: draw it with your finger, type it, or photograph your real signature on white paper. Scannera removes the white background, so it sits cleanly on the page.
+4. **Place and resize it** on the signature line. You can also add the date, text, or a highlight.
+5. **Export the signed PDF** and share it on email or WhatsApp.
+
+Signatures you create are kept in a library on your phone, so next month's form takes a few seconds. Everything, including your signature, stays on the device, and it works in airplane mode. See our [PDF scanner page](https://scannera.in/pdf-scanner-android/) for the rest of the editor.
+
+Draw, type or photograph your signature, then place it on the page.
+
+**Tip for a signature that looks like yours**
+
+A finger-drawn signature rarely looks like the one you write with a pen. Sign on plain white paper with a dark pen, then use the photo option in Acrobat Reader or Scannera. It will match the signature on your other documents.
+
+### When you need a DSC or Aadhaar eSign instead
+
+Some things in India need a certified digital signature rather than a signature image, for example filings where the portal asks you to attach a DSC, or companies' forms that must be "digitally signed". Two common kinds:
+
+- **DSC (Digital Signature Certificate):** bought from a Certifying Authority licensed by the CCA, usually on a USB token used with a computer. The CCA publishes the [list of licensed CAs](https://cca.gov.in/ca_certificates.html).
+- **Aadhaar eSign:** an online service where you sign by verifying yourself with an Aadhaar OTP. It's offered through apps and websites that work with a licensed eSign provider; the [CCA's eSign brochure](https://cca.gov.in/sites/files/pdf/esign/esignbrochure1.5.pdf) explains how it works.
+
+A drawn or photographed signature, from any app, is not a DSC. Scannera doesn't create DSC or Aadhaar eSign signatures either. If you're told to sign "with DSC", use your DSC provider's tool or the portal's own signing option.
+
+**About the "green tick":** you may have seen digitally signed PDFs show a green tick. Software such as Adobe Acrobat checks the certificate and shows whether the signature is valid in its signature panel, as [Adobe's guide to validating signatures](https://helpx.adobe.com/acrobat/current/validating-digital-signatures.html) explains. A signature image never gets this check, because there's no certificate behind it.
+
+### Keep your signature safe
+
+- **Avoid random "sign PDF online" websites** for personal documents. They ask you to upload both the document and your signature to their servers. Our guide to [whether scanner apps upload your documents](https://scannera.in/blog/do-scanner-apps-upload-documents/) explains what to check.
+- **Don't send your signature as a separate image** to anyone who asks for "just your signature". Sign the actual document instead.
+- **Check the whole document before you sign,** especially agreements: dates, amounts and names.
+- **Keep a copy** of exactly what you signed, with the date.
+
+### Frequently asked questions
+
+### How do I sign a PDF on my Android phone for free?
+
+Open the PDF in Adobe Acrobat Reader, tap Fill & Sign, draw or add a photo of your signature, place it and save. You can also open the PDF in the Google Drive app, tap the pen button and draw your signature.
+
+### Is a signature drawn on a PDF legally valid in India?
+
+Many offices and companies accept a drawn or photographed signature for everyday forms and letters. Under the IT Act, the signatures with the strongest legal standing are certified ones, such as a DSC or Aadhaar eSign. If a form or portal asks for a digital signature or DSC, a drawn signature is not enough. This is general information, not legal advice.
+
+### What is the difference between an e-signature image and a DSC?
+
+A signature image is a picture of your signature placed on the page. A DSC is a certificate from a licensed Certifying Authority that signs the file cryptographically, so software can check who signed it and whether it changed afterwards.
+
+### Can Scannera sign a PDF with a DSC?
+
+No. Scannera lets you draw, type or photograph your signature and place it on a PDF, all on your phone. It does not create DSC or Aadhaar eSign signatures; use your DSC provider's tool or the portal's signing option for those.
+
+### Is signing free in Scannera?
+
+Scanning is free. Signing, form filling and custom watermarks are part of Scannera Pro, a one-time US$9.99 purchase with no subscription.
+
+### Keep reading
+
+- [How to scan multiple pages into one PDF – Put a whole agreement into a single file.](https://scannera.in/blog/scan-multiple-pages-one-pdf/)
+- [Are document scanner apps safe? – Where your scans and signatures really go.](https://scannera.in/blog/do-scanner-apps-upload-documents/)
+- [PDF scanner for Android – Scan, annotate, sign and watermark on your phone.](https://scannera.in/pdf-scanner-android/)
+
+**About the author.** The Scannera Team builds Scannera, a privacy-first document scanner for Android that scans, reads and signs documents on your phone, with no account and no uploads. Questions or corrections: scannera.support@gmail.com.
+
+### Sources
+
+1. [Sign documents (Acrobat Reader for Android)](https://www.adobe.com/devnet-docs/acrobat/android/en/signing.html), Adobe. Checked 7 December 2026.
+2. [Annotate PDFs with a stylus or freehand on Android](https://support.google.com/drive/answer/13207179), Google Drive Help. Checked 7 December 2026.
+3. [About the Controller of Certifying Authorities](https://cca.gov.in/about.html), CCA, Government of India. Checked 7 December 2026.
+4. [Licensed Certifying Authorities](https://cca.gov.in/ca_certificates.html), CCA, Government of India. Checked 7 December 2026.
+5. [eSign: Online Electronic Signature Service](https://cca.gov.in/sites/files/pdf/esign/esignbrochure1.5.pdf), CCA, Government of India. Checked 7 December 2026.
+6. [Validating digital signatures](https://helpx.adobe.com/acrobat/current/validating-digital-signatures.html), Adobe Acrobat Help. Checked 7 December 2026.
+
+---
+
+# CamScanner Alternatives for Android Without Ads (Free and Private)
+
+URL: https://scannera.in/blog/camscanner-alternatives-android/
+
+> Free CamScanner alternatives for Android with no ads: Files by Google, Google Drive, Genius Scan, open-source FairScan and Scannera, compared honestly.
+
+**Short answer:** the best free CamScanner alternatives on Android with no ads are **Files by Google** (scans stay on your phone), **Google Drive's scanner** (scans go to your Drive), **Genius Scan** (no watermark on the free plan) and open-source apps like **FairScan**. If you want OCR, folders and PDF export that all run on your phone with no account, **Scannera** has no ads and a one-time Pro upgrade instead of a subscription.
+
+CamScanner made phone scanning popular, and plenty of people still reach for it. But the free version comes with ads, a watermark on your documents and frequent nudges towards a subscription. If you've had enough of that, or you'd rather your ID and bank papers didn't pass through anyone's servers, here are the alternatives worth installing, and the honest trade-offs of each.
+
+### Why people look for a CamScanner alternative
+
+- **Ads.** CamScanner's App Store listing is marked as containing advertising, and ads are the most common complaint in its reviews.
+- **The watermark.** CamScanner's developer has told users that buying CamScanner Plus or upgrading removes the watermark, so free scans carry it.
+- **Subscriptions.** The listing's premium plans include options like US$4.99 a month or US$49.99 to US$59.99 a year, depending on the plan and country.
+- **Trust.** In 2019 a malicious module was found in one version of CamScanner's Android app, and in June 2020 India blocked it along with 58 other apps. We cover both in [Are document scanner apps safe?](https://scannera.in/blog/do-scanner-apps-upload-documents/)
+
+None of this makes CamScanner a bad scanner. Its edge detection and cloud sync are good. It just means many people want an app like CamScanner, but simpler: without ads, and ideally without a watermark.
+
+### What to look for in a replacement
+
+- **No ads**, so scanning a document doesn't mean sitting through a full-screen ad.
+- **No watermark**, or a small one you can remove once, without a subscription.
+- **Where scans are saved.** Some apps keep files on your phone; others upload everything to their cloud. Both are fine, as long as you know which one you're getting.
+- **OCR**, so you can copy text out of a scan or search for it later.
+- **Multi-page PDFs** you can email or upload to any portal.
+
+### The best CamScanner alternatives for Android
+
+#### 1. Files by Google: already on many phones
+
+Files by Google has a built-in document scanner. According to [Google's help page](https://support.google.com/files/answer/15598575), scans are saved automatically as PDFs in a "Scanned" folder inside your Downloads. It's free and simple: the right choice if you scan the odd form or receipt and don't need OCR or folders.
+
+#### 2. Google Drive scanner: if you want scans in the cloud
+
+The Google Drive app can scan too, and [Google's Drive help](https://support.google.com/drive/answer/3145835) says it saves scans as searchable PDFs in your Drive. That's handy if you want every scan on your laptop as well. The trade-off is that your documents live in your Google account, not just on your phone.
+
+#### 3. Genius Scan: no watermark on the free plan
+
+Genius Scan's [help centre](https://help.thegrizzlylabs.com/article/248-is-genius-scan-free) says its Basic plan is free "forever", with no limit on the number of documents and no watermark. It handles edge detection, filters and batch scanning well. Text recognition (OCR) and some other advanced features are part of its paid plans.
+
+#### 4. Adobe Scan: free, tied to Adobe's cloud
+
+[Adobe Scan](https://www.adobe.com/acrobat/mobile/scanner-app.html) is free and turns scans into PDFs with good text recognition. Adobe says scans are stored in your Adobe Document Cloud storage, which is useful if you already use Acrobat on a computer. Features such as combining files and password protection need a paid Acrobat plan.
+
+#### 5. Open-source scanners: FairScan and MakeACopy
+
+If you prefer open-source software, two newer apps are worth a look:
+
+- **[FairScan](https://github.com/pynicolas/FairScan)** is open source (GPLv3) with, in its developer's words, "no tracking, no ads". Processing happens on your phone. It's on Google Play and F-Droid and needs Android 8.0 or newer.
+- **[MakeACopy](https://f-droid.org/en/packages/de.schliweb.makeacopy/)** on F-Droid works fully offline, with no cloud connection or tracking, and includes offline text recognition. It needs Android 10 or newer.
+
+Both are small projects with fewer features than the big apps, but they do exactly what they say.
+
+#### 6. Scannera: no ads, no account, everything on your phone
+
+Scannera is our Android scanner, so weigh this section with that in mind. It shows no ads, needs no account, and runs scanning, OCR and PDF export on your phone. Nothing is uploaded unless you turn on the optional Google Drive backup, which is off by default.
+
+- Capture modes for documents, agreements, ID cards, driving licences, passports and business cards, with automatic edge detection and straightening.
+- Many pages into one PDF, with five filters from full colour to black and white.
+- On-device OCR in English and other Latin-script languages, Hindi, Marathi, Chinese, Japanese and Korean, plus search inside every scan.
+- Folders, a QR and barcode scanner, and App Lock using your phone's screen lock.
+- Import of the PDFs and images you already have, including old CamScanner exports.
+
+Folders keep scans out of your photo gallery.
+
+To be clear about the free version: it **does** add a small Scannera mark to exported PDFs and keeps up to 3 saved documents, though pages per document are unlimited. Pro removes both and adds signing, form filling and custom watermarks, for a one-time US$9.99. There is no subscription.
+
+### CamScanner alternatives at a glance
+
+| App | Where scans are saved | Free version | Paid option |
+| --- | --- | --- | --- |
+| CamScanner | Phone and CamScanner cloud | Ads and a watermark | Subscription |
+| Files by Google | On your phone | Free | None |
+| Google Drive | Google Drive (cloud) | Free | Google storage plans |
+| Genius Scan | In the app; export where you choose | No watermark; OCR is paid | Subscription |
+| Adobe Scan | Adobe Document Cloud | Free | Acrobat subscription |
+| FairScan | On your phone | Free, open source, no ads | None |
+| Scannera | On your phone; optional backup to your own Drive | No ads; small mark on exports | US$9.99 once |
+
+Based on each app's own pages and listings, checked December 2026.
+
+For a feature-by-feature look at Scannera, CamScanner, Adobe Scan and Genius Scan, see our [scanner comparison](https://scannera.in/compare/).
+
+### How to switch from CamScanner without losing scans
+
+1. Open CamScanner and export the documents you want to keep as PDFs to your phone's storage or to a cloud drive you control.
+2. If you used CamScanner's cloud sync, check that everything has downloaded before you sign out.
+3. Install your new scanner and import the exported PDFs. In Scannera, use the import option to add them to a folder.
+4. Once you've checked your files, uninstall CamScanner and, if you had an account, delete it from the app's settings.
+
+**Tip:** before trusting any scanner with an ID card, try the airplane-mode test: switch on airplane mode and scan a page. If the app can't scan or save it, it depends on a server. Our [scanner safety guide](https://scannera.in/blog/do-scanner-apps-upload-documents/) has the full five-minute check.
+
+### Which one should you pick?
+
+- **The odd scan, nothing to install:** Files by Google.
+- **Everything in the cloud:** Google Drive or Adobe Scan.
+- **No watermark and you don't need OCR:** Genius Scan's free plan.
+- **Open source above all:** FairScan or MakeACopy.
+- **OCR, folders and ID modes, all on your phone, paid once:** Scannera.
+
+### Frequently asked questions
+
+### What is the best free alternative to CamScanner on Android?
+
+For occasional scans, Files by Google is free and saves PDFs on your phone. Google Drive's scanner is free if you want scans in the cloud. Genius Scan's free plan adds no watermark, and FairScan is open source with no ads. Scannera has no ads and keeps everything on your phone, with an optional one-time Pro upgrade.
+
+### Is there a CamScanner alternative without a watermark?
+
+Yes. Genius Scan says its free Basic plan adds no watermark, and Google's own scanners in Files and Drive are free. Scannera's free version adds a small Scannera mark to exported PDFs, which Pro removes for a one-time US$9.99.
+
+### Does Scannera show ads?
+
+No. Scannera shows no ads and does not use advertising or ad attribution. It also needs no account, and scanning, OCR and PDF export run on your phone.
+
+### Is CamScanner banned in India?
+
+CamScanner was one of 59 apps the Government of India blocked on 29 June 2020 under Section 69A of the IT Act. Our scanner safety guide covers what happened and how to check any scanner app.
+
+### How do I move my scans from CamScanner to another app?
+
+Export the documents you want to keep from CamScanner as PDFs to your phone or a cloud drive you control, then import them into your new scanner. Scannera can import existing PDFs and images into its folders.
+
+### Keep reading
+
+- [Are document scanner apps safe? – What happened with CamScanner, and a five-minute check.](https://scannera.in/blog/do-scanner-apps-upload-documents/)
+- [Microsoft Lens alternatives for Android – Lens has been retired: where to go next.](https://scannera.in/blog/microsoft-lens-alternative-android/)
+- [Scannera vs CamScanner, Adobe Scan and Genius Scan – Privacy, offline use, features and price side by side.](https://scannera.in/compare/)
+
+**About the author.** The Scannera Team builds Scannera, a privacy-first document scanner for Android that scans, reads and signs documents on your phone, with no account and no uploads. Questions or corrections: scannera.support@gmail.com.
+
+### Sources
+
+1. [CamScanner on the App Store (listing, in-app purchases)](https://apps.apple.com/app/camscanner-free-pdf-document/id388627783), Apple App Store. Checked 13 December 2026.
+2. [CamScanner App Store listing and developer responses about the watermark](https://apps.apple.com/bh/app/id388627783?l=en-gb), Apple App Store. Checked 13 December 2026.
+3. [How to scan documents with Files by Google](https://support.google.com/files/answer/15598575), Files by Google Help. Checked 13 December 2026.
+4. [Scan documents](https://support.google.com/drive/answer/3145835), Google Drive Help. Checked 13 December 2026.
+5. [Is Genius Scan free?](https://help.thegrizzlylabs.com/article/248-is-genius-scan-free), The Grizzly Labs. Checked 13 December 2026.
+6. [Adobe Scan](https://www.adobe.com/acrobat/mobile/scanner-app.html), Adobe. Checked 13 December 2026.
+7. [FairScan](https://github.com/pynicolas/FairScan), GitHub. Checked 13 December 2026.
+8. [MakeACopy](https://f-droid.org/en/packages/de.schliweb.makeacopy/), F-Droid. Checked 13 December 2026.
+
+---
+
+# How to Keep Aadhaar, PAN and Passport Copies Safe on Your Phone
+
+URL: https://scannera.in/blog/keep-aadhaar-pan-passport-safe-phone/
+
+> Keep Aadhaar, PAN and passport copies safe on Android: DigiLocker, masked Aadhaar, biometric lock, locked folders and watermarked copies, step by step.
+
+**Short answer:** to keep your Aadhaar, PAN and passport copies safe on your phone, keep the official versions in **DigiLocker**, share a **masked Aadhaar** (only the last four digits show) instead of the full card, **lock your Aadhaar biometrics** when you don't need them, and keep any scans out of your photo gallery in a locked folder or a scanner app with a lock. Write or watermark the purpose on every copy you hand over, and never share an Aadhaar OTP.
+
+Your phone probably already holds a photo of your Aadhaar card, a PAN card scan you sent to a bank, and a picture of your passport's photo page from the last visa form. Copies like these get asked for everywhere in India: SIM cards, rentals, hotels, job joining, loans. The risk isn't usually a hacker. It's a copy sitting in your gallery, backed up to the cloud, forwarded on WhatsApp, or left with a shop you'll never visit again. Here's how to keep those copies under your control, using free official tools and settings already on your Android phone.
+
+### 1. Use official digital copies first: DigiLocker
+
+DigiLocker is the Government of India's document wallet. Documents that an issuing department pushes into your account, under **Issued Documents**, are treated as equivalent to the original paper documents under Rule 9A of the DigiLocker rules (the Information Technology rules for digital locker facilities, as amended in 2017). That covers your Aadhaar, and you can fetch a PAN record from the Income Tax Department in the same place.
+
+- **Why it's safer:** when an office accepts a DigiLocker document, you can share it from the app instead of handing over a photocopy that you never get back.
+- **The limit:** the "same as original" status applies to issued documents, not to files you upload yourself. A scan you put in DigiLocker's own uploads section is just a stored copy.
+- **Not every office accepts it.** Many will still ask for a paper or scanned copy, so the steps below still matter.
+
+### 2. Share a masked Aadhaar, not the full number
+
+A masked Aadhaar replaces the first eight digits of your Aadhaar number with "xxxx-xxxx", so only the last four show. UIDAI offers it as a normal e-Aadhaar download, and for many everyday uses, like a hotel check-in or a gym form, it is often enough. To get one:
+
+1. Open the myAadhaar portal (myaadhaar.uidai.gov.in) or the mAadhaar app, and log in with your Aadhaar number and the OTP sent to your registered mobile.
+2. Choose **Download Aadhaar**, and tick the option for a **masked Aadhaar**.
+3. Open the PDF. The password is the first four letters of your name in capitals plus your year of birth. UIDAI's own example: SURE1990 for Suresh Kumar, born in 1990.
+4. Save it in a locked folder (see section 4), not in Downloads, where any app with file access can find it.
+
+If you don't want to share your Aadhaar number at all, UIDAI also lets you generate a **Virtual ID (VID)**: a 16-digit number linked to your Aadhaar that you can use for authentication instead, and replace with a new one whenever you like.
+
+### 3. Lock your Aadhaar biometrics
+
+UIDAI lets you lock your biometrics (fingerprints and iris) so nobody can use them to authenticate as you, even with a copy of your card. You can lock them on UIDAI's website or in the mAadhaar app, and unlock them for a short time when you need to give a fingerprint, for example at a bank or a ration shop. UIDAI also offers lock and unlock by SMS to 1947 from your registered mobile. Keep a note of your latest VID, because the lock services can ask for it.
+
+**From UIDAI's own advice:** don't post your Aadhaar on social media, don't leave your card or its copies unattended, and never tell anyone your Aadhaar OTP or your mAadhaar PIN. Real offices don't need them over the phone.
+
+### 4. Keep scans out of your gallery and cloud backup
+
+A photo of your PAN card taken with the camera lands in your gallery next to holiday pictures, and if Google Photos backup is on, it's copied to the cloud too. Anyone you hand your unlocked phone to can scroll past it. Move ID copies somewhere locked:
+
+- **Files by Google, Safe folder:** a folder protected by a PIN or pattern, on Android 8 and up. Open Files, scroll to **Collections**, tap **Safe folder** and move your scans in. Google warns that if you forget the PIN or pattern, you can't get the files back.
+- **Google Photos, Locked Folder:** needs your screen lock to open, and keeps photos out of the main grid. Its cloud backup is optional: you choose in Photos settings whether Locked Folder items are backed up. Without backup they're deleted if you reset the phone or uninstall Photos, so keep another copy of anything important.
+- **Private Space (Android 15 and later):** a separate, locked area of your phone for apps. Apps inside it, including a scanner or file manager, are hidden from the app list and recent apps until you unlock it.
+
+**Scannera**, our scanner, keeps scans in its own folders rather than your gallery, and its optional **App Lock** asks for your phone's screen lock (PIN, pattern, password or fingerprint) before it opens. Scanning and text recognition happen on the phone with no account, and Google Drive backup is off unless you turn it on, in which case it goes to your own Drive.
+
+Scans stay in the app's folders, behind your screen lock if you turn on App Lock.
+
+### 5. Mark every copy with its purpose
+
+A plain photocopy of your Aadhaar or PAN can be reused for anything. A copy that says what it was for is much harder to misuse. Before you hand one over, add a line like "For SIM card KYC only, 19/12/2026" and sign across it.
+
+- **On paper:** write the line across the copy, over the photo edge but not over the number or QR code, then sign.
+- **On a scan:** most photo editors on Android have a text tool. In Scannera Pro you can add your own text watermark to an exported PDF, such as "For rent agreement only", across every page.
+
+Don't cover the QR code on an Aadhaar copy. UIDAI's QR code is digitally signed, and offices are meant to scan it to check the copy is genuine.
+
+A custom watermark on every page of an exported PDF.
+
+### 6. Share copies carefully on WhatsApp and email
+
+- Send ID copies only to the person who asked, never to a group.
+- Delete the copy from the chat afterwards, and check that WhatsApp hasn't also saved it to your gallery (Settings, Chats, **Media visibility**).
+- Send a PDF rather than a photo where you can: it's easier to watermark and doesn't land in the other person's gallery.
+- For a passport, keep scans of the photo page and the address page in your locked folder, and note your passport number and date of issue separately. If the passport is lost, that information makes the re-issue form much easier.
+
+### If a copy is lost or misused
+
+1. Lock your Aadhaar biometrics straight away (section 3).
+2. Contact UIDAI on its toll-free helpline **1947** or at help@uidai.gov.in if you suspect someone has used your Aadhaar.
+3. If money has been taken or someone has tried a loan or fraud in your name, call the national cyber crime helpline **1930** and file a complaint at cybercrime.gov.in. Tell your bank too.
+
+### A two-minute checklist
+
+- Aadhaar and PAN fetched into DigiLocker's Issued Documents.
+- A masked Aadhaar PDF saved for everyday use.
+- Aadhaar biometrics locked.
+- ID photos moved out of the gallery into a locked folder or app.
+- Every copy you hand over carries its purpose and your signature.
+
+### Frequently asked questions
+
+### How can I keep my Aadhaar card safe?
+
+Share a masked Aadhaar, which shows only the last four digits, instead of the full card; lock your Aadhaar biometrics on UIDAI's website or the mAadhaar app; never share your Aadhaar OTP or mAadhaar PIN; and keep any scans in a locked folder rather than your photo gallery.
+
+### What is a masked Aadhaar and how do I download it?
+
+A masked Aadhaar is an e-Aadhaar where the first eight digits of the number are replaced with xxxx-xxxx. Log in to the myAadhaar portal or mAadhaar app with your Aadhaar number and OTP, choose Download Aadhaar and tick the masked option.
+
+### What is the password for a masked Aadhaar PDF?
+
+The first four letters of your name in capital letters followed by your year of birth. UIDAI's example is SURE1990 for Suresh Kumar, born in 1990.
+
+### Are DigiLocker documents valid as originals?
+
+Documents issued into DigiLocker by a registered issuer, under Issued Documents, are treated as equivalent to the original documents under Rule 9A of the DigiLocker rules. Files you upload yourself don't get that status, and some offices may still ask for a copy.
+
+### Where should I store ID scans on my Android phone?
+
+Somewhere locked and outside your photo gallery: the Safe folder in Files by Google, the Locked Folder in Google Photos, Private Space on Android 15 and later, or a scanner app with a lock. Scannera keeps scans in its own folders and its optional App Lock asks for your screen lock.
+
+### What should I do if my Aadhaar copy is misused?
+
+Lock your Aadhaar biometrics, contact UIDAI on 1947 or help@uidai.gov.in, and if there's money involved, call the cyber crime helpline 1930, file a complaint at cybercrime.gov.in and tell your bank.
+
+### Keep reading
+
+- [Are document scanner apps safe? – A five-minute check before you scan an ID.](https://scannera.in/blog/do-scanner-apps-upload-documents/)
+- [How to scan documents on an Android phone – The basics, step by step, with free built-in options.](https://scannera.in/blog/scan-documents-android-phone/)
+- [A private document scanner – How Scannera keeps scans on your phone.](https://scannera.in/private-document-scanner/)
+
+**About the author.** The Scannera Team builds Scannera, a privacy-first document scanner for Android that scans, reads and signs documents on your phone, with no account and no uploads. Questions or corrections: scannera.support@gmail.com.
+
+### Sources
+
+1. [What is Masked Aadhaar? (FAQ, including the e-Aadhaar password)](https://uidai.gov.in/283-faqs/aadhaar-online-services/e-aadhaar/1887-what-is-masked-aadhaar.html), UIDAI. Checked 19 December 2026.
+2. [Virtual ID (VID) FAQs](https://uidai.gov.in/en/284-faqs/aadhaar-online-services/virtual-id-vid.html), UIDAI. Checked 19 December 2026.
+3. [Biometric lock and unlock FAQs](https://uidai.gov.in/en/925-faqs/aadhaar-online-services/biometric-lock-unlock/11685-how-to-unlock-locked-biometrics.html), UIDAI. Checked 19 December 2026.
+4. [Aadhaar services on SMS](https://uidai.gov.in/my-aadhaar/avail-aadhaar-services/aadhaar-services-on-sms.html), UIDAI. Checked 19 December 2026.
+5. [Aadhaar usage: dos and don'ts](https://www.uidai.gov.in/images/Aadhaar_Usage-Dos_and_Donts.pdf), UIDAI. Checked 19 December 2026.
+6. [Press release on verifying Aadhaar with its QR code, 10 January 2023](https://www.uidai.gov.in//images/pressrelease/Press_Release_10.1.23.pdf), UIDAI. Checked 19 December 2026.
+7. [Letter to state governments on Rule 9A and DigiLocker documents](https://cdn.digilocker.gov.in/assets/img/circulars/Letter-to-All-State-Governments-UTs.pdf), DigiLocker, MeitY. Checked 19 December 2026.
+8. [Protect your files with Safe folder](https://support.google.com/files/answer/9935264?hl=en), Files by Google Help. Checked 19 December 2026.
+9. [Hide sensitive photos and videos in Locked Folder](https://support.google.com/photos/answer/10694388?hl=en), Google Photos Help. Checked 19 December 2026.
+10. [How to set up private space](https://www.android.com/articles/how-to-set-up-private-space/), Android. Checked 19 December 2026.
+11. [Rajya Sabha reply on the 1930 helpline and cybercrime.gov.in](https://www.mha.gov.in/MHA1/Par2017/pdfs/par2022-pdfs/RS06042022/3908.pdf), Ministry of Home Affairs. Checked 19 December 2026.
+
+---
+
+# Privacy Policy – Scannera Document Scanner for Android
+
+URL: https://scannera.in/privacy/
+
+> How Scannera, the offline document scanner for Android, handles your data: on-device processing, optional Google Drive backup, analytics, and your rights.
+
+## Privacy Policy
+
+**Application:** Scannera | **Effective Date:** August 9, 2026 | **Last Updated:** November 2, 2026
+
+**Privacy-First Architecture:** Scannera processes your documents locally on your Android device. We do not operate servers that collect, upload, store, or monitor your scanned files, recognised text, or QR code contents. The optional Scannera plugin for ChatGPT runs on a server, but keeps nothing you send it (see Section 11). The app does send anonymous usage analytics and crash reports through Google Firebase (see Section 5); these never contain your documents or their contents.
+
+### 1. Introduction & Overview
+
+Welcome to **Scannera** ("we," "our," or "us"). We respect your privacy and are committed to protecting it through full transparency regarding our data handling practices. Scannera is designed as a privacy-first mobile utility providing document scanning, optical character recognition (OCR), PDF editing, custom text watermarking, QR and barcode reading/generation, and optional personal cloud backup tools.
+
+This Privacy Policy describes how we handle information, Android OS runtime permissions, and data security when you install and use Scannera on Android devices.
+
+### 2. Local On-Device Processing Architecture
+
+Scannera is engineered with a strict **On-Device Data Architecture**:
+
+- **Zero Centralized Document Servers:** Core application functionality (including camera capturing, page edge detection, image filter enhancements, perspective correction, PDF rendering, watermark embedding, and QR code generation) runs entirely on your local device hardware.
+- **No Centralized Uploads:** Your scanned documents, captured images, exported PDFs, written annotations, digital signatures, and generated QR codes are never uploaded, transmitted, or monitored by us or any centralized server owned by Scannera.
+- **On-Device Recognition:** Text recognition (OCR) and QR/barcode decoding use Google ML Kit models bundled inside the app, so your pages and codes are recognised on the device and are not sent to Google for processing.
+
+### 3. Detailed Breakdown of Permissions & Functionalities
+
+To deliver its features, Scannera declares the Android permissions below. Each one is tied to a specific feature. Only Camera and Notifications are asked for at runtime; the others are granted at install.
+
+| Permission Name | Associated Feature | Technical Purpose & Data Handling |
+| --- | --- | --- |
+| android.permission.CAMERA | Document Scanner & QR/Barcode Reader | Used solely to capture physical paper documents and scan QR codes/barcodes in real time via live camera view. Camera feeds are processed temporarily in volatile memory on-device and are never recorded or transmitted externally. |
+| INTERNET / ACCESS_NETWORK_STATE | Pro Purchases, Optional Drive Backup, Analytics & Crash Reports, Notifications | Used to verify Lifetime Pro purchases through Google Play Billing, to run Google Drive backups you have turned on, to send anonymous usage analytics and crash reports (Section 5), and to receive app notifications. Network state is checked so backups can be limited to Wi-Fi. Scanning, OCR, editing and export never need a connection. |
+| POST_NOTIFICATIONS | Backup Progress & App Notifications | Shows Google Drive backup progress and results, and occasional notifications from Scannera. Optional: if you decline or turn notifications off, nothing is shown and the device is not subscribed to app notifications. |
+| FOREGROUND_SERVICE / FOREGROUND_SERVICE_DATA_SYNC / WAKE_LOCK / RECEIVE_BOOT_COMPLETED | Google Drive Backup | Lets a long backup finish without being stopped by the system, and lets queued backups resume after the device restarts. Only used when Drive backup is on. |
+| com.android.vending.BILLING | Pro Purchase | Required by Google Play Billing to sell and restore the one-time Pro upgrade. |
+| c2dm.permission.RECEIVE | App Notifications | Required by Firebase Cloud Messaging to deliver notifications to the app. |
+| ACCESS_ADSERVICES_AD_ID / ACCESS_ADSERVICES_ATTRIBUTION | Added by Firebase Analytics | Declared automatically by the Google Analytics for Firebase library. Scannera shows no ads and does not use advertising or ad attribution; the separate Google advertising ID permission is removed from the app. |
+
+**No storage permission.** Scannera does not request access to your photos or files. Importing uses Android's system file and photo pickers, which give the app access only to the items you choose. Saving uses Android's system save dialog or adds images to your gallery without a storage permission.
+
+### 4. Feature-Specific Data Disclosures
+
+#### A. Document Scanner & PDF Editor
+
+**Data Involved:** Camera feeds, scanned photos, cropped images, PDF annotations, text highlights, and digital signatures.
+
+**Handling:** All image processing, crop calculations, annotation rendering, and watermark embedding are executed locally via native device code. You maintain 100% ownership and control over where exported files are saved or shared.
+
+#### B. QR & Barcode Suite (Scanner & Generator)
+
+**Data Involved:** The contents of QR codes and barcodes you scan (whatever the code's creator encoded, such as a link, text, Wi-Fi details or a contact card), and the links or plain text you enter to generate your own QR codes.
+
+**Handling:** QR/Barcode decoding happens instantaneously on-device. When creating custom QR codes, input details are formatted into a matrix image purely inside your app instance. We do not index, track, or save your generated QR contents.
+
+**Scan history:** The contents of your 50 most recent scanned codes are kept in a history on your device so you can reopen them. This history never leaves your device, and you can delete individual entries or clear it from the scanner screen. Analytics records only the general type of a scanned code (for example "link" or "text"), never its contents.
+
+#### C. Optional Google Drive Backup & Cloud Integration
+
+**Data Involved:** Scanned PDF documents, local folder backup files, and Google user authentication tokens.
+
+**Handling:**
+
+- Cloud backup is optional and off by default. Once you sign in and turn it on, you can back up manually and limit backups to Wi-Fi; Pro users can also turn on automatic backup after each change.
+- If enabled, Scannera uses official Google Sign-In SDKs to authenticate directly with Google.
+- Scannera requests only the drive.file scope, which gives it access to the files it creates in your Drive and nothing else.
+- Files are synced directly between your Android device and your personal Google Drive storage account.
+- Scannera developers do not receive, store, or have access to your Google account credentials, personal Drive folders, or backed-up files.
+- Use of information received from Google APIs strictly complies with the Google API Services User Data Policy, including its Limited Use requirements.
+
+#### D. In-App Purchases & Billing Information
+
+**Data Involved:** Order IDs, purchase status, and entitlement tokens for the Lifetime Pro License.
+
+**Handling:** Financial transactions are processed entirely by Google Play Billing services. Scannera does not collect, store, or process payment cards, banking credentials, billing addresses, or legal names. Google Play returns a secure cryptographic token to unlock Pro features.
+
+### 5. Analytics, Crash Reports & Notifications
+
+Scannera uses Google Firebase to understand how the app is used and to fix crashes. These services run automatically whenever your device is online.
+
+- **Usage analytics (Google Analytics for Firebase):** Which screens are opened and for how long, which features are used, whether operations such as a scan, OCR, export or backup succeeded and how long they took, counts (for example the number of pages), and whether you have Pro. Firebase also collects standard technical information: device model, Android version, app version, approximate country (derived by Google from your IP address), and a random app-instance identifier.
+- **Crash reports (Firebase Crashlytics):** When the app crashes, technical details such as the error and stack trace, device model, Android version and app version.
+- **Notifications (Firebase Cloud Messaging):** If notifications are allowed, the device is subscribed to Scannera's notification topic, using an identifier issued by Firebase.
+
+**What is never sent:** document or page images, recognised text, document, folder or file names, annotations, signatures, QR or barcode contents, or any value taken from your documents. We do not collect your name, email address, phone number or precise location, and analytics is not linked to your Google account.
+
+This data is processed by Google on our behalf; see [Firebase privacy information](https://firebase.google.com/support/privacy) and the [Google Privacy Policy](https://policies.google.com/privacy). Scannera does not currently offer an in-app switch to turn analytics or crash reporting off. Uninstalling the app stops all collection, and reinstalling it starts with a new app-instance identifier.
+
+### 6. Data Sharing & Third-Party Services
+
+We do not sell, rent, trade, or monetize your personal data or document content, and Scannera contains no advertising. We use these Google services:
+
+- **Google Play Billing:** For handling securely verified in-app purchases.
+- **Google Drive API and Google Sign-In:** For cloud backups to your own Drive, only if you turn them on.
+- **Google Firebase (Analytics, Crashlytics, Cloud Messaging):** For anonymous usage analytics, crash reports and notifications, as described in Section 5.
+- **Google ML Kit:** On-device text and barcode recognition. Its models run inside the app; your images are not sent for recognition.
+- **Google Cloud:** Hosts the optional Scannera plugin for ChatGPT, as described in Section 11.
+
+### 7. Data Retention & Deletion Policy
+
+- **Local Data:** Your scans and saved files remain on your device until you manually delete them inside the app or uninstall the application.
+- **Cloud Backups:** Files backed up to your personal Google Drive account remain in your drive until you manage or delete them through your Google Account.
+- **Data Clearance:** Uninstalling Scannera immediately removes all local app-cached files, app state settings, scan history and temporary scan memory from your device. Android's own device backup is turned off for Scannera, so this local data is not copied to your Google account by the system.
+- **Analytics & Crash Data:** Kept by Google Firebase under the retention settings of our Firebase project, and not linked to your name, email or Google account.
+
+### 8. Children’s Privacy Protection
+
+Scannera is a general utility app and does not target, knowingly collect, or solicit personal information from children under the age of 13 (or under 16 in certain EU jurisdictions) in compliance with COPPA and GDPR requirements.
+
+### 9. Security Safeguards
+
+We prioritize user data safety:
+
+- Data processed locally benefits from native Android Application Sandbox security.
+- All network communications for in-app purchases, Google Drive syncs, analytics, crash reports and notifications are encrypted in transit using industry-standard HTTPS/TLS protocols.
+- Optional App Lock requires your device screen lock (PIN, pattern, password or biometrics) before Scannera opens.
+
+### 10. User Rights (GDPR, CCPA, Regional Laws)
+
+Depending on your region, you have rights regarding your data:
+
+- **Right to Access & Control:** Because your files reside on your device, you can access, export, modify, or delete your content at any time directly through the app interface.
+- **Right to Revoke Permissions:** You can revoke Camera or Notification permissions at any time via your Android OS settings (Settings -> Apps -> Scannera -> Permissions). You can sign out of Google Drive backup in the app, and remove Scannera's Drive access from your Google Account's security settings.
+
+### 11. Scannera in ChatGPT
+
+Scannera offers an optional plugin for ChatGPT that creates QR codes and answers questions about the Scannera app. It is separate from the Android app: it cannot access your device, your documents, or anything stored in the Scannera app.
+
+- **What it processes:** only the content you ask it to turn into a QR code: a web address, a piece of text, contact details (name, organization, job title, phone number, email address and website, which may be about you or another person), or the name of an open Wi-Fi network. Questions about the Scannera app use fixed topics and contain no personal data.
+- **Wi-Fi passwords:** the plugin does not request, accept or process Wi-Fi passwords. It only creates QR codes for open networks and refuses secured ones.
+- **How it is used:** that content is held in server memory only long enough to create the QR code, which is returned to your ChatGPT conversation. It is then discarded. It is never stored, logged, or used for any other purpose.
+- **Information ChatGPT sends:** with each request, ChatGPT may include anonymized identifiers, your language and an approximate location. The plugin does not use, log or store them.
+- **Hosting logs:** the plugin runs on Google Cloud. Like any web service, the hosting platform records technical request logs: IP address, date and time, requested path, response status, response time and browser or client type. These logs never contain the content of your QR codes. They are used only for security, abuse prevention and reliability, and are deleted automatically after 30 days. The plugin's own logs record only which tool ran, whether it succeeded, and how long it took.
+- **Recipients:** Google Cloud processes this data as our hosting provider. We do not sell or share it, and the plugin shows no advertising.
+- **Your ChatGPT conversation:** what you type in ChatGPT, and the QR codes returned to it, are handled by OpenAI under [OpenAI's privacy policy](https://openai.com/policies/privacy-policy/). We do not control that data.
+- **Your controls:** because the plugin keeps none of your QR content, there is nothing for us to access or delete. You can disconnect the plugin in ChatGPT at any time. For questions about hosting logs, contact us at the address below.
+
+### 12. Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time to reflect app updates, technical changes, or Play Store policy mandates. Any updates will be posted on this page with a revised "Last Updated" date at the top.
+
+### 13. Contact Information
+
+If you have questions, feedback, or inquiries regarding this Privacy Policy or app privacy practices, please contact us at:
+
+**Developer Support Email:** scannera.support@gmail.com
+
+**Developer:** Crafting Apps · craftingapps.dev@gmail.com
+
+Back to Scannera · [Features](https://scannera.in/#how) · [Pricing](https://scannera.in/#pricing) · [Blog](https://scannera.in/blog/) · [Scannera on Google Play](https://play.google.com/store/apps/details?id=com.craftingapps.scannera) · [Scannera on YouTube](https://www.youtube.com/@ScanneraApp)
+
+---
+
+# About Scannera and Crafting Apps
+
+URL: https://scannera.in/about/
+
+> Scannera is a private, offline document scanner for Android made by Crafting Apps in India. Launched in August 2026, founded by Sravani.
+
+## About Scannera
+
+Scannera is a private, offline document scanner and PDF maker for Android. It is made by Crafting Apps, an app developer based in India, founded by Sravani. Scannera launched on Google Play in late August 2026.
+
+**Crafting Apps** – Developer, based in India
+
+**Sravani** – Founder
+
+**Aug 2026** – Launched on Google Play
+
+**Android 8.0+** – Supported versions
+
+Why Scannera
+
+### Your documents stay on your phone
+
+The documents you least want to lose are the ones you least want to upload: passports, tax forms, medical records, contracts. Many scanner apps send them to a server and ask you to make an account first. Scannera was built to do neither.
+
+- **On the device.** Scanning, editing, filters, text recognition and PDF export all run on your phone, and work in airplane mode.
+- **No account.** No sign-up, no email, no profile. A Google sign-in is only needed if you turn on Drive backup.
+- **Your own backup.** Google Drive backup is optional and off by default, and it writes to your own Drive, not to a Scannera server.
+- **Plain about data.** Anonymous crash reports and usage analytics are sent; your documents never are. The [privacy policy](https://scannera.in/privacy/) has the details.
+- **Pay once, or not at all.** Scannera is free to use. Scannera Pro is a one-time US$9.99 purchase through Google Play, with no subscription.
+
+Contact
+
+### Get in touch
+
+For help with the app, a bug report or a question about your data, email scannera.support@gmail.com.
+
+- [Scannera on Google Play](https://play.google.com/store/apps/details?id=com.craftingapps.scannera)
+- [Scannera on YouTube](https://www.youtube.com/@ScanneraApp): short videos showing the app at work
+- [Scannera on Instagram](https://www.instagram.com/scanneraapp/)
+- [Crafting Apps on Quora](https://www.quora.com/profile/Crafting-Apps)
+
+---
+
+# Scannera vs CamScanner: Privacy, Price and Features Compared
+
+URL: https://scannera.in/compare/scannera-vs-camscanner/
+
+> Scannera vs CamScanner on Android: where your scans go, ads and watermarks, OCR, price and when CamScanner is the better pick.
+
+## Scannera vs CamScanner
+
+The short answer: **CamScanner** is a mature, cross-platform scanner with cloud sync and OCR in 41 languages, but its free version shows ads and adds a watermark, and Premium is a subscription. **Scannera** is Android only and keeps your scans on your phone, with on-device OCR, no ads, no account and a one-time US$9.99 Pro upgrade.
+
+Scannera is our app. The CamScanner column summarises what its maker publishes, with sources at the end.
+
+Side by side
+
+### Scannera and CamScanner compared
+
+|  | Scannera | CamScanner |
+| --- | --- | --- |
+| Platforms | Android 8.0 and later | Mobile apps and the web |
+| Account | None, ever. A Google sign-in only if you turn on Drive backup | Needed to sync between devices |
+| Where scans are stored | On your phone; optional backup to your own Google Drive, off by default | On your devices, and on CamScanner's servers when you sync |
+| Text recognition (OCR) | On the device, offline: Latin scripts plus Hindi, Marathi, Chinese, Japanese and Korean | OCR in 41 languages; the free app includes limited OCR |
+| Ads | None | The App Store listing says it contains advertising |
+| Free exports | Small Scannera mark, removed by Pro | Watermark, removed by upgrading |
+| Paid plan | Pro: US$9.99 once, no subscription | Premium subscription: US$59.99 a year or US$9.99 a month in the US App Store |
+| Free version | Free: scanning, OCR, QR scanning, basic drawing and App Lock; up to 3 saved documents and 3 code scans; small mark on exports | Scanning with ads, a watermark and limited OCR |
+
+Based on each app's own pages and listings, checked 22 December 2026. Prices vary by country; the price in your store is the one that counts.
+
+Being fair about it
+
+### When CamScanner is the better choice
+
+**You scan on more than an Android phone.** CamScanner runs on mobile and the web and keeps documents in sync across them. Scannera is Android only.
+
+**You need OCR in more languages.** CamScanner lists 41 OCR languages. Scannera's on-device model covers Latin scripts plus Hindi, Marathi, Chinese, Japanese and Korean.
+
+**You want your files in the cloud automatically.** Sync is central to CamScanner. Scannera's backup is optional, off by default, and goes to your own Drive.
+
+Switching
+
+### Moving your scans from CamScanner to Scannera
+
+1. In CamScanner, export the documents you want to keep as PDFs to your phone's storage.
+2. If you used CamScanner's cloud sync, check that everything has downloaded to the phone first.
+3. Install [Scannera](https://play.google.com/store/apps/details?id=com.craftingapps.scannera) and import the PDFs into a folder. The free version keeps up to 3 documents; Pro has no limit.
+4. Once you have checked your files, uninstall CamScanner and, if you had an account, delete it from the app's settings.
+
+FAQ
+
+### Scannera vs CamScanner, answered
+
+### Is Scannera better than CamScanner?
+
+It depends on what you need. Scannera keeps scans on your phone, has no ads or account, and costs US$9.99 once for Pro. CamScanner works across mobile and the web, syncs to its cloud and reads more OCR languages, but its free version has ads and a watermark and Premium is a subscription.
+
+### Does CamScanner upload my documents?
+
+When you sync, yes. CamScanner's privacy policy says that when you sync your devices, your data is replicated on its servers, which may be in several countries. Scannera does its processing on your phone and uploads nothing unless you turn on backup to your own Google Drive.
+
+### Is CamScanner banned in India?
+
+CamScanner was one of 59 apps the Government of India blocked on 29 June 2020 under Section 69A of the IT Act. Rest of World reported in 2024 that it was still banned. Check its current status before relying on it.
+
+### Does Scannera add a watermark?
+
+The free version adds a small Scannera mark to exported PDFs. Scannera Pro, a one-time US$9.99 purchase, removes it and lets you add your own watermarks.
+
+### Can I move my CamScanner files to Scannera?
+
+Yes. Export them from CamScanner as PDFs, then import them into Scannera. The free version keeps up to 3 documents, with unlimited pages in each.
+
+See also: [Scannera vs Adobe Scan](https://scannera.in/compare/scannera-vs-adobe-scan/), the [full comparison](https://scannera.in/compare/) with Genius Scan and the OneDrive scanner, and [Are document scanner apps safe?](https://scannera.in/blog/do-scanner-apps-upload-documents/)
+
+### Sources
+
+1. [CamScanner home page (platforms, OCR languages, free OCR)](https://www.camscanner.com/), CamScanner. Checked 22 December 2026.
+2. [CamScanner privacy policy (sync and data storage)](https://open.camscanner.com/cs/web/privacy?language=en-us), INTSIG. Checked 22 December 2026.
+3. [CamScanner on the US App Store (advertising, in-app purchase prices)](https://apps.apple.com/us/app/camscanner-free-pdf-document/id388627783), Apple App Store. Checked 22 December 2026.
+4. [CamScanner App Store listing and developer responses about the watermark](https://apps.apple.com/bh/app/id388627783?l=en-gb), Apple App Store. Checked 22 December 2026.
+5. [India banned CamScanner, but government agencies never stopped using it](https://restofworld.org/2024/india-banned-camscanner-government-agencies/), Rest of World, 2024. Checked 22 December 2026.
+
+---
+
+# Scannera vs Adobe Scan: Offline, Private or Cloud?
+
+URL: https://scannera.in/compare/scannera-vs-adobe-scan/
+
+> Scannera vs Adobe Scan on Android: sign-in, cloud storage, offline OCR, price and when Adobe Scan is the better choice.
+
+## Scannera vs Adobe Scan
+
+The short answer: **Adobe Scan** is a free scanner built around Adobe's cloud: you sign in, scans are saved to Adobe cloud storage, and its text recognition needs a network connection. It suits people who already use Acrobat. **Scannera** keeps scans on your phone, reads text offline and needs no account, with a one-time US$9.99 Pro upgrade.
+
+Scannera is our app. The Adobe Scan column summarises what its maker publishes, with sources at the end.
+
+Side by side
+
+### Scannera and Adobe Scan compared
+
+|  | Scannera | Adobe Scan |
+| --- | --- | --- |
+| Platforms | Android 8.0 and later | Android 7.0 and later, and iPhone |
+| Sign-in | None. A Google sign-in only if you turn on Drive backup | Adobe ID, Google, Facebook or Apple sign-in, needed for online features and subscriptions |
+| Where scans are stored | On your phone; optional backup to your own Google Drive, off by default | Adobe cloud storage, with an option to save a copy to the device |
+| Text recognition (OCR) | On the device, works offline | Needs a network connection and Adobe cloud storage |
+| Paid plan | Pro: US$9.99 once, no subscription | Adobe Scan Premium, a monthly or yearly subscription; the yearly plan has a 7-day trial |
+| What paying adds | Unlimited documents and code scans, no export mark, signatures, form filling, custom watermarks, QR generator, automatic Drive backup | Combine files, export to other formats, password protection, compression, a higher OCR limit and more cloud storage |
+| Free version | Free: scanning, OCR, QR scanning, basic drawing and App Lock; up to 3 saved documents and 3 code scans; small mark on exports | Free scanning to PDF with text recognition and 5 GB of Adobe cloud storage |
+
+Based on each app's own pages and listings, checked 22 December 2026. Prices vary by country; the price in your store is the one that counts.
+
+Being fair about it
+
+### When Adobe Scan is the better choice
+
+**You already use Acrobat.** Adobe Scan puts scans straight into Adobe cloud storage, where Acrobat on your computer can open them.
+
+**You use an iPhone as well.** Adobe Scan runs on iPhone and Android. Scannera is Android only.
+
+**You want your scans in the cloud by default.** That is how Adobe Scan works. Scannera's backup is optional, off by default, and goes to your own Drive.
+
+Switching
+
+### Moving your scans from Adobe Scan to Scannera
+
+1. In Adobe Scan, save a copy of each document you want to keep to your device, or download it from Adobe cloud storage.
+2. Install [Scannera](https://play.google.com/store/apps/details?id=com.craftingapps.scannera) and import the PDFs into a folder. The free version keeps up to 3 documents; Pro has no limit.
+3. Your originals stay in Adobe cloud storage until you delete them there.
+
+FAQ
+
+### Scannera vs Adobe Scan, answered
+
+### Is Scannera better than Adobe Scan?
+
+For private, offline scanning, yes: Scannera needs no sign-in, reads text on the phone and keeps scans there. Adobe Scan is the better fit if you use Acrobat or an iPhone and want scans in Adobe's cloud.
+
+### Does Adobe Scan work offline?
+
+You can capture pages offline, but Adobe says text recognition needs a network connection and a connection to Adobe cloud storage. Scannera's text recognition runs on the phone and works in airplane mode.
+
+### Does Adobe Scan need an account?
+
+Adobe says you need to sign in, with an Adobe ID or a Google, Facebook or Apple account, to use subscription features and features that rely on its online services. Scannera has no account at all.
+
+### Where does Adobe Scan save my scans?
+
+In Adobe cloud storage, according to Adobe's help pages, and you can save a copy to your device. Scannera saves scans in the app on your phone, with optional backup to your own Google Drive.
+
+### How much does Adobe Scan Premium cost?
+
+It is a monthly or yearly subscription, and the price depends on your country; the app shows it before you buy. Scannera Pro is a one-time US$9.99 purchase, with your local price shown in the app.
+
+See also: [Scannera vs CamScanner](https://scannera.in/compare/scannera-vs-camscanner/), the [full comparison](https://scannera.in/compare/) with Genius Scan and the OneDrive scanner, and [Are document scanner apps safe?](https://scannera.in/blog/do-scanner-apps-upload-documents/)
+
+### Sources
+
+1. [Top questions: Adobe Scan for Android (sign-in, cloud storage)](https://www.adobe.com/devnet-docs/adobescan/android/en/), Adobe. Checked 22 December 2026.
+2. [Troubleshooting: Adobe Scan for Android (OCR requirements, Android version)](https://www.adobe.com/devnet-docs/adobescan/android/en/troubleshooting.html), Adobe. Checked 22 December 2026.
+3. [Upload and export scans: Adobe Scan for Android](https://www.adobe.com/devnet-docs/adobescan/android/en/export.html), Adobe. Checked 22 December 2026.
+4. [Manage subscriptions: Adobe Scan (Premium features, OCR limit, storage)](https://www.adobe.com/devnet-docs/adobescan/ios/en/managingsubscriptions.html), Adobe. Checked 22 December 2026.
