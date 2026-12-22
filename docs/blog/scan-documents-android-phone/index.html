@@ -75,7 +75,10 @@
     </header>
 
     <figure class="wrap post-banner">
-      <img src="/assets/blog/scan-documents-android-phone.jpg" alt="Paper in. PDF out. How to scan documents on an Android phone, free, with no scanner and no computer." width="1200" height="630" fetchpriority="high" decoding="async">
+      <picture>
+        <source type="image/webp" srcset="/assets/blog/scan-documents-android-phone-640.webp 640w, /assets/blog/scan-documents-android-phone-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 760px">
+        <img src="/assets/blog/scan-documents-android-phone.jpg" alt="Paper in. PDF out. How to scan documents on an Android phone, free, with no scanner and no computer." width="1200" height="630" fetchpriority="high" decoding="async">
+      </picture>
     </figure>
 
     <div class="post">
@@ -202,6 +205,7 @@
         <li><a href="/blog/microsoft-lens-alternative-android/">Microsoft Lens alternatives for Android<span>Lens has been retired. What to use instead.</span></a></li>
         <li><a href="/pdf-scanner-android/">PDF scanner for Android<span>Batch scanning, editing, signing and watermarks in one app.</span></a></li>
         <li><a href="/private-document-scanner/">Private document scanner<span>What stays on your phone, and what doesn't.</span></a></li>
+              <li><a href="/blog/keep-aadhaar-pan-passport-safe-phone/">How to Keep Your Aadhaar, PAN and Passport Copies Safe on Your Phone<span>DigiLocker, masked Aadhaar, a biometric lock and a locked folder: free steps that keep your ID copies under your control.</span></a></li>
       </ul>
 
       <p class="author-note"><strong>About the author.</strong> The Scannera Team builds <a href="/">Scannera</a>, a privacy-first document scanner for Android that scans, reads and signs documents on your phone, with no account and no uploads. Questions or corrections: <a href="mailto:scannera.support@gmail.com">scannera.support@gmail.com</a>.</p>
@@ -269,6 +273,7 @@
       },
       "publisher": {
         "@type": "Organization",
+        "@id": "https://scannera.in/#org",
         "name": "Crafting Apps",
         "logo": {
           "@type": "ImageObject",
