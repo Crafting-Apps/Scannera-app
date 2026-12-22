@@ -688,12 +688,12 @@
  "Not in normal use. Scanning, editing, OCR and PDF generation all happen on your device. The exception is Google Drive backup, which is off by default; when you enable it, your PDFs are copied to your own Google account and nowhere else, and Scannera can only see the files it creates there. Anonymous crash reports and usage analytics are sent, never your documents. See the privacy policy for the detail.": "正常使用时不会。扫描、编辑、OCR 和 PDF 生成全部在你的设备上完成。例外是默认关闭的 Google 云端硬盘备份；开启后，你的 PDF 只会复制到你自己的 Google 账号，Scannera 也只能看到它在那里创建的文件。我们会发送匿名崩溃报告和使用分析数据，但绝不会发送你的文档。详情请见隐私政策。",
  "Scannera: Private Document Scanner, PDF &amp; OCR for Android": "Scannera – PDF 扫描、OCR 与二维码扫描",
  "Up to 3 saved documents, with unlimited pages in each": "最多保存 3 个文档，每个文档页数不限",
- "Limits on code scans": "扫码次数有限制",
  "Unlimited documents and code scans": "文档数和扫码次数不限",
  "Scan, crop, enhance, on-device OCR, QR scanning, basic drawing and App Lock, with up to 3 saved documents and a small export watermark": "扫描、裁剪、增强、设备端 OCR、二维码扫描、基础绘图和应用锁，最多保存 3 个文档，导出带小水印",
  "What does the free version include?": "免费版包含哪些功能？",
- "Scanning, cropping and enhancement, on-device OCR, QR and barcode scanning, basic drawing and App Lock. You can keep up to 3 saved documents, with unlimited pages in each, and exported PDFs carry a small Scannera watermark. Pro removes the watermark and the document limit.": "扫描、裁剪和增强、设备端 OCR、二维码和条形码扫描、基础绘图以及应用锁。最多可保存 3 个文档，每个文档页数不限；导出的 PDF 带有一个小的 Scannera 水印。Pro 版去除水印和文档数量限制。",
  "About": "关于我们",
  "Instagram": "Instagram",
- "Capture page after page in one session, review them together at the end, and export the lot as a single PDF. There is no page limit on either plan.": "在一次拍摄中连续拍下一页又一页，最后统一检查，再全部导出为一个 PDF。免费版和 Pro 版都不限页数。"
+ "Capture page after page in one session, review them together at the end, and export the lot as a single PDF. There is no page limit on either plan.": "在一次拍摄中连续拍下一页又一页，最后统一检查，再全部导出为一个 PDF。免费版和 Pro 版都不限页数。",
+ "Up to 3 code scans": "最多扫码 3 次",
+ "Scanning, cropping and enhancement, on-device OCR, QR and barcode scanning, basic drawing and App Lock. You can keep up to 3 saved documents, with unlimited pages in each, and make up to 3 code scans. Exported PDFs carry a small Scannera watermark. Pro removes the watermark and these limits.": "扫描、裁剪和增强、设备端 OCR、二维码和条形码扫描、基础绘图以及应用锁。最多可保存 3 个文档，每个文档页数不限，最多扫码 3 次。导出的 PDF 带有一个小的 Scannera 水印。Pro 版去除水印和这些限制。"
 }

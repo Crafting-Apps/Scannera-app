@@ -242,3 +242,21 @@
   var header = document.querySelector('.nav');
   header.parentNode.insertBefore(bar, header.nextSibling);
 })();
+
+// Home page video: swap the thumbnail link for a youtube-nocookie player on click.
+(function () {
+  var links = document.querySelectorAll('a[data-yt]');
+  for (var i = 0; i < links.length; i++) {
+    links[i].addEventListener('click', function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+      e.preventDefault();
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + this.getAttribute('data-yt') + '?autoplay=1&rel=0';
+      f.title = this.getAttribute('aria-label').replace(' (opens YouTube)', '').replace('Play the video: ', '');
+      f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share';
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      f.allowFullscreen = true;
+      this.replaceWith(f);
+    });
+  }
+})();

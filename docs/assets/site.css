@@ -719,3 +719,11 @@ html:is(:lang(ja),:lang(ko),:lang(zh-Hans)) em{font-style:normal}
 html:lang(ja),html:lang(zh-Hans){line-break:strict}
 html:lang(ja) :is(h1,h2,h3){word-break:auto-phrase}
 html:lang(ko){word-break:keep-all}
+
+/* Home page video: a thumbnail link until clicked, then a youtube-nocookie player. */
+.video .yt{position:relative;display:block;max-width:880px;margin:0 auto;aspect-ratio:16/9;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--border);background:#0A1022}
+.video .yt img,.video .yt iframe{display:block;width:100%;height:100%;object-fit:cover;border:0}
+.video .play{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:#C2410C;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.35);transition:transform .15s}
+.video .play svg{width:32px;height:32px;fill:#fff;margin-left:4px}
+.video .yt:hover .play,.video .yt:focus-visible .play{transform:scale(1.08)}
+.video .yt-note{text-align:center;margin-top:14px;font-size:14px;color:var(--hint)}

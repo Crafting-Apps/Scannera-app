@@ -11,6 +11,8 @@ Get the app: https://play.google.com/store/apps/details?id=com.craftingapps.scan
 - Support: scannera.support@gmail.com
 - YouTube: https://www.youtube.com/@ScanneraApp
 - Instagram: https://www.instagram.com/scanneraapp/
+- Quora: https://www.quora.com/profile/Crafting-Apps
+- Video introduction: https://www.youtube.com/watch?v=6HLZXnPo1FQ
 
 ## Pages
 
@@ -50,7 +52,7 @@ Get the app: https://play.google.com/store/apps/details?id=com.craftingapps.scan
 
 ## Pricing
 
-- Free: scan, crop and enhance; on-device OCR and text extraction; QR and barcode scanning; basic drawing; App Lock. Up to 3 saved documents, with unlimited pages in each, and a limit on code scans. Exported PDFs carry a small Scannera watermark
+- Free: scan, crop and enhance; on-device OCR and text extraction; QR and barcode scanning; basic drawing; App Lock. Up to 3 saved documents, with unlimited pages in each, and up to 3 code scans. Exported PDFs carry a small Scannera watermark
 - Scannera Pro: US$9.99 one-time through Google Play, with lifetime access (the local price is shown in the app). Adds unlimited documents and code scans; watermark-free export and custom watermarks; signatures, highlights, notes and form filling; the QR code generator; automatic Google Drive backup. Restorable on any device signed in to the same Google Play account
 
 ## Other languages

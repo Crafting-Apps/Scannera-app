@@ -688,12 +688,12 @@
  "Not in normal use. Scanning, editing, OCR and PDF generation all happen on your device. The exception is Google Drive backup, which is off by default; when you enable it, your PDFs are copied to your own Google account and nowhere else, and Scannera can only see the files it creates there. Anonymous crash reports and usage analytics are sent, never your documents. See the privacy policy for the detail.": "通常の使い方ではされません。スキャン、編集、OCR、PDFの生成はすべて端末上で行われます。例外は初期設定でオフの Google ドライブ バックアップで、有効にすると、PDFはご自身の Google アカウントにのみコピーされ、Scannera が見られるのはそこで自分が作成したファイルだけです。匿名のクラッシュレポートと利用状況の分析データは送信されますが、書類が送られることはありません。詳しくはプライバシーポリシーをご覧ください。",
  "Scannera: Private Document Scanner, PDF &amp; OCR for Android": "Scannera – PDFスキャナー・OCR・QRスキャナー",
  "Up to 3 saved documents, with unlimited pages in each": "保存できる書類は3件まで（各書類のページ数は無制限）",
- "Limits on code scans": "コードの読み取り回数に上限あり",
  "Unlimited documents and code scans": "書類数とコードの読み取り回数が無制限",
  "Scan, crop, enhance, on-device OCR, QR scanning, basic drawing and App Lock, with up to 3 saved documents and a small export watermark": "スキャン、トリミング、画質補正、端末上のOCR、QRコードの読み取り、基本的な手書き、アプリロック。保存できる書類は3件まで、書き出し時の小さな透かしあり",
  "What does the free version include?": "無料版では何ができますか？",
- "Scanning, cropping and enhancement, on-device OCR, QR and barcode scanning, basic drawing and App Lock. You can keep up to 3 saved documents, with unlimited pages in each, and exported PDFs carry a small Scannera watermark. Pro removes the watermark and the document limit.": "スキャン、トリミング、画質補正、端末上のOCR、QRコード・バーコードの読み取り、基本的な手書き、アプリロックが使えます。保存できる書類は3件までで、各書類のページ数は無制限です。書き出したPDFには小さな Scannera の透かしが入ります。Pro では透かしと書類数の上限がなくなります。",
  "About": "運営者情報",
  "Instagram": "Instagram",
- "Capture page after page in one session, review them together at the end, and export the lot as a single PDF. There is no page limit on either plan.": "1回のセッションで次々とページを撮影し、最後にまとめて確認して、1つのPDFとして書き出せます。ページ数の上限は無料版にも Pro にもありません。"
+ "Capture page after page in one session, review them together at the end, and export the lot as a single PDF. There is no page limit on either plan.": "1回のセッションで次々とページを撮影し、最後にまとめて確認して、1つのPDFとして書き出せます。ページ数の上限は無料版にも Pro にもありません。",
+ "Up to 3 code scans": "コードの読み取りは3回まで",
+ "Scanning, cropping and enhancement, on-device OCR, QR and barcode scanning, basic drawing and App Lock. You can keep up to 3 saved documents, with unlimited pages in each, and make up to 3 code scans. Exported PDFs carry a small Scannera watermark. Pro removes the watermark and these limits.": "スキャン、トリミング、画質補正、端末上のOCR、QRコード・バーコードの読み取り、基本的な手書き、アプリロックが使えます。保存できる書類は3件までで、各書類のページ数は無制限です。コードの読み取りは3回までです。書き出したPDFには小さな Scannera の透かしが入ります。Pro ではこれらの上限と透かしがなくなります。"
 }
