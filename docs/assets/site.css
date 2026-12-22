@@ -727,3 +727,11 @@ html:lang(ko){word-break:keep-all}
 .video .play svg{width:32px;height:32px;fill:#fff;margin-left:4px}
 .video .yt:hover .play,.video .yt:focus-visible .play{transform:scale(1.08)}
 .video .yt-note{text-align:center;margin-top:14px;font-size:14px;color:var(--hint)}
+
+/* Two-app comparison tables fit a phone screen without sideways scrolling. */
+table.compare.duo{min-width:0}
+@media (max-width:600px){
+  table.compare.duo{font-size:14px}
+  table.compare.duo th,table.compare.duo td{padding:12px 10px}
+  table.compare.duo tbody th{width:24%}
+}
