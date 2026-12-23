@@ -35,6 +35,7 @@ Get the app: https://play.google.com/store/apps/details?id=com.craftingapps.scan
   - [CamScanner alternatives for Android without ads](https://scannera.in/blog/camscanner-alternatives-android/): free, ad-free options (Files by Google, Google Drive, Genius Scan, Adobe Scan, FairScan, MakeACopy, Scannera), where each saves scans, and how to switch without losing documents
   - [How to keep Aadhaar, PAN and passport copies safe on your phone](https://scannera.in/blog/keep-aadhaar-pan-passport-safe-phone/): DigiLocker, masked Aadhaar, a biometric lock, locked folders and watermarked copies
 - [About](https://scannera.in/about/): who makes Scannera, where the company is based, and how to get in touch
+  - [How to scan and organise receipts on your Android phone](https://scannera.in/blog/scan-organise-receipts-android/): free ways to scan receipts on Android (Google Drive, Files by Google, Scannera), why thermal receipts fade, a simple folder system and file naming, and keeping the originals
 - [Privacy policy](https://scannera.in/privacy/)
 
 ## Features

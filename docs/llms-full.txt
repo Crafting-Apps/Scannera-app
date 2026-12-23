@@ -2,7 +2,7 @@
 
 > The text of every English page on scannera.in, generated from the site. For a short index with one line per page, see https://scannera.in/llms.txt
 
-Pages: 20. The home page and the five main pages are also published in Japanese, Korean, Simplified Chinese, Spanish, Italian, German and French; this file has the English versions only.
+Pages: 21. The home page and the five main pages are also published in Japanese, Korean, Simplified Chinese, Spanish, Italian, German and French; this file has the English versions only.
 
 # Scannera: Private Document Scanner, PDF & OCR for Android
 
@@ -1105,15 +1105,16 @@ The Scannera Blog
 
 Plain-English guides to scanning documents, making PDFs and keeping your papers private on an Android phone.
 
-1. [Privacy How to Keep Your Aadhaar, PAN and Passport Copies Safe on Your Phone DigiLocker, masked Aadhaar, a biometric lock and a locked folder: free steps that keep your ID copies under your control. 20 December 20267 min read Read the guide →](https://scannera.in/blog/keep-aadhaar-pan-passport-safe-phone/)
-2. [Guide The Best CamScanner Alternatives for Android, Without Ads Free scanner apps with no ads, where each one saves your scans, and the honest trade-offs: Files by Google, Google Drive, Genius Scan, FairScan and Scannera. 13 December 20267 min read Read the guide →](https://scannera.in/blog/camscanner-alternatives-android/)
-3. [How-to How to Sign a PDF on Your Android Phone, and When You Need a DSC Sign a PDF on your phone for free with Acrobat Reader, Google Drive or Scannera, and when you need a DSC or Aadhaar eSign instead. 13 December 20267 min read Read the guide →](https://scannera.in/blog/sign-pdf-android/)
-4. [How-to How to Copy Text from a Photo on Android (Including Hindi and Marathi) Google Lens, Samsung Gallery, Google Keep and an offline way to copy text from any photo, including Hindi and Marathi. 10 December 20266 min read Read the guide →](https://scannera.in/blog/copy-text-from-photo-android/)
-5. [How-to How to Convert Photos to PDF on Android, With or Without an App Print to PDF with no app, Samsung Gallery, or several photos into one PDF, plus how to send it on WhatsApp. 6 December 20266 min read Read the guide →](https://scannera.in/blog/convert-photos-to-pdf-android/)
-6. [How-to How to Scan Multiple Pages into One PDF on Android Four free ways to turn a stack of pages into a single PDF with your phone, and how to keep it small enough to email. 3 December 20267 min read Read the guide →](https://scannera.in/blog/scan-multiple-pages-one-pdf/)
-7. [Privacy Are Document Scanner Apps Safe? What Happens to Your Scans Where scanner apps process and store your pages, what went wrong with CamScanner, and a five-minute check for any app. 29 November 20268 min read Read the guide →](https://scannera.in/blog/do-scanner-apps-upload-documents/)
-8. [Comparison Microsoft Lens Has Been Retired: The Best Alternatives for Android Lens stopped scanning in March 2026. How to rescue your old scans, and the free Android scanners that replace it best. 26 November 20267 min read Read the guide →](https://scannera.in/blog/microsoft-lens-alternative-android/)
-9. [How-to How to Scan Documents on an Android Phone and Save Them as PDF Four free ways to turn paper into a PDF with your phone, three of them already installed, plus tips for a clean, readable scan. 22 November 20267 min read Read the guide →](https://scannera.in/blog/scan-documents-android-phone/)
+1. [How-to How to Scan and Organise Receipts on Your Android Phone, Before They Fade Thermal receipts fade. Free ways to scan them on Android, a simple folder system, and names that make any bill easy to find. 24 December 20266 min read Read the guide →](https://scannera.in/blog/scan-organise-receipts-android/)
+2. [Privacy How to Keep Your Aadhaar, PAN and Passport Copies Safe on Your Phone DigiLocker, masked Aadhaar, a biometric lock and a locked folder: free steps that keep your ID copies under your control. 20 December 20267 min read Read the guide →](https://scannera.in/blog/keep-aadhaar-pan-passport-safe-phone/)
+3. [Guide The Best CamScanner Alternatives for Android, Without Ads Free scanner apps with no ads, where each one saves your scans, and the honest trade-offs: Files by Google, Google Drive, Genius Scan, FairScan and Scannera. 13 December 20267 min read Read the guide →](https://scannera.in/blog/camscanner-alternatives-android/)
+4. [How-to How to Sign a PDF on Your Android Phone, and When You Need a DSC Sign a PDF on your phone for free with Acrobat Reader, Google Drive or Scannera, and when you need a DSC or Aadhaar eSign instead. 13 December 20267 min read Read the guide →](https://scannera.in/blog/sign-pdf-android/)
+5. [How-to How to Copy Text from a Photo on Android (Including Hindi and Marathi) Google Lens, Samsung Gallery, Google Keep and an offline way to copy text from any photo, including Hindi and Marathi. 10 December 20266 min read Read the guide →](https://scannera.in/blog/copy-text-from-photo-android/)
+6. [How-to How to Convert Photos to PDF on Android, With or Without an App Print to PDF with no app, Samsung Gallery, or several photos into one PDF, plus how to send it on WhatsApp. 6 December 20266 min read Read the guide →](https://scannera.in/blog/convert-photos-to-pdf-android/)
+7. [How-to How to Scan Multiple Pages into One PDF on Android Four free ways to turn a stack of pages into a single PDF with your phone, and how to keep it small enough to email. 3 December 20267 min read Read the guide →](https://scannera.in/blog/scan-multiple-pages-one-pdf/)
+8. [Privacy Are Document Scanner Apps Safe? What Happens to Your Scans Where scanner apps process and store your pages, what went wrong with CamScanner, and a five-minute check for any app. 29 November 20268 min read Read the guide →](https://scannera.in/blog/do-scanner-apps-upload-documents/)
+9. [Comparison Microsoft Lens Has Been Retired: The Best Alternatives for Android Lens stopped scanning in March 2026. How to rescue your old scans, and the free Android scanners that replace it best. 26 November 20267 min read Read the guide →](https://scannera.in/blog/microsoft-lens-alternative-android/)
+10. [How-to How to Scan Documents on an Android Phone and Save Them as PDF Four free ways to turn paper into a PDF with your phone, three of them already installed, plus tips for a clean, readable scan. 22 November 20267 min read Read the guide →](https://scannera.in/blog/scan-documents-android-phone/)
 
 ---
 
@@ -1634,6 +1635,7 @@ Not with Scannera: scanning and PDF export happen on your phone. Google Drive's 
 - [How to scan documents on an Android phone – The basics, step by step, with free built-in options.](https://scannera.in/blog/scan-documents-android-phone/)
 - [Are document scanner apps safe? – Where your scans are processed and stored.](https://scannera.in/blog/do-scanner-apps-upload-documents/)
 - [How to Sign a PDF on Your Android Phone, and When You Need a DSC – Sign a PDF on your phone for free with Acrobat Reader, Google Drive or Scannera, and when you need a DSC or Aadhaar eSign instead.](https://scannera.in/blog/sign-pdf-android/)
+- [How to Scan and Organise Receipts on Your Android Phone, Before They Fade – Thermal receipts fade. Free ways to scan them on Android, a simple folder system, and names that make any bill easy to find.](https://scannera.in/blog/scan-organise-receipts-android/)
 
 **About the author.** The Scannera Team builds Scannera, a privacy-first document scanner for Android that scans, reads and signs documents on your phone, with no account and no uploads. Questions or corrections: scannera.support@gmail.com.
 
@@ -2254,6 +2256,123 @@ Lock your Aadhaar biometrics, contact UIDAI on 1947 or help@uidai.gov.in, and if
 9. [Hide sensitive photos and videos in Locked Folder](https://support.google.com/photos/answer/10694388?hl=en), Google Photos Help. Checked 19 December 2026.
 10. [How to set up private space](https://www.android.com/articles/how-to-set-up-private-space/), Android. Checked 19 December 2026.
 11. [Rajya Sabha reply on the 1930 helpline and cybercrime.gov.in](https://www.mha.gov.in/MHA1/Par2017/pdfs/par2022-pdfs/RS06042022/3908.pdf), Ministry of Home Affairs. Checked 19 December 2026.
+
+---
+
+# How to Store Receipts on Your Phone, Before They Fade
+
+URL: https://scannera.in/blog/scan-organise-receipts-android/
+
+> Receipts fade, scans don't. Scan receipts on Android for free with Google Drive, Files by Google or Scannera, and sort them so you can find them later.
+
+**Short answer:** to store receipts on your phone, scan each one as soon as you get it, because most shop receipts are printed on thermal paper that fades. Use a free scanner such as **Google Drive** or **Files by Google**, or a scanner app that keeps a searchable copy on your phone. Put the scans in a few simple folders (warranties, expenses, tax proofs), name each one with the date, shop and amount, and keep a second copy somewhere safe.
+
+That receipt for your new phone, the hospital bill you'll claim back, the rent receipt your employer wants in March: you'll need them later, usually when you can't find them. And if you do find them, the print may be gone. Most till receipts are thermal paper, which has no ink at all. The University of Illinois Library's preservation guide says thermal copies begin darkening and fading within five years of creation, even when they're stored properly, and that heat and light speed it up. A receipt kept in a wallet or on a car dashboard can fade much sooner.
+
+The fix is simple: a scan on your phone, made while the print is still sharp, and a way to find it again. Here's how to do both for free on Android.
+
+### 1. Scan the receipt while it's fresh
+
+A receipt is harder to scan than a letter. It's narrow, curly, often creased, and the print is light grey. A few habits make the difference:
+
+- **Lay it flat on a dark surface.** A white receipt on a dark table gives the scanner clean edges to find. Smooth the curl with your fingers or hold the ends down.
+- **Use daylight or a bright room, not the flash.** Flash makes glare on glossy thermal paper, right on the numbers you need.
+- **Pick a high-contrast filter.** A black-and-white or auto-enhance filter turns faint grey print into dark text you can read and search.
+- **Split long receipts.** For a long supermarket bill, scan it in two or three parts and keep them together as one multi-page PDF, as in [scanning several pages into one PDF](https://scannera.in/blog/scan-multiple-pages-one-pdf/).
+- **Scan the back if it matters.** Some bills print return or warranty terms on the back.
+
+If a receipt has already faded, a contrast filter can rescue text that is still faintly there. It can't bring back print that has gone completely, so scan the important ones on the day you get them.
+
+### 2. Free ways to scan receipts on Android
+
+#### Google Drive: searchable PDFs in your Drive
+
+Google says Drive's scanner is built for "receipts, letters, and billing statements" and saves them as searchable PDFs.
+
+1. Open the **Google Drive** app and tap **Camera** at the bottom right.
+2. Point the camera at the receipt and take the photo.
+3. Adjust it with **Crop & Rotate**, **Filter** or **Clean**, then tap **Done**.
+4. Give it a name, choose **.pdf**, pick a folder under **Location** and tap **Save**.
+
+The best part is search: Google says you can type text into the Drive search box to find receipts and scanned documents by their contents. The trade-off is that every receipt is uploaded to your Google account and counts against your storage.
+
+#### Files by Google: PDFs that stay on the phone
+
+1. Open **Files by Google** and tap **Scan** at the bottom right.
+2. Take the photo, then crop, filter or clean it in the preview.
+3. Tap **Done**. The scan is saved as a PDF in the **Scanned** folder inside Downloads.
+
+Your receipts stay on your phone, but they all land in one folder, so you'll need to rename and sort them yourself.
+
+#### Scannera: folders and text search on your phone
+
+**Scannera**, our scanner, keeps receipts in its own folders and reads the text on every page with [on-device OCR](https://scannera.in/ocr-scanner-android/). Search looks inside your scans, not just at file names, so typing a shop name or an amount finds the receipt. Everything happens on your phone, with no account and no upload, and it works offline. Filters, including Black & White and Auto Enhance, help with faint thermal print.
+
+A Receipts folder sits next to your other documents, and search reads the text inside them.
+
+To be clear about the free version: it keeps up to 3 saved documents, each with unlimited pages, and adds a small Scannera mark to exported PDFs. For receipts, that means one growing document per purpose, such as "Warranties", with a page for each bill. The one-time US$9.99 Pro upgrade removes the document limit and the mark.
+
+### 3. Organise them so you can find them
+
+You don't need an accounting app. Three or four folders cover most households:
+
+- **Warranties and big purchases**: phones, appliances, furniture. Keep these until the warranty ends.
+- **To claim back**: work expenses, medical bills for insurance, anything you're waiting to be reimbursed for. Delete or move them once the money arrives.
+- **Tax proofs**, one folder per financial year (for example "FY 2026-27"): rent receipts, insurance premiums, donation receipts and anything else you claim on your return.
+- **Home**: rent, electricity, gas and repairs, if you like to track them.
+
+Name each scan the same way, starting with the date so they sort in order: **2026-12-20 City Electronics TV 42990**. For warranties, add the end date: **warranty to 2028-12**. A consistent name is searchable in any app, even one without OCR.
+
+Bills that arrive by email, SMS or WhatsApp count too. Save the PDF or a screenshot into the same folders, so everything for one purchase is in one place.
+
+### 4. Keep the paper too, for anything important
+
+A scan is the copy you'll actually use, but some places still ask for the original: a service centre checking a warranty, an insurer or an employer. Whether a copy is enough is up to them, so for big purchases keep the paper as well. Store it in an envelope in a drawer, away from sunlight and heat, as the Illinois guide advises. Don't hot-laminate thermal receipts: the heat that seals the plastic is what darkens thermal paper.
+
+### 5. Make a second copy
+
+One copy on one phone isn't a backup. If you scan to Google Drive, the copy is already in the cloud. If your scans are on the phone, export the important ones now and then, or turn on a backup. In Scannera, Google Drive backup is optional and off by default; when you turn it on, it saves your PDFs to your own Drive and nowhere else.
+
+### Frequently asked questions
+
+### How do I store receipts on my phone?
+
+Scan each receipt soon after you get it with Google Drive, Files by Google or a scanner app, save it as a PDF, put it in a folder such as Warranties, To claim back or Tax proofs, and name it with the date, shop and amount so you can find it again.
+
+### Why do receipts fade?
+
+Most shop receipts are printed on thermal paper, which uses heat-sensitive chemicals instead of ink. The University of Illinois Library says thermal copies begin darkening and fading within five years even in good storage, and heat and light make it faster.
+
+### What is the best free receipt scanner app for Android?
+
+Google Drive's scanner saves searchable PDFs to your Drive. Files by Google saves PDFs on your phone. Scannera keeps receipts in folders on your phone and searches the text inside them, offline and without an account; its free version keeps up to 3 documents with unlimited pages each.
+
+### Can I make a faded receipt readable again?
+
+Scan it with a black-and-white or high-contrast filter, which can bring back print that is still faintly visible. Text that has disappeared completely can't be recovered, so scan important receipts on the day you get them.
+
+### Is a scanned receipt accepted for a warranty claim?
+
+It depends on the brand, shop or service centre. Many accept a copy, but some ask for the original invoice, so keep the paper for big purchases in an envelope away from heat and light, and use the scan as your backup.
+
+### How long should I keep receipts?
+
+Keep warranty bills until the warranty ends, expense and medical bills until you've been reimbursed, and tax proofs such as rent receipts for as long as your employer or tax adviser asks you to, usually several years.
+
+### Keep reading
+
+- [How to scan multiple pages into one PDF – Keep a long receipt, or a month of bills, in one file.](https://scannera.in/blog/scan-multiple-pages-one-pdf/)
+- [How to copy text from a photo on Android – Pull an amount or an order number out of a receipt.](https://scannera.in/blog/copy-text-from-photo-android/)
+- [An OCR scanner for Android – How Scannera reads and searches the text in your scans.](https://scannera.in/ocr-scanner-android/)
+
+**About the author.** The Scannera Team builds Scannera, a privacy-first document scanner for Android that scans, reads and signs documents on your phone, with no account and no uploads. Questions or corrections: scannera.support@gmail.com.
+
+### Sources
+
+1. [Office copies (thermal): preservation guidance](https://psap.library.illinois.edu/advanced-help/paper-unbound-officecopy-thermal), University of Illinois Library. Checked 23 December 2026.
+2. [Scan documents](https://support.google.com/drive/answer/3145835?hl=en), Google Drive Help. Checked 23 December 2026.
+3. [Search for text inside PDFs and images](https://support.google.com/a/users/answer/9308649?hl=en), Google Workspace Learning Center. Checked 23 December 2026.
+4. [How to scan documents with Files by Google](https://support.google.com/files/answer/15598575?hl=en), Files by Google Help. Checked 23 December 2026.
 
 ---
 

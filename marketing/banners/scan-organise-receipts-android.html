@@ -1,0 +1,73 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="common.css"><style>
+body{background:#0E2A20}
+body::before{content:"";position:absolute;right:-180px;top:-220px;width:900px;height:820px;background:radial-gradient(50% 50% at 50% 50%,rgba(110,231,183,.16),transparent 70%)}
+.mark{left:64px;top:56px;color:#ECFDF5}
+.k{position:absolute;left:64px;top:168px;font-size:19px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#6EE7B7}
+h1{position:absolute;left:64px;top:206px;width:600px;font-family:"Playfair Display";font-weight:800;font-size:84px;line-height:1.02;color:#ECFDF5;letter-spacing:-.015em}
+h1 span{color:#FDBA74}
+p.s{position:absolute;left:64px;top:404px;width:520px;font-size:23px;line-height:1.45;color:#C7E9DA}
+.url{left:64px;bottom:52px;color:#8CC5AE}
+svg{position:absolute;right:24px;top:30px}
+</style></head><body>
+<div class="mark"><img src="../../docs/assets/icon.png">Scannera</div>
+<div class="k">Bills · Warranties · Tax proofs</div>
+<h1>Receipts fade.<br><span>Scans don't.</span></h1>
+<p class="s">Scan them on your phone, file them in folders, and find any bill in seconds.</p>
+<div class="url">scannera.in/blog</div>
+<svg width="600" height="570" viewBox="0 0 600 570" font-family="Inter">
+  <defs>
+    <filter id="s" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#04140E" flood-opacity=".6"/></filter>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9CA3AF" stop-opacity=".55"/><stop offset="1" stop-color="#9CA3AF" stop-opacity=".12"/></linearGradient>
+  </defs>
+  <!-- faded paper receipt -->
+  <g transform="translate(52 78) rotate(-8)" filter="url(#s)">
+    <path d="M0 0h190v360l-12 10-12-10-12 10-12-10-12 10-12-10-12 10-12-10-12 10-12-10-12 10-12-10-12 10-12-10-12 10-12-10-12 10-10-8z" fill="#FBF8F1"/>
+    <g fill="url(#fade)">
+      <rect x="45" y="26" width="100" height="12" rx="4"/>
+      <rect x="20" y="62" width="150" height="7" rx="3"/><rect x="20" y="80" width="120" height="7" rx="3"/>
+      <rect x="20" y="114" width="90" height="7" rx="3"/><rect x="130" y="114" width="40" height="7" rx="3"/>
+      <rect x="20" y="132" width="100" height="7" rx="3"/><rect x="130" y="132" width="40" height="7" rx="3"/>
+      <rect x="20" y="150" width="70" height="7" rx="3"/><rect x="130" y="150" width="40" height="7" rx="3"/>
+      <rect x="20" y="190" width="60" height="10" rx="3"/><rect x="110" y="190" width="60" height="10" rx="3"/>
+      <rect x="20" y="232" width="150" height="6" rx="3"/><rect x="20" y="248" width="110" height="6" rx="3"/>
+    </g>
+    <text x="95" y="318" text-anchor="middle" font-size="15" font-weight="700" fill="#B8B2A6" font-style="italic">fading…</text>
+  </g>
+  <!-- phone with the sharp scan -->
+  <g transform="translate(250 18)" filter="url(#s)">
+    <rect width="270" height="520" rx="38" fill="#06150F"/>
+    <rect x="12" y="12" width="246" height="496" rx="28" fill="#F7F5EF"/>
+    <g transform="translate(28 40)">
+      <rect width="22" height="18" rx="4" fill="#34A853"/><rect x="0" y="-4" width="10" height="6" rx="2" fill="#34A853"/>
+      <text x="32" y="15" font-size="17" font-weight="800" fill="#0E2A20">Receipts</text>
+    </g>
+    <g transform="translate(26 74)">
+      <rect width="218" height="36" rx="18" fill="#fff" stroke="#DCE7E1"/>
+      <circle cx="20" cy="18" r="6" fill="none" stroke="#5B7C6E" stroke-width="2.4"/><path d="M24.5 22.5l5 5" stroke="#5B7C6E" stroke-width="2.4" stroke-linecap="round"/>
+      <text x="38" y="23" font-size="13" font-weight="600" fill="#0E2A20">City Electronics</text>
+    </g>
+    <!-- crisp receipt card -->
+    <g transform="translate(40 126)">
+      <rect width="190" height="250" rx="10" fill="#fff" stroke="#DCE7E1"/>
+      <text x="95" y="30" text-anchor="middle" font-size="13" font-weight="800" fill="#111827">CITY ELECTRONICS</text>
+      <text x="95" y="46" text-anchor="middle" font-size="9" font-weight="600" fill="#6B7280">TAX INVOICE · 20 DEC 2026</text>
+      <g font-size="10" font-weight="600" fill="#374151">
+        <text x="16" y="80">42" LED TV</text><text x="174" y="80" text-anchor="end">₹42,990</text>
+        <text x="16" y="98">Wall mount</text><text x="174" y="98" text-anchor="end">₹1,499</text>
+        <text x="16" y="116">Delivery</text><text x="174" y="116" text-anchor="end">₹0</text>
+      </g>
+      <line x1="16" y1="132" x2="174" y2="132" stroke="#E5E7EB" stroke-dasharray="3 3"/>
+      <text x="16" y="154" font-size="12" font-weight="800" fill="#111827">TOTAL</text><text x="174" y="154" text-anchor="end" font-size="12" font-weight="800" fill="#111827">₹44,489</text>
+      <rect x="16" y="176" width="158" height="26" rx="6" fill="#ECFDF5"/>
+      <text x="95" y="193" text-anchor="middle" font-size="10" font-weight="700" fill="#047857">Warranty to Dec 2028</text>
+    </g>
+    <g transform="translate(26 396)" font-size="12" font-weight="700" fill="#0E2A20">
+      <rect width="218" height="40" rx="10" fill="#fff" stroke="#DCE7E1"/><text x="14" y="25">2026-11 Pharmacy 1240.pdf</text>
+      <rect y="48" width="218" height="40" rx="10" fill="#fff" stroke="#DCE7E1"/><text x="14" y="73">FY 2026-27 Rent Dec.pdf</text>
+    </g>
+  </g>
+  <g filter="url(#s)" font-weight="800" font-size="20">
+    <g transform="translate(404 362) rotate(-5)"><rect width="190" height="52" rx="12" fill="#FBF1E6"/><text x="95" y="33" text-anchor="middle" fill="#9A3412">Found in seconds</text></g>
+  </g>
+</svg>
+</body></html>
