@@ -130,6 +130,14 @@ Chapters: 0:00 Intro · 0:09 Daylight, not flash · 0:18 Dark surface · 0:26 An
 0:41 One PDF · 0:51 Copy the text · 1:01 Search inside scans · 1:09 Card modes · 1:15 Sign without
 printing · 1:24 Keep it private · 1:33 Which trick was new?
 
+### Cyber café Short (`cafe_short.py` → `short-cyber-cafe.mp4`, 24 s)
+"Don't buy X" money-saving pattern (the channel's #2 Short). Café board says "₹ / page" (no price
+stated). Real crop, pages and share screens; generic share sheet with no brand logos.
+
+**Title:** Stop paying the cyber café to scan documents 📄 #shorts
+
+Tags: `how to scan documents on phone, scan documents without cyber cafe, scan and send pdf on whatsapp, make pdf on phone, scan multiple pages into one pdf, document scanner app, cyber cafe, scannera`.
+
 ## Channel setup (once)
 1. Banner: `out/channel-banner-2560x1440.png` (the text sits inside the 1546×423 area that shows on phones)
 2. Profile picture: `docs/assets/icon.png`
