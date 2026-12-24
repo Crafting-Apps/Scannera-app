@@ -1,4 +1,4 @@
-# "POV: you just need to scan ONE page" Short / Reel: python3 paywall_short.py
+# "Other scanner apps: pay, pay, pay again" Short / Reel: python3 paywall_short.py
 # Built from a look at competitor ads (iScanner, ScannerKit, PDF Reader on the Meta Ad Library; the
 # Adobe Scan and Genius Scan sites): they run almost all video, open on a pain point or a utility line,
 # and end on "Download free" / "Start free trial" / "Subscribe". None of them states a price or offline
@@ -10,7 +10,7 @@
 from shortkit import scene, end_card, timeline, write
 
 NAME = "short-paywall-pov"
-ST, TOTAL = timeline(NAME, [2.6, 2.4, 1.4, 4.4, 4.4, 3.0, 3.0])
+ST, TOTAL = timeline(NAME, [3.0, 2.4, 1.4, 4.4, 4.4, 3.4, 3.0])
 
 CSS = """
 /* meme captions, UGC style */
@@ -36,6 +36,16 @@ CSS = """
 @keyframes poke{from{transform:translate(80px,200px)}60%{transform:translate(0,0)}80%{transform:translate(0,0) scale(.85)}to{transform:none}}
 .miss{position:absolute;right:20px;top:20px;width:70px;height:70px;border-radius:50%;border:5px solid #FF5A4E;animation:missr .4s ease-out var(--d) both}
 @keyframes missr{from{transform:scale(.2);opacity:1}to{transform:scale(1.6);opacity:0}}
+/* hook: payment asks piling up */
+.note{position:absolute;left:110px;width:800px;display:flex;align-items:center;gap:26px;background:#FBF8F2;border-radius:34px;padding:26px 32px;
+ box-shadow:0 24px 50px rgba(0,0,0,.5);transform:rotate(var(--r));font-family:Inter;color:#0A1022}
+.note b{font-size:64px;width:96px;height:96px;border-radius:24px;background:#FDE2E1;display:grid;place-items:center;flex:none}
+.note h5{margin:0;font:800 40px Inter}.note p{margin:4px 0 0;font:600 30px Inter;color:#B91C1C}
+.slamn{animation:slamn .32s cubic-bezier(.3,1.6,.6,1) var(--d) both}
+@keyframes slamn{from{opacity:0;transform:translateY(-140px) scale(1.3) rotate(var(--r))}to{opacity:1;transform:rotate(var(--r))}}
+.stampg{position:absolute;left:520px;top:1190px;font:900 64px Inter;color:#16A34A;border:9px solid #16A34A;border-radius:20px;padding:6px 26px;background:rgba(240,253,244,.92);
+ transform:rotate(-10deg);animation:slamg .35s cubic-bezier(.3,1.6,.6,1) var(--d) both;white-space:nowrap}
+@keyframes slamg{from{opacity:0;transform:scale(2.2) rotate(-10deg)}to{opacity:1;transform:rotate(-10deg)}}
 /* uninstall */
 .toss{animation:toss .7s cubic-bezier(.6,0,.4,1) var(--d) both}
 @keyframes toss{to{transform:translate(-120px,1400px) rotate(-38deg)}}
@@ -72,11 +82,14 @@ parts = []
 s = ST[0]
 PW = '''<div class="pw"><div class="x">✕</div><div class="crown">👑</div><h3>Unlock<br>PREMIUM</h3><p>to save your scan</p>
 <ul><li>✓ Unlimited scans</li><li>✓ Export PDF</li><li>✓ Remove ads</li></ul><div class="cta">Start free trial</div><div class="tiny">then billed weekly · cancel anytime*</div></div>'''
-parts.append(scene(ST, 0, f'''<div class="meme">POV: you just need to scan <em>ONE</em> page 😩</div>
-<div class="pph"><div class="scr">{PW}</div></div>''', "first"))
+asks = [("💳", "Subscription renewed", "You were charged again", -5, 0), ("⏰", "Free trial ends today", "Pay now to keep your scans", 4, 0),
+        ("👑", "Upgrade to Premium", "Required to export PDF", -3, 0), ("🔁", "Weekly plan renewed", "Charged again this week", 5, .7), ("⚠️", "Payment due", "Update your card to continue", -4, 1.3)]
+notes = "".join(f'<div class="note{" slamn" if d else ""}" style="top:{520 + j * 170}px;--r:{r}deg;--d:{s + d:.2f}s"><b>{e}</b><div><h5>{t}</h5><p>{m}</p></div></div>' for j, (e, t, m, r, d) in enumerate(asks))
+parts.append(scene(ST, 0, f'''<div class="meme">Other scanner apps:<br><em>pay, pay, pay again</em> 😩</div>
+<div class="pph" style="opacity:.55"><div class="scr">{PW}</div></div>{notes}''', "first"))
 # 1 try to close it: miss, a second paywall pops
 s = ST[1]
-parts.append(scene(ST, 1, f'''<div class="meme">*tries to tap the tiny ✕*</div>
+parts.append(scene(ST, 1, f'''<div class="meme">Just to save <em>ONE</em> page 🙄</div>
 <div class="pph"><div class="scr">{PW}<div class="miss" style="--d:{s + .6:.2f}s"></div>
 <div class="pw pw2" style="--d:{s + .9:.2f}s"><div class="crown">🥺</div><h3>Wait!<br>Don&rsquo;t go</h3><div class="off">70% OFF</div><p>this offer ends in 00:59</p><div class="cta">Claim my deal</div><div class="tiny">billed weekly after trial*</div></div></div></div>
 <div class="finger" style="left:640px;top:520px;--d:{s + .05:.2f}s">👆</div>'''))
@@ -87,7 +100,7 @@ parts.append(scene(ST, 2, f'''<div class="meme">Me:</div>
 <div class="bin" style="--d:{s + .5:.2f}s">🗑️</div>'''))
 # 3 Scannera: the real flow, crop -> pages
 s = ST[3]
-parts.append(scene(ST, 3, f'''<div class="meme">Then I found <em>Scannera</em> 👀</div>
+parts.append(scene(ST, 3, f'''<div class="meme">But then I found <em>Scannera</em> 👀</div>
 <div class="sph swing" style="--d:{s + .05:.2f}s"><div class="scr"></div>
 <div class="ssw" style="--d:{s:.2f}s"><img src="src/real/crop.png"></div><div class="ssw" style="--d:{s + 2.3:.2f}s"><img src="src/real/pages.png"></div></div>
 <div class="ftag" style="background:#10301E;color:#6EE7A0;--d:{s + 2.5:.2f}s;--o:{ST[4]:.2f}s">✓ Scanned. No sign-up.</div>'''))
@@ -101,11 +114,12 @@ parts.append(scene(ST, 4, f'''<div class="meme">And it does <em>way</em> more</d
 <div class="sph"><div class="scr"></div>{mont}</div>{tags}'''))
 # 5 receipts
 s = ST[5]
-parts.append(scene(ST, 5, f'''<div class="meme">The difference 🧾</div>
+parts.append(scene(ST, 5, f'''<div class="meme">And Pro? <em>Pay ONE time</em> 🧾</div>
 <div class="rc a prt" style="--d:{s + .2:.2f}s"><h4>MANY SCANNER APPS</h4><div class="r"><span>Free trial</span><span>3 days</span></div>
 <div class="r"><span>Then</span><span class="bad">weekly</span></div><div class="r"><span>Year 2</span><span class="bad">paying</span></div><div class="tot bad">♾️ forever</div></div>
 <div class="rc b prt" style="--d:{s + .9:.2f}s"><h4>SCANNERA</h4><div class="r"><span>Scanning</span><span class="good">free</span></div>
-<div class="r"><span>Account</span><span class="good">none</span></div><div class="r"><span>Internet</span><span class="good">not needed</span></div><div class="r"><span>Pro</span><span class="good">pay once</span></div><div class="tot good">✓ yours to keep</div></div>'''))
+<div class="r"><span>Account</span><span class="good">none</span></div><div class="r"><span>Internet</span><span class="good">not needed</span></div><div class="r"><span>Pro</span><span class="good">pay once</span></div><div class="tot good">✓ yours to keep</div></div>
+<div class="stampg" style="--d:{s + 1.7:.2f}s">ONE-TIME ✓</div>'''))
 # 6 end
 parts.append(scene(ST, 6, end_card(ST[6], "Free to use · Pro is a one-time purchase"), "last"))
 
