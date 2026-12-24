@@ -80,6 +80,7 @@ h1 em,h2 em{font-style:normal;color:var(--orange2)}
 .sph .ok{position:absolute;left:0;right:0;margin:0 auto;width:max-content;bottom:90px;font:800 30px Inter;padding:16px 28px;border-radius:999px;background:#10301E;color:#6EE7A0}
 .ssw{position:absolute;inset:14px;border-radius:46px;overflow:hidden;opacity:0;animation:on 1ms linear var(--d) forwards}
 .ssw img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.ssw img.fit{object-fit:contain;background:#F1E9DE}
 .ftag{position:absolute;left:0;right:0;margin:0 auto;width:max-content;top:1440px;font:800 46px Inter;padding:20px 36px;border-radius:999px;background:var(--orange);color:#fff;opacity:0;animation:on 1ms linear var(--d) forwards,off 1ms linear var(--o) forwards}
 /* receipts */
 .rc{position:absolute;top:560px;width:430px;background:#FBF8F2;color:#0A1022;border-radius:10px 10px 0 0;padding:40px 30px 60px;font:700 36px/1.6 Inter;box-shadow:0 30px 60px rgba(0,0,0,.45);
@@ -93,7 +94,7 @@ h1 em,h2 em{font-style:normal;color:var(--orange2)}
 @keyframes print{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 -10% 0)}}
 </style></head><body>
 <div class="orb o1"></div><div class="orb o2"></div>
-<div class="bar"><i style="animation-duration:21.92s"></i></div><section class="scene first" style="--s:0.0s;--e:3.14s"><div class="punch"><div class="meme">POV: you just need to scan <em>ONE</em> page 😩</div>
+<div class="bar"><i style="animation-duration:23.64s"></i></div><section class="scene first" style="--s:0.0s;--e:3.14s"><div class="punch"><div class="meme">POV: you just need to scan <em>ONE</em> page 😩</div>
 <div class="pph"><div class="scr"><div class="pw"><div class="x">✕</div><div class="crown">👑</div><h3>Unlock<br>PREMIUM</h3><p>to save your scan</p>
 <ul><li>✓ Unlimited scans</li><li>✓ Export PDF</li><li>✓ Remove ads</li></ul><div class="cta">Start free trial</div><div class="tiny">then billed weekly · cancel anytime*</div></div></div></div></div></section>
 <section class="scene " style="--s:3.14s;--e:5.6s"><div class="punch"><div class="meme">*tries to tap the tiny ✕*</div>
@@ -104,18 +105,19 @@ h1 em,h2 em{font-style:normal;color:var(--orange2)}
 <section class="scene " style="--s:5.6s;--e:7.0s"><div class="punch"><div class="meme">Me:</div>
 <div class="pph toss" style="--d:5.80s"><div class="scr"><div class="pw pw2" style="animation:none"><div class="crown">🥺</div><h3>Wait!<br>Don&rsquo;t go</h3><div class="off">70% OFF</div></div></div></div>
 <div class="bin" style="--d:6.10s">🗑️</div></div><div class="flash"></div></section>
-<section class="scene " style="--s:7.0s;--e:11.53s"><div class="punch"><div class="meme">Then I found <em>Scannera</em> 👀</div>
-<div class="sph swing" style="--d:7.05s"><div class="scr"><img class="doc" src="src/scan-page.png" style="--d:8.00s">
-<div class="cn" style="--d:7.60s"><i></i><i></i><i></i><i></i></div><div class="ok pop" style="--d:8.50s">✓ Scanned. No sign-up.</div></div></div></div><div class="flash"></div></section>
-<section class="scene " style="--s:11.53s;--e:15.48s"><div class="punch"><div class="meme">And it does <em>way</em> more</div>
-<div class="sph"><div class="scr"></div><div class="ssw" style="--d:11.53s"><img src="src/real/qr-scan-result.png"></div><div class="ssw" style="--d:12.48s"><img src="src/real/recent-scans.png"></div><div class="ssw" style="--d:13.43s"><img src="src/real/qr-generator.png"></div></div><div class="ftag" style="--d:11.53s;--o:12.48s">Reads QR codes</div><div class="ftag" style="--d:12.48s;--o:13.43s">Keeps every scan</div><div class="ftag" style="--d:13.43s;--o:15.48s">Works offline ✈️</div></div><div class="flash"></div></section>
-<section class="scene " style="--s:15.48s;--e:18.92s"><div class="punch"><div class="meme">The difference 🧾</div>
-<div class="rc a prt" style="--d:15.68s"><h4>MANY SCANNER APPS</h4><div class="r"><span>Free trial</span><span>3 days</span></div>
+<section class="scene " style="--s:7.0s;--e:11.5s"><div class="punch"><div class="meme">Then I found <em>Scannera</em> 👀</div>
+<div class="sph swing" style="--d:7.05s"><div class="scr"></div>
+<div class="ssw" style="--d:7.00s"><img src="src/real/crop.png"></div><div class="ssw" style="--d:9.30s"><img src="src/real/pages.png"></div></div>
+<div class="ftag" style="background:#10301E;color:#6EE7A0;--d:9.50s;--o:11.50s">✓ Scanned. No sign-up.</div></div><div class="flash"></div></section>
+<section class="scene " style="--s:11.5s;--e:17.2s"><div class="punch"><div class="meme">And it does <em>way</em> more</div>
+<div class="sph"><div class="scr"></div><div class="ssw" style="--d:11.50s"><img src="src/real/ocr-copy.png"></div><div class="ssw" style="--d:12.92s"><img class="fit" src="src/real/sign.png"></div><div class="ssw" style="--d:14.34s"><img src="src/real/qr-scan-result.png"></div><div class="ssw" style="--d:15.76s"><img src="src/real/app-lock.png"></div></div><div class="ftag" style="--d:11.50s;--o:12.92s">📋 Copies text</div><div class="ftag" style="--d:12.92s;--o:14.34s">✍️ Signs PDFs (Pro)</div><div class="ftag" style="--d:14.34s;--o:15.76s">🔳 Reads QR codes</div><div class="ftag" style="--d:15.76s;--o:17.20s">🔒 App Lock</div></div><div class="flash"></div></section>
+<section class="scene " style="--s:17.2s;--e:20.64s"><div class="punch"><div class="meme">The difference 🧾</div>
+<div class="rc a prt" style="--d:17.40s"><h4>MANY SCANNER APPS</h4><div class="r"><span>Free trial</span><span>3 days</span></div>
 <div class="r"><span>Then</span><span class="bad">weekly</span></div><div class="r"><span>Year 2</span><span class="bad">paying</span></div><div class="tot bad">♾️ forever</div></div>
-<div class="rc b prt" style="--d:16.38s"><h4>SCANNERA</h4><div class="r"><span>Scanning</span><span class="good">free</span></div>
-<div class="r"><span>Account</span><span class="good">none</span></div><div class="r"><span>Pro</span><span class="good">pay once</span></div><div class="tot good">✓ yours to keep</div></div></div><div class="flash"></div></section>
-<section class="scene last" style="--s:18.92s"><div class="punch"><img class="endicon pop" style="--d:18.92s" src="../../docs/assets/icon.png">
-<div class="endname up" style="--d:19.12s">Scannera</div>
-<img class="gpbadge pop" style="--d:19.37s" src="src/google-play-badge.png" alt="Get it on Google Play">
-<div class="fine up" style="--d:19.62s">Free to use · Pro is a one-time purchase</div>
+<div class="rc b prt" style="--d:18.10s"><h4>SCANNERA</h4><div class="r"><span>Scanning</span><span class="good">free</span></div>
+<div class="r"><span>Account</span><span class="good">none</span></div><div class="r"><span>Internet</span><span class="good">not needed</span></div><div class="r"><span>Pro</span><span class="good">pay once</span></div><div class="tot good">✓ yours to keep</div></div></div><div class="flash"></div></section>
+<section class="scene last" style="--s:20.64s"><div class="punch"><img class="endicon pop" style="--d:20.64s" src="../../docs/assets/icon.png">
+<div class="endname up" style="--d:20.84s">Scannera</div>
+<img class="gpbadge pop" style="--d:21.09s" src="src/google-play-badge.png" alt="Get it on Google Play">
+<div class="fine up" style="--d:21.34s">Free to use · Pro is a one-time purchase</div>
 <div class="tm">Google Play and the Google Play logo are trademarks of Google LLC.</div></div><div class="flash"></div></section></body></html>

@@ -5,11 +5,12 @@
 # use. This one opens on the meme everyone knows (a paywall before the first scan), then answers it
 # with Scannera's real screens and the one-time Pro purchase. The paywall is a generic, unbranded mock:
 # it names no app. Claims: scanning is free, no account, works offline, QR reading, history, Pro is
-# a one-time purchase.
+# a one-time purchase. Real screens (crop, pages, OCR copy, signing, App Lock) come from the developer's
+# phone; names, logos, QR codes and the real signature were blurred or replaced before use.
 from shortkit import scene, end_card, timeline, write
 
 NAME = "short-paywall-pov"
-ST, TOTAL = timeline(NAME, [2.6, 2.4, 1.4, 3.0, 3.0, 3.0, 3.0])
+ST, TOTAL = timeline(NAME, [2.6, 2.4, 1.4, 4.4, 4.4, 3.0, 3.0])
 
 CSS = """
 /* meme captions, UGC style */
@@ -52,6 +53,7 @@ CSS = """
 .sph .ok{position:absolute;left:0;right:0;margin:0 auto;width:max-content;bottom:90px;font:800 30px Inter;padding:16px 28px;border-radius:999px;background:#10301E;color:#6EE7A0}
 .ssw{position:absolute;inset:14px;border-radius:46px;overflow:hidden;opacity:0;animation:on 1ms linear var(--d) forwards}
 .ssw img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.ssw img.fit{object-fit:contain;background:#F1E9DE}
 .ftag{position:absolute;left:0;right:0;margin:0 auto;width:max-content;top:1440px;font:800 46px Inter;padding:20px 36px;border-radius:999px;background:var(--orange);color:#fff;opacity:0;animation:on 1ms linear var(--d) forwards,off 1ms linear var(--o) forwards}
 /* receipts */
 .rc{position:absolute;top:560px;width:430px;background:#FBF8F2;color:#0A1022;border-radius:10px 10px 0 0;padding:40px 30px 60px;font:700 36px/1.6 Inter;box-shadow:0 30px 60px rgba(0,0,0,.45);
@@ -83,16 +85,18 @@ s = ST[2]
 parts.append(scene(ST, 2, f'''<div class="meme">Me:</div>
 <div class="pph toss" style="--d:{s + .2:.2f}s"><div class="scr"><div class="pw pw2" style="animation:none"><div class="crown">🥺</div><h3>Wait!<br>Don&rsquo;t go</h3><div class="off">70% OFF</div></div></div></div>
 <div class="bin" style="--d:{s + .5:.2f}s">🗑️</div>'''))
-# 3 Scannera: scan right away
+# 3 Scannera: the real flow, crop -> pages
 s = ST[3]
 parts.append(scene(ST, 3, f'''<div class="meme">Then I found <em>Scannera</em> 👀</div>
-<div class="sph swing" style="--d:{s + .05:.2f}s"><div class="scr"><img class="doc" src="src/scan-page.png" style="--d:{s + 1.0:.2f}s">
-<div class="cn" style="--d:{s + .6:.2f}s"><i></i><i></i><i></i><i></i></div><div class="ok pop" style="--d:{s + 1.5:.2f}s">✓ Scanned. No sign-up.</div></div></div>'''))
+<div class="sph swing" style="--d:{s + .05:.2f}s"><div class="scr"></div>
+<div class="ssw" style="--d:{s:.2f}s"><img src="src/real/crop.png"></div><div class="ssw" style="--d:{s + 2.3:.2f}s"><img src="src/real/pages.png"></div></div>
+<div class="ftag" style="background:#10301E;color:#6EE7A0;--d:{s + 2.5:.2f}s;--o:{ST[4]:.2f}s">✓ Scanned. No sign-up.</div>'''))
 # 4 quick montage of real screens
 s = ST[4]
-shots = [("src/real/qr-scan-result.png", "Reads QR codes"), ("src/real/recent-scans.png", "Keeps every scan"), ("src/real/qr-generator.png", "Works offline ✈️")]
-mont = "".join(f'<div class="ssw" style="--d:{s + j * .95:.2f}s"><img src="{p}"></div>' for j, (p, _) in enumerate(shots))
-tags = "".join(f'<div class="ftag" style="--d:{s + j * .95:.2f}s;--o:{(s + (j + 1) * .95) if j < 2 else ST[5]:.2f}s">{t}</div>' for j, (_, t) in enumerate(shots))
+shots = [("src/real/ocr-copy.png", "📋 Copies text"), ("src/real/sign.png", "✍️ Signs PDFs (Pro)"), ("src/real/qr-scan-result.png", "🔳 Reads QR codes"), ("src/real/app-lock.png", "🔒 App Lock")]
+step = round((ST[5] - s) / len(shots), 2)
+mont = "".join(f'<div class="ssw" style="--d:{s + j * step:.2f}s"><img{' class="fit"' if 'sign' in p else ''} src="{p}"></div>' for j, (p, _) in enumerate(shots))
+tags = "".join(f'<div class="ftag" style="--d:{s + j * step:.2f}s;--o:{(s + (j + 1) * step) if j < len(shots) - 1 else ST[5]:.2f}s">{t}</div>' for j, (_, t) in enumerate(shots))
 parts.append(scene(ST, 4, f'''<div class="meme">And it does <em>way</em> more</div>
 <div class="sph"><div class="scr"></div>{mont}</div>{tags}'''))
 # 5 receipts
@@ -101,7 +105,7 @@ parts.append(scene(ST, 5, f'''<div class="meme">The difference 🧾</div>
 <div class="rc a prt" style="--d:{s + .2:.2f}s"><h4>MANY SCANNER APPS</h4><div class="r"><span>Free trial</span><span>3 days</span></div>
 <div class="r"><span>Then</span><span class="bad">weekly</span></div><div class="r"><span>Year 2</span><span class="bad">paying</span></div><div class="tot bad">♾️ forever</div></div>
 <div class="rc b prt" style="--d:{s + .9:.2f}s"><h4>SCANNERA</h4><div class="r"><span>Scanning</span><span class="good">free</span></div>
-<div class="r"><span>Account</span><span class="good">none</span></div><div class="r"><span>Pro</span><span class="good">pay once</span></div><div class="tot good">✓ yours to keep</div></div>'''))
+<div class="r"><span>Account</span><span class="good">none</span></div><div class="r"><span>Internet</span><span class="good">not needed</span></div><div class="r"><span>Pro</span><span class="good">pay once</span></div><div class="tot good">✓ yours to keep</div></div>'''))
 # 6 end
 parts.append(scene(ST, 6, end_card(ST[6], "Free to use · Pro is a one-time purchase"), "last"))
 
