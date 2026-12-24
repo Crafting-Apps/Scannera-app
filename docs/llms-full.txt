@@ -2,7 +2,7 @@
 
 > The text of every English page on scannera.in, generated from the site. For a short index with one line per page, see https://scannera.in/llms.txt
 
-Pages: 21. The home page and the five main pages are also published in Japanese, Korean, Simplified Chinese, Spanish, Italian, German and French; this file has the English versions only.
+Pages: 22. The home page and the five main pages are also published in Japanese, Korean, Simplified Chinese, Spanish, Italian, German and French; this file has the English versions only.
 
 # Scannera: Private Document Scanner, PDF & OCR for Android
 
@@ -1105,16 +1105,17 @@ The Scannera Blog
 
 Plain-English guides to scanning documents, making PDFs and keeping your papers private on an Android phone.
 
-1. [How-to How to Scan and Organise Receipts on Your Android Phone, Before They Fade Thermal receipts fade. Free ways to scan them on Android, a simple folder system, and names that make any bill easy to find. 24 December 20266 min read Read the guide →](https://scannera.in/blog/scan-organise-receipts-android/)
-2. [Privacy How to Keep Your Aadhaar, PAN and Passport Copies Safe on Your Phone DigiLocker, masked Aadhaar, a biometric lock and a locked folder: free steps that keep your ID copies under your control. 20 December 20267 min read Read the guide →](https://scannera.in/blog/keep-aadhaar-pan-passport-safe-phone/)
-3. [Guide The Best CamScanner Alternatives for Android, Without Ads Free scanner apps with no ads, where each one saves your scans, and the honest trade-offs: Files by Google, Google Drive, Genius Scan, FairScan and Scannera. 13 December 20267 min read Read the guide →](https://scannera.in/blog/camscanner-alternatives-android/)
-4. [How-to How to Sign a PDF on Your Android Phone, and When You Need a DSC Sign a PDF on your phone for free with Acrobat Reader, Google Drive or Scannera, and when you need a DSC or Aadhaar eSign instead. 13 December 20267 min read Read the guide →](https://scannera.in/blog/sign-pdf-android/)
-5. [How-to How to Copy Text from a Photo on Android (Including Hindi and Marathi) Google Lens, Samsung Gallery, Google Keep and an offline way to copy text from any photo, including Hindi and Marathi. 10 December 20266 min read Read the guide →](https://scannera.in/blog/copy-text-from-photo-android/)
-6. [How-to How to Convert Photos to PDF on Android, With or Without an App Print to PDF with no app, Samsung Gallery, or several photos into one PDF, plus how to send it on WhatsApp. 6 December 20266 min read Read the guide →](https://scannera.in/blog/convert-photos-to-pdf-android/)
-7. [How-to How to Scan Multiple Pages into One PDF on Android Four free ways to turn a stack of pages into a single PDF with your phone, and how to keep it small enough to email. 3 December 20267 min read Read the guide →](https://scannera.in/blog/scan-multiple-pages-one-pdf/)
-8. [Privacy Are Document Scanner Apps Safe? What Happens to Your Scans Where scanner apps process and store your pages, what went wrong with CamScanner, and a five-minute check for any app. 29 November 20268 min read Read the guide →](https://scannera.in/blog/do-scanner-apps-upload-documents/)
-9. [Comparison Microsoft Lens Has Been Retired: The Best Alternatives for Android Lens stopped scanning in March 2026. How to rescue your old scans, and the free Android scanners that replace it best. 26 November 20267 min read Read the guide →](https://scannera.in/blog/microsoft-lens-alternative-android/)
-10. [How-to How to Scan Documents on an Android Phone and Save Them as PDF Four free ways to turn paper into a PDF with your phone, three of them already installed, plus tips for a clean, readable scan. 22 November 20267 min read Read the guide →](https://scannera.in/blog/scan-documents-android-phone/)
+1. [How-to How to Scan a QR Code Offline on Android, and Spot a Fake One QR codes can be read without internet. Free ways to scan them on Android, and five checks that stop a fake code costing you money. 24 December 20266 min read Read the guide →](https://scannera.in/blog/scan-qr-code-offline-android/)
+2. [How-to How to Scan and Organise Receipts on Your Android Phone, Before They Fade Thermal receipts fade. Free ways to scan them on Android, a simple folder system, and names that make any bill easy to find. 24 December 20266 min read Read the guide →](https://scannera.in/blog/scan-organise-receipts-android/)
+3. [Privacy How to Keep Your Aadhaar, PAN and Passport Copies Safe on Your Phone DigiLocker, masked Aadhaar, a biometric lock and a locked folder: free steps that keep your ID copies under your control. 20 December 20267 min read Read the guide →](https://scannera.in/blog/keep-aadhaar-pan-passport-safe-phone/)
+4. [Guide The Best CamScanner Alternatives for Android, Without Ads Free scanner apps with no ads, where each one saves your scans, and the honest trade-offs: Files by Google, Google Drive, Genius Scan, FairScan and Scannera. 13 December 20267 min read Read the guide →](https://scannera.in/blog/camscanner-alternatives-android/)
+5. [How-to How to Sign a PDF on Your Android Phone, and When You Need a DSC Sign a PDF on your phone for free with Acrobat Reader, Google Drive or Scannera, and when you need a DSC or Aadhaar eSign instead. 13 December 20267 min read Read the guide →](https://scannera.in/blog/sign-pdf-android/)
+6. [How-to How to Copy Text from a Photo on Android (Including Hindi and Marathi) Google Lens, Samsung Gallery, Google Keep and an offline way to copy text from any photo, including Hindi and Marathi. 10 December 20266 min read Read the guide →](https://scannera.in/blog/copy-text-from-photo-android/)
+7. [How-to How to Convert Photos to PDF on Android, With or Without an App Print to PDF with no app, Samsung Gallery, or several photos into one PDF, plus how to send it on WhatsApp. 6 December 20266 min read Read the guide →](https://scannera.in/blog/convert-photos-to-pdf-android/)
+8. [How-to How to Scan Multiple Pages into One PDF on Android Four free ways to turn a stack of pages into a single PDF with your phone, and how to keep it small enough to email. 3 December 20267 min read Read the guide →](https://scannera.in/blog/scan-multiple-pages-one-pdf/)
+9. [Privacy Are Document Scanner Apps Safe? What Happens to Your Scans Where scanner apps process and store your pages, what went wrong with CamScanner, and a five-minute check for any app. 29 November 20268 min read Read the guide →](https://scannera.in/blog/do-scanner-apps-upload-documents/)
+10. [Comparison Microsoft Lens Has Been Retired: The Best Alternatives for Android Lens stopped scanning in March 2026. How to rescue your old scans, and the free Android scanners that replace it best. 26 November 20267 min read Read the guide →](https://scannera.in/blog/microsoft-lens-alternative-android/)
+11. [How-to How to Scan Documents on an Android Phone and Save Them as PDF Four free ways to turn paper into a PDF with your phone, three of them already installed, plus tips for a clean, readable scan. 22 November 20267 min read Read the guide →](https://scannera.in/blog/scan-documents-android-phone/)
 
 ---
 
@@ -1510,6 +1511,7 @@ No. Scannera processes and stores your documents on your phone. Google Drive bac
 - [Microsoft Lens alternatives for Android – Replacements that keep scans on your phone.](https://scannera.in/blog/microsoft-lens-alternative-android/)
 - [How to scan documents on an Android phone – Free built-in options and a step-by-step guide.](https://scannera.in/blog/scan-documents-android-phone/)
 - [The Best CamScanner Alternatives for Android, Without Ads – Free scanner apps with no ads, where each one saves your scans, and the honest trade-offs: Files by Google, Google Drive, Genius Scan, FairScan and Scannera.](https://scannera.in/blog/camscanner-alternatives-android/)
+- [How to Scan a QR Code Offline on Android, and Spot a Fake One – QR codes can be read without internet, and five checks that stop a fake code costing you money.](https://scannera.in/blog/scan-qr-code-offline-android/)
 
 **About the author.** The Scannera Team builds Scannera, a privacy-first document scanner for Android that scans, reads and signs documents on your phone, with no account and no uploads. Questions or corrections: scannera.support@gmail.com.
 
@@ -2373,6 +2375,122 @@ Keep warranty bills until the warranty ends, expense and medical bills until you
 2. [Scan documents](https://support.google.com/drive/answer/3145835?hl=en), Google Drive Help. Checked 23 December 2026.
 3. [Search for text inside PDFs and images](https://support.google.com/a/users/answer/9308649?hl=en), Google Workspace Learning Center. Checked 23 December 2026.
 4. [How to scan documents with Files by Google](https://support.google.com/files/answer/15598575?hl=en), Files by Google Help. Checked 23 December 2026.
+
+---
+
+# Scan a QR Code Offline on Android, and Spot a Fake One
+
+URL: https://scannera.in/blog/scan-qr-code-offline-android/
+
+> Yes, you can scan a QR code without internet. Free ways to read QR codes and barcodes offline on Android, and how to check a code before you pay or open it.
+
+**Short answer:** yes, you can scan a QR code without internet. The information is stored in the black-and-white pattern itself, so a scanner that decodes on your phone can read it offline. Text, phone numbers and barcode numbers show up straight away. A link needs internet only when you choose to open it. Before you do, read the full link, and never scan a code to receive money: in India, SBI's rule is that you never enter a PIN and never scan any code to receive money.
+
+QR codes are everywhere in India: the UPI sticker at the chai stall, the menu at a restaurant, the code on a bill, a parcel or a parking ticket. Most of the time you scan them with signal. But sometimes you're in a basement car park, on a train, or have run out of data, and you just want to know what a code says. And more and more often, the question isn't "can I scan it?" but "should I?"
+
+This guide covers both: how to read QR codes and barcodes offline on Android, and how to check a code before it costs you money.
+
+### How can a QR code be read without internet?
+
+A QR code isn't a link to a database. It's a small grid that stores its data directly, the way a printed page stores words. Denso Wave released the format in 1994, and the car industry first used it to track parts, long before most phones were online. Your phone's camera sees the pattern, and software on the phone turns it back into text.
+
+What happens next depends on what the code holds:
+
+- **Plain text, a name or a phone number:** readable offline, in full.
+- **A barcode on a product or book:** you'll see the number offline. Looking up what the product is needs a search, which needs internet.
+- **A website link:** you can read the link offline. Opening the page needs internet.
+- **A UPI payment code:** paying needs internet and your UPI app, because the payment goes through your bank.
+
+One catch: not every scanner app decodes on the phone. Some send the image or the result to a server. A simple test is to turn on **flight mode** and scan a code. If the app still shows the result, it's decoding on your phone.
+
+### Free ways to scan a QR code on Android
+
+Most Android phones can scan QR codes without installing anything. Whether these work offline varies by phone and app version, so try the flight-mode test.
+
+#### Your phone's camera
+
+1. Open the **Camera** app in normal photo mode.
+2. Point it at the code and hold still for a moment.
+3. Tap the link or the bubble that appears to see what the code contains.
+
+If nothing appears, look in the camera settings. On a Pixel, turn on **Camera scan suggestions**; on a Samsung Galaxy, turn on **Scan QR codes**.
+
+#### The Quick Settings scanner
+
+Swipe down from the top of the screen (with two fingers on a Samsung) and tap **Scan QR code**. If you don't see it, tap the pencil or edit button and add the tile. It opens a scanner straight away.
+
+#### Google Lens and Circle to Search
+
+Google Lens recognises QR codes when you point it at them. On phones with Circle to Search, you can also long-press the home button or the navigation bar and circle a code that's already on your screen, such as one in a WhatsApp message or a screenshot.
+
+#### Scannera: offline scanning with a history
+
+**Scannera**, our app, has a QR tab that reads QR codes and barcodes on your phone, with no account and no internet needed. When it reads a code, it shows the result first: you see the full text or link and choose what to do with it, so nothing opens on its own. You can copy or share the result, and recent scans are kept in a list on your phone, where you can copy, share or delete them, or clear the list. It can also create a QR code from any link or text, which is handy for sharing a website, a phone number or a note with family.
+
+The result appears first, with Copy and Share. Nothing opens until you choose to.
+
+To be honest about the limits: the free version of Scannera allows up to 3 code scans, and the one-time US$9.99 Pro upgrade makes them unlimited. If you only scan codes now and then, your phone's built-in camera is free and unlimited.
+
+### Is it safe to scan a QR code? Common QR code scams
+
+Scanning a code only reads it. The risk comes from what you do next: opening a link, entering a login, or paying. Fraudsters use that in a few common ways.
+
+- **"Scan to receive money."** You're selling something online and the "buyer" sends a QR code so you can "receive" the payment. Scanning it pays them instead. SBI's guide is blunt: "You never enter a PIN and you never scan any code, to receive money."
+- **Stickers over real codes.** A fraudster pastes their own code over a shop's or a parking meter's genuine one, so your payment goes to the wrong account. Both SBI and the US Federal Trade Commission warn about this.
+- **Fake websites.** A code on a poster, email, text or parking ticket opens a site that looks real and asks for your login or card details. The FTC's example: a message claiming your parcel couldn't be delivered, with a code to "reschedule".
+
+### How to check a QR code before you act
+
+1. **Read the link before opening it.** Use a scanner that shows the full link first. Check that the website name matches the business you expect, and watch for misspellings or long strings of random letters.
+2. **Check the name before you pay.** Your UPI app shows the receiver's name after you scan. If it isn't the shop or person in front of you, stop.
+3. **Look at the sticker.** A code stuck on top of another one, or one that looks peeled and re-stuck, is a warning sign.
+4. **Don't scan codes you weren't expecting** from texts, emails or strangers, especially ones that create urgency.
+5. **Never enter your PIN to receive money.** There are no exceptions.
+
+**If you've lost money:** act quickly. Call your bank, then report it on the national cybercrime helpline **1930** or at cybercrime.gov.in.
+
+### Frequently asked questions
+
+### Can you scan a QR code without internet?
+
+Yes. A QR code stores its information in the pattern itself, so a scanner that decodes on your phone can read it offline. Text and numbers appear straight away; opening a website link or making a payment still needs internet.
+
+### How do I know if my QR scanner works offline?
+
+Turn on flight mode and scan a code. If the app still shows what the code contains, it's decoding on your phone rather than on a server.
+
+### How do I scan a QR code on Android without an app?
+
+Open the Camera app and point it at the code, or swipe down and tap the Scan QR code tile in Quick Settings. Google Lens and Circle to Search can also read codes, including ones already on your screen.
+
+### Is it safe to scan a QR code for payment?
+
+Scanning to pay is safe if you check the receiver's name your UPI app shows before entering your PIN. Never scan a code or enter your PIN to receive money: receiving money never needs either.
+
+### How can I tell if a QR code is fake?
+
+Read the full link before opening it and check the website name, look for stickers placed over another code, check the payee name in your UPI app, and don't scan unexpected codes from texts, emails or strangers.
+
+### Can Scannera scan barcodes as well as QR codes?
+
+Yes. Scannera reads QR codes and barcodes on your phone without internet, shows the result before anything opens, and keeps a list of recent scans. The free version allows up to 3 code scans; Pro makes them unlimited.
+
+### Keep reading
+
+- [Are document scanner apps safe? – Where your scans go, and how to check any app.](https://scannera.in/blog/do-scanner-apps-upload-documents/)
+- [How to copy text from a photo on Android – Pull text out of images, signs and screenshots.](https://scannera.in/blog/copy-text-from-photo-android/)
+- [An offline scanner for Android – Scan documents, read text and QR codes with no internet.](https://scannera.in/offline-document-scanner-android/)
+
+**About the author.** The Scannera Team builds Scannera, a privacy-first document scanner for Android that scans, reads and signs documents on your phone, with no account and no uploads. Questions or corrections: scannera.support@gmail.com.
+
+### Sources
+
+1. [History of QR Code](https://www.qrcode.com/en/history/), DENSO WAVE. Checked 24 December 2026.
+2. [How do you scan QR codes on Android?](https://www.android.com/intl/en_in/articles/how-do-you-scan-qr-codes-on-android/), Android. Checked 24 December 2026.
+3. [Scan a QR code](https://support.google.com/pixelphone/answer/16561572?hl=en), Google Pixel Help. Checked 24 December 2026.
+4. [Ways to scan a QR code on your Galaxy phone or tablet](https://www.samsung.com/us/support/answer/ANS10001925/), Samsung. Checked 24 December 2026.
+5. [How to make safe payments through QR code with YONO SBI](https://sbi.bank.in/web/yono/blog/how-to-make-safe-payments-through-qr-code-with-yono-sbi), State Bank of India. Checked 24 December 2026.
+6. [Scammers hide harmful links in QR codes to steal your information](https://consumer.ftc.gov/consumer-alerts/2023/12/scammers-hide-harmful-links-qr-codes-steal-your-information), US Federal Trade Commission. Checked 24 December 2026.
 
 ---
 
