@@ -147,6 +147,15 @@ dummy text into the real generator and Scan result screens.
 
 Tags: `qr code for lost items, if found qr code, luggage tag qr code, qr code for keys, pet tag qr code, school bag qr code, make qr code offline, qr code generator app, scannera`.
 
+### Airplane mode test Short (`airplane_short.py` → `short-airplane-test.mp4`, 28 s)
+Step 1 airplane mode on (drawn quick settings), step 2 real generator makes the code, step 3 a friend
+scans it: TEST PASSED. Then online QR makers vs on-phone, uses, never expires. QRs decode to the text
+on the real screens.
+
+**Title:** I made a QR code in AIRPLANE MODE ✈️ (test) #shorts
+
+Tags: `qr code generator offline, make qr code without internet, offline qr code generator app, qr code for phone number, wifi password qr code, airplane mode test, private qr code generator, qr code maker android, scannera`.
+
 ## Channel setup (once)
 1. Banner: `out/channel-banner-2560x1440.png` (the text sits inside the 1546×423 area that shows on phones)
 2. Profile picture: `docs/assets/icon.png`

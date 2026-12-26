@@ -137,5 +137,14 @@
   "Whoever finds it just scans it with their phone, and calls you.",
   "It's made offline, never uploaded, and it never expires.",
   "Scannera. Free on Google Play."
+ ],
+ "short-airplane-test": [
+  "I turned on airplane mode, and made a QR code.",
+  "No Wi-Fi. No mobile data. Nothing.",
+  "Typed my details, tapped enter, and it's ready. Still offline.",
+  "My friend scans it, and sees everything. Test passed.",
+  "Online QR makers need the internet. Scannera doesn't. Nothing is uploaded.",
+  "Use it for your number, Wi-Fi password, address or notes. It never expires.",
+  "Scannera. Free on Google Play."
  ]
 }
