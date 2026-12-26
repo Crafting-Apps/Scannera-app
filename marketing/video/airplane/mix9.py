@@ -1,4 +1,4 @@
-# Sound for Short 9 (no voice, 30 s): tension through rounds 1-2 with a fail buzz on each, the beat drops when
+# Sound for Short 9 (30 s): voice-over from out/vo9-*.wav (tts9.py) over tension through rounds 1-2 with a fail buzz on each, the beat drops when
 # Scannera's round starts, success dings when the QR is made and read, ticks on the scoreboard. -> out/short-9-mix.wav
 import numpy as np, wave, os
 SR = 48000; T = 30.0; n = int(T * SR); rng = np.random.default_rng(9)
@@ -40,8 +40,22 @@ add(sfx, whoosh(.4), 22.9, .4)
 for k, at in enumerate((23.3, 23.7)): add(sfx, tone(300, .2, 14), at, .35)
 ding(24.1)                                                        # scoreboard winner
 add(sfx, whoosh(.5), 25.9, .45)
-mix = music * .8 + sfx; mix /= max(1e-9, np.abs(mix).max()) / .89
-f = np.ones(n); f[-int(.8 * SR):] = np.linspace(1, 0, int(.8 * SR)); mix *= f
+# voice-over (tts9.py): placed at its start time; music and effects duck under it
+import json
+def readwav(f):
+    with wave.open(f) as w:
+        x = np.frombuffer(w.readframes(w.getnframes()), '<i2').astype(float) / 32768; sr = w.getframerate()
+        if w.getnchannels() == 2: x = x[::2]
+    return np.interp(np.arange(int(len(x) * SR / sr)) * sr / SR, np.arange(len(x)), x)
+voice = np.zeros(n)
+if os.path.exists('out/vo9.json'):
+    for i, (st, d, txt) in enumerate(json.load(open('out/vo9.json'))): add(voice, readwav(f'out/vo9-{i}.wav'), st)
+    voice /= max(1e-9, np.abs(voice).max()) / .9
+env = np.convolve((np.abs(voice) > .02).astype(float), np.ones(int(.3 * SR)) / int(.3 * SR), 'same'); duck = 1 - .55 * np.clip(env * 3, 0, 1)
+music *= duck; sfx *= 1 - .35 * np.clip(env * 3, 0, 1)
+mix = voice + .45 * (music * .8 + sfx)
+mix /= max(1e-9, np.abs(mix).max()) / .89
+f = np.ones(n); f[-int(.25 * SR):] = np.linspace(1, 0, int(.25 * SR)); mix *= f
 os.makedirs('out', exist_ok=True)
 pcm = (np.stack([mix, mix], 1) * 32767).astype('<i2')
 with wave.open('out/short-9-mix.wav', 'wb') as w:
