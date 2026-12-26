@@ -1,14 +1,14 @@
-# Sound for Short 9 (no voice): tension until airplane mode goes on, a beat after, a pop when the QR
-# appears, a scan beep when phone 2 reads it, a chord on the end card. -> out/short-9-mix.wav
+# Sound for Short 9 (no voice, 30 s): tension through rounds 1-2 with a fail buzz on each, the beat drops when
+# Scannera's round starts, success dings when the QR is made and read, ticks on the scoreboard. -> out/short-9-mix.wav
 import numpy as np, wave, os
-SR = 48000; T = 25.0; n = int(T * SR); rng = np.random.default_rng(9)
+SR = 48000; T = 30.0; n = int(T * SR); rng = np.random.default_rng(9)
 def tt(s): return np.arange(int(s * SR)) / SR
 def nt(m): return 440 * 2 ** ((m - 69) / 12)
 def add(buf, x, at, g=1.0):
     s = int(at * SR); x = x[:max(0, n - s)]; buf[s:s + len(x)] += g * x
 def lp(x, k): return np.convolve(x, np.ones(k) / k, 'same')
 music = np.zeros(n); sfx = np.zeros(n)
-BPM = 120; beat = 60 / BPM; DROP = 2.5; END = 21.5
+BPM = 120; beat = 60 / BPM; DROP = 8.4; END = 26.0
 kick = np.sin(2 * np.pi * (50 + 90 * np.exp(-tt(.4) * 30)) * tt(.4)) * np.exp(-tt(.4) * 9)
 hat = np.diff(rng.standard_normal(int(.05 * SR)) * np.exp(-tt(.05) * 90), prepend=0)
 clap = rng.standard_normal(int(.18 * SR)) * np.exp(-tt(.18) * 22)
@@ -27,12 +27,19 @@ ts = tt(3.5); add(music, sum(np.sin(2 * np.pi * nt(m + 12) * ts) for m in [57, 6
 music = lp(music, 4)
 def whoosh(L=.45): x = lp(rng.standard_normal(int(L * SR)), 30); return x * np.sin(np.pi * tt(L) / L) ** 2
 def tone(f, L, d): return np.sin(2 * np.pi * f * tt(L)) * np.exp(-tt(L) * d)
-add(sfx, whoosh(), 2.2, .5)                                    # airplane mode on
-add(sfx, tone(1320, .25, 18) + .5 * tone(1980, .25, 22), 2.5, .35)
-add(sfx, tone(660, .18, 20), 9.5, .4); add(sfx, tone(990, .22, 16), 9.6, .4)   # QR appears
-add(sfx, whoosh(.35), 12.3, .35)
-add(sfx, tone(2000, .12, 30), 16.3, .45)                      # scan beep
-add(sfx, whoosh(.5), 21.3, .45)
+def buzz(L=.45):
+    t = tt(L); return (np.sign(np.sin(2 * np.pi * 110 * t)) + .6 * np.sign(np.sin(2 * np.pi * 116 * t))) * np.exp(-t * 4) * .5
+def ding(at): add(sfx, tone(1320, .4, 9) + .6 * tone(1760, .4, 11), at, .4); add(sfx, tone(1980, .5, 8), at + .09, .3)
+add(sfx, whoosh(), 2.5, .4); add(sfx, buzz(), 3.6, .45)          # round 1 fails
+add(sfx, whoosh(), 5.5, .4); add(sfx, buzz(), 6.6, .45)          # round 2 fails
+add(sfx, whoosh(.6), 8.1, .55)                                    # round 3: Scannera
+add(sfx, tone(1320, .25, 18) + .5 * tone(1980, .25, 22), 8.6, .3) # airplane mode chip
+ding(15.3)                                                        # QR made offline
+add(sfx, tone(2000, .12, 30), 20.0, .45); ding(20.2)              # read on phone 2
+add(sfx, whoosh(.4), 22.9, .4)
+for k, at in enumerate((23.3, 23.7)): add(sfx, tone(300, .2, 14), at, .35)
+ding(24.1)                                                        # scoreboard winner
+add(sfx, whoosh(.5), 25.9, .45)
 mix = music * .8 + sfx; mix /= max(1e-9, np.abs(mix).max()) / .89
 f = np.ones(n); f[-int(.8 * SR):] = np.linspace(1, 0, int(.8 * SR)); mix *= f
 os.makedirs('out', exist_ok=True)

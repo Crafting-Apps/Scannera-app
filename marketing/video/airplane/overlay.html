@@ -1,52 +1,145 @@
 <!DOCTYPE html><html><head><meta charset="utf-8">
-<!-- Short 9 overlay, 1080x1920, 25 s. Navy frame with a transparent phone-shaped hole: your two screen
-     recordings are placed under it by assemble.sh. Open with ?preview to see grey placeholders in the hole. -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Playfair+Display:wght@700;800&display=block" rel="stylesheet">
+<!-- Short 9 overlay, 1080x1920, 30 s: an "open challenge" in three rounds.
+     Round 1 online generator (no internet = no QR), round 2 phone camera (reads, doesn't make),
+     round 3 Scannera (real screen recordings under the phone-shaped hole, placed by assemble.sh).
+     Open with ?preview to see grey placeholders where the recordings go. -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=block" rel="stylesheet">
 <link rel="stylesheet" href="../common.css"><style>
-:root{--w:1080px;--h:1920px}
+:root{--w:1080px;--h:1920px;--red:#EF4444;--grn:#22C55E}
 body{background:transparent}
-.slot{position:absolute;left:190px;top:340px;width:700px;height:1556px;border-radius:64px;box-shadow:0 0 0 2400px var(--navy);outline:14px solid #05080F;outline-offset:0}
-.cap{position:absolute;left:50px;right:50px;top:64px;text-align:center;font:800 70px/1.08 "Playfair Display";opacity:0;animation:cin .35s ease var(--s) both,cout .3s ease var(--e) forwards}
-.cap.first{animation:cout .3s ease var(--e) forwards;opacity:1}
+.bg{position:absolute;inset:0;background:radial-gradient(900px 900px at 85% 5%,#1B2550,transparent 60%),radial-gradient(800px 800px at 0% 100%,#2A1A1A,transparent 60%),var(--navy)}
+.slot{position:absolute;left:190px;top:400px;width:700px;height:1480px;border-radius:64px;box-shadow:0 0 0 2400px var(--navy);outline:14px solid #05080F}
+.scene{position:absolute;inset:0;opacity:0;animation:sIn .25s ease var(--s) both,sOut .25s ease var(--e) forwards}
+.scene.first{opacity:1;animation:sOut .25s ease var(--e) forwards}
+.c{position:absolute;left:50px;right:50px;text-align:center}
+.kick{font:900 34px Inter;letter-spacing:.2em;color:var(--orange2)}
+.big{font:900 104px/1.02 "Playfair Display"}.big em,.mid em{font-style:normal;color:var(--orange2)}
+.mid{font:800 66px/1.08 "Playfair Display"}
+.sub{font:600 40px/1.35 Inter;color:#C9CFDF}
+.round{display:inline-block;font:900 30px Inter;letter-spacing:.18em;padding:10px 26px;border-radius:999px;background:#fff;color:var(--navy)}
+.stamp{position:absolute;width:250px;height:250px;border-radius:50%;display:grid;place-items:center;font:900 170px/1 Inter;color:#fff;box-shadow:0 20px 60px rgba(0,0,0,.5);
+  animation:stamp .45s cubic-bezier(.34,1.56,.64,1) var(--d) both}
+.stamp.x{background:var(--red)}.stamp.ok{background:var(--grn)}
+@keyframes stamp{from{opacity:0;transform:scale(2.2) rotate(-25deg)}to{opacity:1;transform:rotate(-8deg)}}
+.verdict{position:absolute;left:50px;right:50px;text-align:center;font:800 54px/1.15 Inter;animation:fu .5s cubic-bezier(.22,.61,.36,1) var(--d) both}
+.verdict.r{color:#FCA5A5}.verdict.g{color:#86EFAC}
+.illus{position:absolute;right:40px;bottom:30px;font:600 24px Inter;color:rgba(250,246,239,.5)}
+/* hook */
+.plane{width:220px;height:220px;margin:0 auto 40px;border-radius:50%;background:var(--orange);display:grid;place-items:center;box-shadow:0 0 0 18px rgba(232,80,15,.25),0 0 0 40px rgba(232,80,15,.1)}
+.plane svg{width:130px;height:130px}
+.status{display:flex;gap:24px;justify-content:center;margin-top:44px}
+.st{font:800 34px Inter;padding:14px 28px;border-radius:999px;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.18);text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:5px}
+/* round 1: browser */
+.browser{position:absolute;left:110px;right:110px;top:520px;height:880px;border-radius:40px;background:#F3F4F6;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5);color:#374151}
+.urlbar{height:110px;background:#E5E7EB;display:flex;align-items:center;padding:0 34px}
+.urlbar span{flex:1;height:64px;border-radius:32px;background:#fff;font:600 30px/64px Inter;padding:0 30px;color:#6B7280}
+.off{text-align:center;padding:120px 60px 0}
+.off svg{width:160px;height:160px}
+.off h3{font:800 50px Inter;margin:36px 0 18px;color:#111827}.off p{font:500 32px/1.4 Inter;color:#6B7280}
+.fakebtn{margin:50px auto 0;width:420px;height:90px;border-radius:20px;background:#D1D5DB;font:700 34px/90px Inter;color:#9CA3AF}
+/* round 2: camera */
+.cam{position:absolute;left:190px;top:520px;width:700px;height:880px;border-radius:50px;background:#111827;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.cam .qr{position:absolute;left:200px;top:250px;width:300px;height:300px;background:#fff;padding:24px}
+.cam .br{position:absolute;left:170px;top:220px;width:360px;height:360px}
+.cam .shutter{position:absolute;left:50%;bottom:60px;width:130px;height:130px;margin-left:-65px;border-radius:50%;border:9px solid #fff}
+.cam .lbl{position:absolute;left:0;right:0;top:620px;text-align:center;font:700 32px Inter;color:#93C5FD}
+.nomake{position:absolute;left:0;right:0;top:40px;text-align:center}
+.nomake span{display:inline-block;font:800 36px Inter;padding:14px 30px;border-radius:999px;background:rgba(239,68,68,.15);color:#FCA5A5;border:3px dashed #EF4444}
+/* round 3 captions over the phone */
+.cap{top:70px;font:800 66px/1.08 "Playfair Display"}
 .cap em{font-style:normal;color:var(--orange2)}
-@keyframes cin{from{opacity:0;transform:translateY(24px) scale(.96)}to{opacity:1;transform:none}}
-@keyframes cout{to{opacity:0;transform:translateY(-16px)}}
-.chip{position:absolute;left:50%;top:256px;transform:translateX(-50%);display:flex;align-items:center;gap:14px;padding:12px 30px;border-radius:999px;background:var(--orange);font:800 32px Inter;letter-spacing:.08em;color:#fff;
-  opacity:0;animation:chin .5s cubic-bezier(.34,1.56,.64,1) 2.4s both,cout .3s ease 21.3s forwards;box-shadow:0 10px 30px rgba(0,0,0,.4)}
-@keyframes chin{from{opacity:0;transform:translateX(-50%) scale(.6)}to{opacity:1;transform:translateX(-50%)}}
+.chip{position:absolute;left:50%;top:300px;transform:translateX(-50%);display:flex;align-items:center;gap:14px;padding:12px 30px;border-radius:999px;background:var(--orange);font:800 32px Inter;letter-spacing:.08em;color:#fff;white-space:nowrap}
 .chip svg{width:34px;height:34px}
-.ph{position:absolute;left:190px;top:340px;width:700px;height:1556px;border-radius:64px;display:grid;place-items:center;text-align:center;font:700 40px/1.3 Inter;color:#3A4566;opacity:0;animation:sIn .2s var(--s) both,sOut .2s var(--e) forwards}
+.okpill{position:absolute;left:50%;top:300px;transform:translateX(-50%);display:flex;align-items:center;gap:14px;padding:12px 30px;border-radius:999px;background:var(--grn);font:800 32px Inter;color:#05230F;white-space:nowrap;animation:pop .5s cubic-bezier(.34,1.56,.64,1) var(--d) both}
+/* scoreboard */
+.board{position:absolute;left:70px;right:70px;top:560px;display:flex;flex-direction:column;gap:30px}
+.row{display:flex;align-items:center;gap:30px;padding:34px 40px;border-radius:34px;background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.12);animation:fl .5s cubic-bezier(.22,.61,.36,1) var(--d) both}
+.row.win{background:rgba(34,197,94,.12);border:4px solid var(--grn);transform-origin:center}
+.row b{flex:1;font:800 50px/1.1 Inter}.row small{display:block;font:600 32px Inter;color:#A3ABC2;margin-top:8px}
+.mk{width:110px;height:110px;border-radius:50%;display:grid;place-items:center;font:900 70px Inter;color:#fff;flex:none}
+.mk.x{background:var(--red)}.mk.ok{background:var(--grn)}
+/* end */
+.end{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;text-align:center}
+.end>*{animation:fu .6s cubic-bezier(.22,.61,.36,1) var(--d) both}
+.end .chal{font:900 34px Inter;letter-spacing:.2em;color:#fff;background:var(--red);padding:12px 30px;border-radius:12px;transform:rotate(-2deg)}
+.end .q{font:800 74px/1.08 "Playfair Display";max-width:940px}.end .q em{font-style:normal;color:var(--orange2)}
+.end .cm{font:600 38px Inter;color:#C9CFDF}
+.end .app{display:flex;align-items:center;gap:26px;margin-top:30px}
+.end .app img{width:130px;height:130px;border-radius:32px}
+.end .app b{font:800 76px "Playfair Display"}
+.end .btn{font-size:48px;padding:28px 60px}
+.end .url{font:600 30px Inter;color:var(--muted)}
+.ph{position:absolute;left:190px;top:400px;width:700px;height:1480px;border-radius:64px;display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 44px/1.3 Inter;color:#3A4566;text-align:center;opacity:0;animation:sIn .1s var(--s) both,sOut .1s var(--e) forwards}
 .ph.a{background:linear-gradient(160deg,#D9DEE8,#B9C2D3)}.ph.b{background:linear-gradient(160deg,#E8E0D4,#CFC3B1)}
-.ph small{display:block;font:600 28px Inter;margin-top:14px;color:#5A6585}
-.ph.first{opacity:1;animation:sOut .2s var(--e) forwards}
-.end{position:absolute;inset:0;background:radial-gradient(900px 900px at 80% 10%,#1B2550,transparent 60%),radial-gradient(800px 800px at 0% 100%,#2A1A1A,transparent 60%),var(--navy);opacity:0;animation:sIn .5s ease 21.5s both;
-  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;text-align:center}
-.end img{width:200px;height:200px;border-radius:48px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
-.end h2{font:800 110px "Playfair Display"}
-.end p{font:600 44px/1.3 Inter;color:#C9CFDF;max-width:860px}
-.end .btn{font-size:48px;padding:28px 56px}
-.end .pill{display:flex;gap:12px;align-items:center;font:700 34px Inter;color:var(--orange2);border:3px solid rgba(255,122,51,.6);padding:12px 28px;border-radius:999px}
-.end .url{font:600 32px Inter;color:var(--muted)}
-.end>*{animation:fu .7s cubic-bezier(.22,.61,.36,1) var(--d) both}
+.ph small{font:600 28px/1.4 Inter;margin-top:16px;color:#5A6585}
 </style></head><body>
-<div class="ph a first" style="--e:12.5s">Clip A<small>Phone 1 screen recording<br>airplane mode on → make the QR</small></div>
-<div class="ph b" style="--s:12.5s;--e:21.5s">Clip B<small>Phone 2 screen recording<br>also in airplane mode → scan it</small></div>
+<svg width="0" height="0" style="position:absolute"><symbol id="pl" viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></symbol></svg>
+
+<div class="ph a" style="--s:8.4s;--e:18s">Clip A<small>Phone 1 screen recording<br>airplane mode on → make the QR</small></div>
+<div class="ph b" style="--s:18s;--e:23s">Clip B<small>Phone 2 screen recording<br>airplane mode on → scan it</small></div>
 <div class="slot"></div>
-<div class="cap first" style="--e:2.4s">Can you make a QR code<br>with <em>NO internet?</em></div>
-<div class="cap" style="--s:2.7s;--e:5.2s">Wi-Fi off.<br>Mobile data <em>off.</em></div>
-<div class="cap" style="--s:5.4s;--e:9.2s">Type anything:<br>a number, a note, <em>a link</em></div>
-<div class="cap" style="--s:9.4s;--e:12.2s">QR made <em>on the phone</em></div>
-<div class="cap" style="--s:12.4s;--e:16.0s">Now scan it with<br>another phone. <em>Also offline.</em></div>
-<div class="cap" style="--s:16.2s;--e:19.6s">It reads it.<br><em>Still no internet.</em></div>
-<div class="cap" style="--s:19.8s;--e:21.4s">Nothing uploaded.<br><em>No account.</em></div>
-<div class="chip"><svg viewBox="0 0 24 24" fill="#fff"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg>AIRPLANE MODE ON</div>
-<div class="end">
-  <img src="../../../docs/assets/icon.png" style="--d:21.7s" alt="">
-  <h2 style="--d:21.85s">Scannera</h2>
-  <p style="--d:22.0s">Offline QR code maker &amp; scanner.<br>Plus a document scanner.</p>
-  <div class="pill" style="--d:22.2s"><svg width="34" height="34" viewBox="0 0 24 24" fill="#FF7A33"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg>Works in airplane mode</div>
-  <div class="btn" style="--d:22.4s">Free on Google Play</div>
-  <div class="url" style="--d:22.6s">scannera.in</div>
+
+<!-- round 3 captions (over the real footage) -->
+<div class="c cap scene" style="--s:8.4s;--e:11.6s"><span class="round" style="font-size:28px;margin-bottom:14px">ROUND 3 · SCANNERA</span><br>Same test. <em>Airplane mode on.</em></div>
+<div class="c cap scene" style="--s:11.6s;--e:15.2s">Type anything:<br>a number, a note, <em>a link</em></div>
+<div class="c cap scene" style="--s:15.2s;--e:18s">QR code made.<br><em>No internet.</em></div>
+<div class="c cap scene" style="--s:18s;--e:23s">Another phone, also offline,<br><em>reads it.</em></div>
+<div class="scene" style="--s:8.6s;--e:15.2s"><div class="chip"><svg fill="#fff"><use href="#pl"/></svg>AIRPLANE MODE ON</div></div>
+<div class="scene" style="--s:15.2s;--e:23s"><div class="okpill" style="--d:15.3s">✓ WORKS OFFLINE</div></div>
+
+<!-- hook -->
+<div class="scene first" style="--e:2.6s"><div class="bg"></div>
+  <div class="c" style="top:330px"><div class="kick">OPEN CHALLENGE</div></div>
+  <div class="c" style="top:450px"><div class="plane"><svg fill="#fff"><use href="#pl"/></svg></div>
+    <div class="big">No internet.<br>Can your phone<br><em>make a QR code?</em></div>
+    <div class="status"><span class="st">Wi-Fi</span><span class="st">Mobile data</span></div></div>
+</div>
+
+<!-- round 1 -->
+<div class="scene" style="--s:2.6s;--e:5.6s"><div class="bg"></div>
+  <div class="c" style="top:150px"><span class="round">ROUND 1</span></div>
+  <div class="c mid" style="top:250px">Online QR generator</div>
+  <div class="browser"><div class="urlbar"><span>qr-generator.example</span></div>
+    <div class="off"><svg viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" stroke-width="1.8" stroke-linecap="round"><path d="M2 8.8a15 15 0 0 1 20 0M5 12.6a10 10 0 0 1 14 0M8.5 16.4a5 5 0 0 1 7 0"/><circle cx="12" cy="20" r="1" fill="#9CA3AF"/><path d="M3 3l18 18" stroke="#EF4444" stroke-width="2.2"/></svg>
+      <h3>You're offline</h3><p>Check your Wi-Fi or<br>mobile data connection.</p><div class="fakebtn">Generate QR</div></div></div>
+  <div class="stamp x" style="--d:3.6s;left:740px;top:1250px">✕</div>
+  <div class="verdict r" style="--d:3.9s;top:1560px">No internet = no QR code</div>
+  <div class="illus">Illustration</div>
+</div>
+
+<!-- round 2 -->
+<div class="scene" style="--s:5.6s;--e:8.4s"><div class="bg"></div>
+  <div class="c" style="top:150px"><span class="round">ROUND 2</span></div>
+  <div class="c mid" style="top:250px">Your phone's camera</div>
+  <div class="cam">
+    <svg class="qr" viewBox="0 0 21 21" shape-rendering="crispEdges"><path fill="#0A1022" d="M0 0h7v7H0zM14 0h7v7h-7zM0 14h7v7H0z"/><path fill="#fff" d="M1 1h5v5H1zM15 1h5v5h-5zM1 15h5v5H1z"/><path fill="#0A1022" d="M2 2h3v3H2zM16 2h3v3h-3zM2 16h3v3H2zM8 0h1v2H8zM10 1h2v1h-2zM9 3h3v1H9zM8 5h1v3H8zM10 6h2v2h-2zM0 8h2v1H0zM3 8h3v1H3zM13 8h2v2h-2zM17 8h3v1h-3zM1 10h2v2H1zM5 10h3v1H5zM9 9h3v3H9zM15 11h2v1h-2zM18 10h3v2h-3zM8 13h2v2H8zM11 13h3v1h-3zM16 13h2v3h-2zM9 16h1v3H9zM11 15h3v2h-3zM19 14h2v2h-2zM12 18h4v1h-4zM8 20h3v1H8zM17 17h1v4h-1zM19 18h2v3h-2z"/></svg>
+    <svg class="br" viewBox="0 0 360 360" fill="none" stroke="#93C5FD" stroke-width="10" stroke-linecap="round"><path d="M5 70V5h65M290 5h65v65M5 290v65h65M355 290v65h-65"/></svg>
+    <div class="lbl">QR code detected</div><div class="shutter"></div>
+    <div class="nomake"><span>No "Create QR" button</span></div>
+  </div>
+  <div class="stamp x" style="--d:6.6s;left:740px;top:1250px">✕</div>
+  <div class="verdict r" style="--d:6.9s;top:1560px">Reads QR codes.<br>Can't make one.</div>
+</div>
+
+<!-- scoreboard -->
+<div class="scene" style="--s:23s;--e:26s"><div class="bg"></div>
+  <div class="c" style="top:200px"><div class="kick">RESULT · AIRPLANE MODE</div></div>
+  <div class="c mid" style="top:270px">Make a QR code offline</div>
+  <div class="board">
+    <div class="row" style="--d:23.3s"><b>Online generator<small>needs internet</small></b><div class="mk x">✕</div></div>
+    <div class="row" style="--d:23.7s"><b>Phone camera<small>only reads codes</small></b><div class="mk x">✕</div></div>
+    <div class="row win" style="--d:24.1s"><b>Scannera<small>makes and reads, offline</small></b><div class="mk ok">✓</div></div>
+  </div>
+</div>
+
+<!-- end: the challenge + CTA -->
+<div class="scene end" style="--s:26s;--e:99s"><div class="bg" style="z-index:-1"></div>
+  <div class="chal" style="--d:26.1s">YOUR TURN</div>
+  <div class="q" style="--d:26.25s">Airplane mode on.<br>Can <em>your</em> app do it?</div>
+  <div class="cm" style="--d:26.45s">Comment ✈ if it worked</div>
+  <div class="app" style="--d:26.7s"><img src="../../../docs/assets/icon.png" alt=""><b>Scannera</b></div>
+  <div class="btn" style="--d:26.9s">Free on Google Play</div>
+  <div class="url" style="--d:27.1s">Offline QR maker, scanner and document scanner</div>
 </div>
 <script>if(!location.search.includes('preview'))document.querySelectorAll('.ph').forEach(e=>e.remove())</script>
 </body></html>

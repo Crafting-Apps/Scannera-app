@@ -69,22 +69,22 @@ Add to the description: `Full guide: https://scannera.in<link>?utm_source=youtub
 - **Description:** A creased, shadowy paper becomes a clean, straight scan, then the text (even Hindi) is copied out, all on the phone, offline, with no account. Scannera is free on Google Play. #documentscanner #android #pdf
 
 ### Short 9: airplane mode challenge (made to get downloads)
-`short-9-airplane-qr.mp4`, 25 s, no voice, works muted. Real screen recordings inside a phone frame, so the proof is genuine. Sources: `video/airplane/` (overlay.html → render-alpha.js, mix9.py, assemble.sh). Draft with placeholders: `video/airplane/out/short-9-draft.mp4`.
+`short-9-airplane-qr.mp4`, 30 s, no voice, works muted. An open challenge in three rounds, all with no internet: **1. online QR generator** (the site can't load: no internet, no QR), **2. the phone's camera** (reads QR codes, has no way to make one), **3. Scannera** (real screen recordings: it makes the code, and a second offline phone reads it). Then a scoreboard (✕ ✕ ✓) and the challenge: "Airplane mode on. Can *your* app do it? Comment ✈ if it worked." Rounds 1–2 are illustrations (generic site, no brand, labelled). We don't claim other apps can't do it, only what's true of websites and camera apps. Sources: `video/airplane/` (overlay.html → render-alpha.js, mix9.py, assemble.sh). Draft with placeholders: `video/airplane/out/short-9-draft.mp4`.
 
 **Before recording (both phones):** clear notifications, turn on Do Not Disturb, set the battery saver off so the screen recorder doesn't stutter, and use Android's own screen recorder (it works offline). Turn airplane mode on *on camera*, and check that Wi-Fi and Bluetooth also show as off.
 
-**Clip A, phone 1 (about 15–20 s of screen recording):**
+**Clip A, phone 1 (keep it quick, about 10–15 s):**
 1. Start on the home screen. Swipe down Quick Settings, tap **Airplane mode**, and pause 1 s so the plane icon shows in the status bar.
 2. Open Scannera → QR code generator.
 3. Type a short message, for example: `Chai at 5? Bring the notes. 9876500000` (a made-up number).
 4. Create the QR and hold on it for 2 s.
 
-**Clip B, phone 2 (about 8–10 s):** airplane mode already on and visible in the status bar → Scannera → Scan QR → point at phone 1's code → hold on the result for 2 s.
+**Clip B, phone 2 (about 5–7 s):** airplane mode already on and visible in the status bar → Scannera → Scan QR → point at phone 1's code → hold on the result for 2 s.
 
-**Build:** `./assemble.sh clipA.mp4 A_IN A_OUT clipB.mp4 B_IN B_OUT` (seconds in each recording). Clip A fills 0–12.5 s and clip B fills 12.5–20 s; longer parts are sped up to fit, so keep each under about 2x.
+**Build:** `./assemble.sh clipA.mp4 A_IN A_OUT clipB.mp4 B_IN B_OUT` (seconds in each recording). Clip A fills 8.4–18 s and clip B fills 18–23 s; longer parts are sped up to fit, so keep each under about 2x.
 
-- **Title:** Offline QR Code Generator App: Airplane Mode Test #shorts (alt: QR code kaise banaye bina internet ke #shorts)
-- **Description:** Wi-Fi off, mobile data off, airplane mode on. Make a QR code from any text or link on your phone, then read it with another phone that's offline too. Nothing uploaded, no account. Scannera is free on Google Play. #qrcode #android #airplanemode
+- **Title:** Airplane Mode Challenge: Can Your Phone Make a QR Code? #shorts (alt: QR code kaise banaye bina internet ke #shorts)
+- **Description:** Open challenge: Wi-Fi off, mobile data off, airplane mode on. Can your phone make a QR code? Online generators need internet and camera apps only read codes. Scannera makes a QR code from any text or link on your phone, and another offline phone reads it. Try it and comment ✈ if your app passed. Nothing uploaded, no account. Scannera is free on Google Play. #qrcode #android #airplanemode
 - **Pinned comment:** Get Scannera: https://play.google.com/store/apps/details?id=com.craftingapps.scannera
 - **Don't say:** "100% secure". Anyone who sees a QR code can read it, so don't put passwords in codes you post.
 
