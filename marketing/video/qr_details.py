@@ -39,7 +39,7 @@ CSS = """
 .qrcover{position:absolute;left:38px;top:360px;width:364px;height:363px;background:#F1E9DE;animation:unveil .8s cubic-bezier(.6,0,.4,1) var(--d) both}
 .qrcover::after{content:"";position:absolute;left:-10px;right:-10px;bottom:-6px;height:8px;border-radius:4px;background:#FF7A33;box-shadow:0 0 24px 8px rgba(255,122,51,.6)}
 @keyframes unveil{from{clip-path:inset(0 0 0 0)}to{clip-path:inset(100% 0 0 0)}}
-.tap{position:absolute;left:220px;top:240px;width:20px;height:20px;margin:-10px;border-radius:50%;border:8px solid #FF7A33;opacity:0;animation:ring .6s ease-out var(--d) both}
+.tap{position:absolute;left:220px;top:240px;width:20px;height:20px;margin:-10px;border-radius:50%;border:8px solid #FF7A33;opacity:0;animation:ring .6s ease-out var(--d) forwards}
 @keyframes ring{0%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(6)}}
 .glowbox{position:absolute;left:22px;right:22px;top:590px;height:66px;border:6px solid #FF7A33;border-radius:20px;box-shadow:0 0 30px rgba(255,122,51,.6);animation:lockb .45s ease-out var(--d) both}
 @keyframes lockb{from{opacity:0;transform:scale(1.15)}to{opacity:1;transform:none}}

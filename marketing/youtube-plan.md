@@ -138,6 +138,15 @@ stated). Real crop, pages and share screens; generic share sheet with no brand l
 
 Tags: `how to scan documents on phone, scan documents without cyber cafe, scan and send pdf on whatsapp, make pdf on phone, scan multiple pages into one pdf, document scanner app, cyber cafe, scannera`.
 
+### "If found, scan me" Short (`found_short.py` → `short-if-found.mp4`, 26 s)
+QR tag with "If found, please call" for bags, keys, school bags, pet collars. Made offline with the QR
+generator (Pro). Every QR on screen decodes to the dummy text. Screens: `found_screens.py` swaps the
+dummy text into the real generator and Scan result screens.
+
+**Title:** Put this QR on your bag 🎒 (if you ever lose it) #shorts
+
+Tags: `qr code for lost items, if found qr code, luggage tag qr code, qr code for keys, pet tag qr code, school bag qr code, make qr code offline, qr code generator app, scannera`.
+
 ## Channel setup (once)
 1. Banner: `out/channel-banner-2560x1440.png` (the text sits inside the 1546×423 area that shows on phones)
 2. Profile picture: `docs/assets/icon.png`
