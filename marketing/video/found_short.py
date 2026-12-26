@@ -9,7 +9,7 @@ import json
 from shortkit import scene, end_card, timeline, write
 
 NAME = "short-if-found"
-ST, TOTAL = timeline(NAME, [3.0, 2.0, 4.6, 3.6, 3.4, 3.2, 3.0])
+ST, TOTAL = timeline(NAME, [2.6, 2.6, 4.6, 3.6, 3.4, 3.2, 3.0])
 Q = json.load(open('src/qr-found.json'))['m']
 
 
@@ -37,6 +37,11 @@ CSS = """
 .qmark{position:absolute;left:640px;top:640px;font:900 150px Inter;color:#FF5A4E;animation:bob .6s ease-in-out infinite alternate}
 @keyframes bob{to{transform:translateY(-20px) rotate(10deg)}}
 .hint{position:absolute;left:0;right:0;top:1360px;text-align:center;font:800 44px Inter;color:#FCA5A5}
+/* hook extras */
+.sub2{position:absolute;left:0;right:0;top:430px;text-align:center;font:800 46px Inter;color:#FCA5A5}
+.tag.glowt{box-shadow:0 0 0 8px #FF7A33,0 0 90px rgba(255,122,51,.75),0 40px 70px rgba(0,0,0,.6)}
+.arrow{position:absolute;left:40px;top:700px;font:900 240px Inter;color:#FFD23F;text-shadow:0 0 40px rgba(255,210,63,.6);transform:rotate(-15deg);animation:poke2 .5s ease-in-out infinite alternate}
+@keyframes poke2{to{transform:rotate(-15deg) translateX(30px)}}
 /* tag */
 .tag{position:absolute;left:300px;top:470px;width:480px;padding:30px 30px 26px;border-radius:30px;background:#FBF8F2;box-shadow:0 40px 70px rgba(0,0,0,.6);text-align:center;transform-origin:50% -60px;
  animation:swingtag 1.6s ease-in-out var(--d) infinite alternate}
@@ -78,15 +83,16 @@ CSS = """
 """
 
 parts = []
-# 0 hook at frame 0: a lonely bag on the belt
-parts.append(scene(ST, 0, f'''<div class="meme">Lost your bag? 😟<br>It can&rsquo;t <em>call you back</em></div>
+# 0 hook at frame 0: the payoff up front, the tag on the bag with an arrow
+parts.append(scene(ST, 0, f'''<div class="meme" style="font-size:84px;top:210px">Put <em>THIS</em> on<br>your bag 🎒</div>
+<div class="sub2">before you ever lose it…</div>
+<div class="bag" style="top:900px"><div class="handle"></div><div class="body"></div></div>
+<div class="tagwrap"><div class="tag glowt" style="top:560px;--d:0s"><div class="hole"></div><div class="lbl">IF FOUND, SCAN ME</div><div class="q">{qr(300)}</div></div></div>
+<div class="arrow">➜</div>''', "first"))
+# 1 why: a lost bag cannot call you back
+parts.append(scene(ST, 1, f'''<div class="meme">A lost bag can&rsquo;t<br><em>call you back</em> 😟</div>
 <div class="bag lone"><div class="handle"></div><div class="body"></div></div><div class="qmark">?</div><div class="belt"></div>
-<div class="hint">no name · no number · no way home</div>''', "first"))
-# 1 unless it has this tag (a real, scannable code)
-s = ST[1]
-parts.append(scene(ST, 1, f'''<div class="meme">Unless it has <em>this</em> 👇</div>
-<div class="bag" style="top:860px"><div class="handle"></div><div class="body"></div></div>
-<div class="tagwrap" style="--d:{s + .1:.2f}s"><div class="tag" style="--d:{s:.2f}s"><div class="hole"></div><div class="lbl">IF FOUND, SCAN ME</div><div class="q">{qr(330)}</div></div></div>'''))
+<div class="hint">no name · no number · no way home</div>'''))
 # 2 make it: real generator, typing, Enter, QR wipes in, airplane mode on
 s = ST[2]
 parts.append(scene(ST, 2, f'''<div class="meme">Make it in <em>10 seconds</em></div>
