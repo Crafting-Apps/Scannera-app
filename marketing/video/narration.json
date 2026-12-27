@@ -146,5 +146,14 @@
   "Online QR makers need the internet. Scannera doesn't. Nothing is uploaded.",
   "Use it for your number, Wi-Fi password, address or notes. It never expires.",
   "Scannera. Free on Google Play."
+ ],
+ "short-qr-chat": [
+  "No internet? No problem. We texted with QR codes.",
+  "Both phones in airplane mode.",
+  "I typed, lunch at one, and Scannera turned it into a QR code.",
+  "My friend scanned it. Message received.",
+  "Then replied the same way. Type, scan, read.",
+  "Scannera scans and makes QR codes with no internet. And every scan is saved.",
+  "Scannera. Free on Google Play."
  ]
 }

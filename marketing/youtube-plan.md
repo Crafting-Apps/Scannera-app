@@ -156,6 +156,14 @@ on the real screens.
 
 Tags: `qr code generator offline, make qr code without internet, offline qr code generator app, qr code for phone number, wifi password qr code, airplane mode test, private qr code generator, qr code maker android, scannera`.
 
+### QR chat Short (`qrchat_short.py` → `short-qr-chat.mp4`, 26 s)
+"No internet? We texted with QR codes 😂": two phones in airplane mode trade messages as QR codes,
+showing the offline scanner and generator. Screens from `chat_screens.py`; the codes decode.
+
+**Title:** No internet? We texted with QR codes 😂✈️ #shorts
+
+Tags: `offline qr code scanner, offline qr code generator, qr code without internet, qr scanner app, qr code maker android, airplane mode, qr code message, text to qr code, scannera`.
+
 ## Channel setup (once)
 1. Banner: `out/channel-banner-2560x1440.png` (the text sits inside the 1546×423 area that shows on phones)
 2. Profile picture: `docs/assets/icon.png`
