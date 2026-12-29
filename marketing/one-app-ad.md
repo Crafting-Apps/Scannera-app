@@ -78,3 +78,44 @@ How many scanner apps are on your phone? 👇
 1. "Delete 2 apps right now. 🗑️" (show three icons, two get deleted)
 2. "Your phone has 3 scanner apps. It only needs 1." (icons counting down 3 → 1)
 3. "POV: you open 3 apps just to scan one thing 😩" (meme caption over app switching)
+
+---
+
+# Studio cut (`video/oneapp_studio.py` → `out/short-one-app-studio.mp4`, 38 s)
+
+A premium, minimal version of the same ad, directed like a flagship product film.
+
+## Self-review of the first cut, and what changed
+| Problem in the first cut | Studio cut |
+|---|---|
+| Too much per frame (caption + phone + pill + emoji) | One idea per shot: one word, one line, one screen |
+| Emojis and ALL-CAPS captions feel cheap and shouty | Sentence-case type, tight tracking, a blur-in reveal, no emojis |
+| A flash, punch zoom and shake on every cut | Cross-fades, a slow rise and a gentle push-in |
+| Phone only 40% wide, real screens hard to read | Hero phone about 57% wide; the real screen is readable |
+| Drawn barcode next to real screens broke trust | Only real screens; barcodes are mentioned, not faked |
+| Busy blue/orange background | Black stage, one warm glow, orange used only for accents |
+| Crowded end card (4 icons, slogan, badge, fine print) | Icon, name, slogan, "Free to start", badge, fine print |
+| Constant voiceover | Short lines with pauses: "Scan. Read. Make. Keep. Offline." |
+
+## Structure
+| Time | Shot | Words on screen | Voice |
+|---|---|---|---|
+| 0:00 | Three line-icon tiles (Scan · Read · Make) | Three apps. / Just to scan? | "Three apps. Just to scan?" |
+| 0:04 | Tiles merge into the Scannera icon | Or just one. / Scannera | "Or just one. Scannera." |
+| 0:08 | Real crop screen → real Pages screen | Scan. / Any document, into a clean PDF. | "Scan any document, into a clean PDF." |
+| 0:14 | Real QR scan result, result outlined | Read. / QR codes and barcodes. Instantly. | "Read QR codes and barcodes. Instantly." |
+| 0:19 | Real generator: text types in, the code wipes in | Make. / Your own QR codes. | "Make your own QR codes." |
+| 0:24 | Real Recent scans, the latest scan outlined | Keep. / Every scan, saved. | "Every scan, saved." |
+| 0:28 | A thin airplane line icon on black | Offline. / No internet needed. It all stays on your phone. | "And it all works offline. Right on your phone." |
+| 0:33 | Icon, name, slogan, badge | One app. Everything scanned. · Free to start | "Scannera. One app. Everything scanned. Free to start, on Google Play." |
+
+## Which to post
+- **Studio cut:** brand feel, the Instagram grid, Facebook, ads, and the website or Play Store promo video.
+- **First cut (energetic):** YouTube Shorts, where loud hooks keep people watching.
+- Run both for a week and keep the one with better 3-second hold and swipe-away rates.
+
+## Next ideas for the studio style
+1. Film one real hand-held shot: a phone scanning a real page on a desk, in daylight. Nothing beats real footage.
+2. Record the real app (Android screen recorder) for the Scan, Read and Make shots, instead of stills with motion.
+3. Send a real barcode-scan screenshot so "Read." can show a barcode result too.
+4. Make a 15 s cut for ads: Three apps → Or just one → Scan/Read/Make (1.5 s each) → end card.
