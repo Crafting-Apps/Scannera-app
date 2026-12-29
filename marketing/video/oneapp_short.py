@@ -201,6 +201,19 @@ def home_screen():
     return f'<div class="home"><div class="clk">10:30</div><div class="dt">Monday</div>{"".join(icons)}</div>'
 
 
+# Matching line icons for the end card (cream strokes, orange accents), 80x80
+_FIND = lambda x, y: f'<rect x="{x}" y="{y}" width="16" height="16" rx="3" fill="none" stroke="#F5EFE6" stroke-width="4"/><rect x="{x+5}" y="{y+5}" width="6" height="6" fill="#F5EFE6"/>'
+_MINIQR = lambda ox, oy: (_FIND(ox, oy) + _FIND(ox + 30, oy) + _FIND(ox, oy + 30)
+    + "".join(f'<rect x="{ox+a}" y="{oy+b}" width="6" height="6" fill="#F5EFE6"/>' for a, b in [(32, 32), (40, 32), (32, 40), (24, 0), (24, 10), (0, 24), (10, 24), (24, 24), (40, 22)]))
+_CORNERS = '<path d="M6 22V10a4 4 0 0 1 4-4h12M58 6h12a4 4 0 0 1 4 4v12M74 58v12a4 4 0 0 1-4 4H58M22 74H10a4 4 0 0 1-4-4V58" fill="none" stroke="#FF7A33" stroke-width="5" stroke-linecap="round"/>'
+ICONS = {
+ "doc": '<svg viewBox="0 0 80 80" width="80" height="80"><path d="M20 8h28l16 16v46a4 4 0 0 1-4 4H20a4 4 0 0 1-4-4V12a4 4 0 0 1 4-4z" fill="none" stroke="#F5EFE6" stroke-width="5" stroke-linejoin="round"/><path d="M48 8v16h16" fill="none" stroke="#F5EFE6" stroke-width="5" stroke-linejoin="round"/><path d="M26 40h28M26 50h28M26 60h18" stroke="#FF7A33" stroke-width="5" stroke-linecap="round"/></svg>',
+ "qrscan": f'<svg viewBox="0 0 80 80" width="80" height="80">{_CORNERS}{_MINIQR(17, 17)}</svg>',
+ "barcode": '<svg viewBox="0 0 80 80" width="80" height="80">' + _CORNERS + "".join(f'<rect x="{x}" y="22" width="{w}" height="36" fill="#F5EFE6"/>' for x, w in [(18, 4), (25, 2), (30, 5), (38, 2), (43, 4), (50, 2), (55, 5), (62, 2)]) + '<path d="M12 40h56" stroke="#EF4444" stroke-width="3" stroke-linecap="round"/></svg>',
+ "qrgen": f'<svg viewBox="0 0 80 80" width="80" height="80">{_MINIQR(8, 8)}<circle cx="60" cy="60" r="17" fill="#FF7A33"/><path d="M60 51v18M51 60h18" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg>',
+}
+
+
 parts = []
 
 # 1 HOOK: three phones, three apps, each lit as the voice names it; frame 0 fully visible
@@ -279,8 +292,8 @@ parts.append(scene(ST, 5, f'''{cap('Create your own<br><em>QR codes</em>', s + .
 
 # 7 CTA: four features around the icon, slogan, badge
 s = ST[6]
-feats = [("📄", "Document<br>Scanner", 70, 470), ("🔳", "QR<br>Scanner", 770, 470), ("▮▮▮", "Barcode<br>Scanner", 70, 760), ("✏️", "QR<br>Generator", 770, 760)]
-fh = "".join(f'<div class="feat" style="left:{x}px;top:{y}px;--d:{s + .1 + j * .15:.2f}s"><i style="{"font-size:44px;letter-spacing:-4px" if ic.startswith("▮") else ""}">{ic}</i>{n}</div>' for j, (ic, n, x, y) in enumerate(feats))
+feats = [("doc", "Document<br>Scanner", 70, 470), ("qrscan", "QR<br>Scanner", 770, 470), ("barcode", "Barcode<br>Scanner", 70, 760), ("qrgen", "QR<br>Generator", 770, 760)]
+fh = "".join(f'<div class="feat" style="left:{x}px;top:{y}px;--d:{s + .1 + j * .15:.2f}s"><i>{ICONS[ic]}</i>{n}</div>' for j, (ic, n, x, y) in enumerate(feats))
 parts.append(scene(ST, 6, f'''{cap('Stop <em>switching</em> apps', s + .05, s + 2.2)}{cap('<em>One app.</em><br>Everything scanned.', s + 2.2, None, "keep small")}
 {fh}<img class="ficon" style="--d:{s:.2f}s" src="{ICON}">
 <div class="slogan" style="--d:{s + .6:.2f}s">Download <em>Scannera</em> today</div>
