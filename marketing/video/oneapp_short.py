@@ -1,6 +1,6 @@
 # "Why use 3 apps when one app does it all?" 40 s ad (Shorts / Reels / Facebook Reels): python3 oneapp_short.py
 # Slogan: SCANNERA — ONE APP. EVERYTHING SCANNED.
-# The three "other apps" are generic, unbranded drawn tiles. Every Scannera feature is shown on the
+# The three "other apps" are generic, unbranded illustrations (doc scanner, QR/barcode scanner, QR maker). Every Scannera feature is shown on the
 # app's real screens (src/real, private details already blurred): crop, pages, scanned page, QR scan
 # result, recent scans, QR generator. The barcode scan is an illustration (no barcode screenshot yet).
 # Claims: document scan, crop, enhance, multi-page PDF, QR + barcode scanning, scan history, QR
@@ -90,6 +90,49 @@ CSS = """
 .bres .h{display:flex;justify-content:space-between;font:500 26px Inter}.bres .v{font:500 34px Inter;letter-spacing:.04em;margin-top:14px}
 .air{position:absolute;left:0;right:0;margin:0 auto;width:max-content;top:440px;display:flex;align-items:center;gap:14px;font:800 36px Inter;color:#fff;background:#1D2642;border:3px solid #FF7A33;border-radius:999px;padding:12px 28px;opacity:0;animation:pop .45s cubic-bezier(.34,1.56,.64,1) var(--d) forwards}
 .air b{color:#FF7A33;display:grid}
+/* hook: three small phones, lit one by one */
+.mp{position:absolute;top:560px;width:282px;height:548px;opacity:.4;animation:hl .35s cubic-bezier(.3,1.5,.6,1) var(--d) forwards}
+.mp .ph.mini{left:0;top:0;transform:scale(.64);transform-origin:0 0}
+@keyframes hl{to{opacity:1;transform:translateY(-14px) scale(1.04);filter:drop-shadow(0 0 28px rgba(255,122,51,.55))}}
+.mnum{position:absolute;top:486px;width:282px;text-align:center;font:900 34px Inter;color:#fff;opacity:.4;animation:hl2 .3s ease var(--d) forwards}
+.mlab{position:absolute;top:1130px;width:282px;text-align:center;font:800 36px/1.15 Inter;color:var(--cream);opacity:.35;animation:hl2 .3s ease var(--d) forwards}
+@keyframes hl2{to{opacity:1;color:#FFD23F}}
+.cnt{position:absolute;left:0;right:0;margin:0 auto;width:max-content;top:1290px;font:900 56px Inter;padding:16px 44px;border-radius:999px;background:#1D2642;color:#fff;opacity:0;animation:capin .3s cubic-bezier(.3,1.5,.6,1) var(--d) forwards,off 1ms linear var(--o) forwards}
+.cnt.red{background:#EF4444}
+.shake2{animation:shake .35s linear var(--d) infinite}
+/* generic app screens */
+.scr{position:absolute;inset:14px;border-radius:46px;overflow:hidden;font-family:Inter;background:#0d0f17}
+.hdr{position:absolute;left:0;right:0;top:0;height:130px;padding:62px 30px 0;font:800 32px Inter;color:#fff;box-sizing:border-box}
+.camv{position:absolute;left:0;right:0;top:130px;bottom:0;background:radial-gradient(circle at 50% 40%,#454b60,#0d0f17 80%)}
+.paper{position:absolute;left:76px;top:70px;width:260px;height:350px;background:#fff;border-radius:6px;padding:34px 26px;box-sizing:border-box;transform:rotate(-6deg)}
+.ln{height:12px;border-radius:6px;background:#C9CCD6;margin-bottom:22px}
+.edge{position:absolute;left:66px;top:60px;width:280px;height:370px;border:6px solid #60A5FA;border-radius:8px;transform:rotate(-6deg);box-shadow:0 0 24px rgba(96,165,250,.8);box-sizing:border-box}
+.hint{position:absolute;left:0;right:0;top:470px;text-align:center;font:700 24px Inter;color:#fff}
+.shut{position:absolute;left:50%;bottom:50px;width:100px;height:100px;margin-left:-50px;border-radius:50%;background:#fff;box-shadow:0 0 0 10px rgba(255,255,255,.3)}
+.qrbox{position:absolute;left:86px;top:80px;padding:10px;background:#fff;border-radius:8px;line-height:0}
+.edge2{position:absolute;left:66px;top:60px;width:280px;height:280px;border:6px solid #A78BFA;border-radius:22px;box-sizing:border-box}
+.qline{position:absolute;left:76px;width:260px;height:6px;top:80px;border-radius:3px;background:#22C55E;box-shadow:0 0 20px 6px rgba(34,197,94,.6);animation:ql 1s ease-in-out infinite alternate}
+@keyframes ql{to{transform:translateY(230px)}}
+.bc{position:absolute;left:86px;top:380px;padding:14px 10px;background:#fff;border-radius:8px;line-height:0}
+.bc svg{width:220px;height:60px}
+.lite{position:absolute;left:0;right:0;top:130px;bottom:0;background:#F3F4F6}
+.inp{position:absolute;left:28px;right:28px;top:40px;height:74px;border:3px solid #059669;border-radius:14px;font:500 25px/68px Inter;color:#6B7280;padding:0 20px;background:#fff}
+.btn{position:absolute;left:28px;right:28px;top:136px;height:68px;border-radius:14px;background:#059669;color:#fff;font:800 28px/68px Inter;text-align:center}
+.card{position:absolute;left:66px;top:250px;padding:20px;background:#fff;border-radius:18px;box-shadow:0 8px 24px rgba(0,0,0,.12);line-height:0}
+/* generic home screen */
+.home{position:absolute;inset:14px;border-radius:46px;overflow:hidden;background:linear-gradient(170deg,#475569,#0F172A)}
+.clk{position:absolute;left:0;right:0;top:90px;text-align:center;font:800 84px Inter;color:#fff}
+.dt{position:absolute;left:0;right:0;top:190px;text-align:center;font:600 26px Inter;color:rgba(255,255,255,.75)}
+.hic{position:absolute;width:76px;height:76px;border-radius:22px;display:grid;place-items:center;font-size:40px;box-shadow:0 6px 14px rgba(0,0,0,.35)}
+.hic.dull{background:rgba(255,255,255,.16);box-shadow:none}
+.hic span{position:absolute;top:84px;left:-14px;right:-14px;text-align:center;font:700 17px Inter;color:#fff;white-space:nowrap}
+@property --p{syntax:'<percentage>';inherits:false;initial-value:0%}
+.prog{position:absolute;inset:0;border-radius:22px;background:conic-gradient(transparent var(--p),rgba(10,16,34,.72) 0);animation:prog .9s linear var(--d) both}
+@keyframes prog{from{--p:0%}to{--p:100%}}
+.win{position:absolute;left:0;top:0;width:440px;height:857px;opacity:0;animation:on 1ms linear var(--d) forwards,off 1ms linear var(--o) forwards}
+.win.cyc{animation:cyc .6s steps(1,end) var(--d) infinite}
+.repw{position:absolute;inset:0;opacity:0;animation:on 1ms linear var(--d) forwards}
+.ftag.red{background:#EF4444}
 /* final */
 .feat{position:absolute;width:200px;text-align:center;font:800 26px Inter;color:var(--cream);animation:pop .45s cubic-bezier(.34,1.56,.64,1) var(--d) both}
 .feat i{display:grid;place-items:center;width:130px;height:130px;margin:0 auto 12px;border-radius:36px;background:#141C33;border:3px solid #FF7A33;font-style:normal;font-size:66px;box-shadow:0 0 40px rgba(255,122,51,.35)}
@@ -112,24 +155,88 @@ def sw(img, d, extra="", fit=False):
     return f'<div class="sw" style="--d:{d:.2f}s"><img{" class=fit" if fit else ""} src="{img}">{extra}</div>'
 
 
-GEN = [("g1", "📄", "Doc Scanner app"), ("g2", "🔳", "QR &amp; Barcode app"), ("g3", "✏️", "QR Maker app")]
+GEN = [("#2563EB", "📄", "Doc Scan"), ("#7C3AED", "🔳", "QR Scan"), ("#059669", "✏️", "QR Maker")]
+
+
+def fakeqr(px, seed, n=25):
+    """A decorative, non-decoding QR-like pattern for the generic app illustrations."""
+    r = random.Random(seed); c = px / n; out = []
+    for x0, y0 in [(0, 0), (n - 7, 0), (0, n - 7)]:
+        for y in range(7):
+            for x in range(7):
+                if x in (0, 6) or y in (0, 6) or (2 <= x <= 4 and 2 <= y <= 4): out.append((x0 + x, y0 + y))
+    for y in range(n):
+        for x in range(n):
+            if (x < 8 and y < 8) or (x >= n - 8 and y < 8) or (x < 8 and y >= n - 8): continue
+            if r.random() < .5: out.append((x, y))
+    rects = "".join(f'<rect x="{x*c:.1f}" y="{y*c:.1f}" width="{c+.4:.1f}" height="{c+.4:.1f}"/>' for x, y in out)
+    return f'<svg width="{px}" height="{px}" viewBox="0 0 {px} {px}" fill="#0A1022">{rects}</svg>'
+
+
+def app_screen(k):
+    """Generic, unbranded single-purpose app (412x803 screen inside a phone)."""
+    col, ic, name = GEN[k]
+    hdr = f'<div class="hdr" style="background:{col}">{ic} {name}</div>'
+    if k == 0:
+        lines = "".join(f'<div class="ln" style="width:{w}%"></div>' for w in [60, 95, 90, 98, 70, 92, 85, 50])
+        body = f'<div class="camv"><div class="paper">{lines}</div><div class="edge"></div><div class="hint">Scan a document</div><div class="shut"></div></div>'
+    elif k == 1:
+        body = (f'<div class="camv"><div class="qrbox">{fakeqr(220, 3)}</div><div class="edge2"></div><div class="qline"></div>'
+                f'<div class="bc">{bars(220, 60)}</div><div class="hint" style="top:500px">Point at a QR code or barcode</div></div>')
+    else:
+        body = f'<div class="lite"><div class="inp">Type text or a link</div><div class="btn">Create QR</div><div class="card">{fakeqr(240, 9)}</div></div>'
+    return f'<div class="scr">{hdr}{body}</div>'
+
+
+def home_screen():
+    icons = []
+    for row, y in enumerate([300, 430, 560]):
+        for c in range(4):
+            x = 26 + c * 96
+            if row == 1 and c < 3:
+                col, ic, name = GEN[c]
+                icons.append(f'<div class="hic" style="left:{x}px;top:{y}px;background:{col}">{ic}<div class="prog" style="--d:{ST[1] + .2 + c * .3:.2f}s"></div><span>{name}</span></div>')
+            else:
+                icons.append(f'<div class="hic dull" style="left:{x}px;top:{y}px"></div>')
+    return f'<div class="home"><div class="clk">10:30</div><div class="dt">Monday</div>{"".join(icons)}</div>'
+
+
 parts = []
 
-# 1 HOOK: three different apps just to scan (frame 0 fully visible)
+# 1 HOOK: three phones, three apps, each lit as the voice names it; frame 0 fully visible
 s, e = ST[0], ST[1]
-screens = "".join(f'<div class="gen {c} cyc" style="--d:{s + k * .5 - 1.5:.2f}s"><i>{ic}</i>{n}<div class="loading">Opening…</div></div>' for k, (c, ic, n) in enumerate(GEN))
-tiles = "".join(f'<div class="tile bob {c}" style="left:{x}px;top:{y}px;--d:{s + k * .2:.2f}s"><b>{k + 1}</b>{ic}<small>{n}</small></div>'
-                for k, ((c, ic, n), (x, y)) in enumerate(zip(GEN, [(90, 720), (790, 880), (100, 1150)])))
-parts.append(scene(ST, 0, f'''{cap('<em>3 different apps</em><br>just to scan? 🤯', s, None, "f0")}
-<div class="shake" style="position:absolute;inset:0;--d:{s:.2f}s"><div class="ph" style="left:320px">{screens}</div></div>{tiles}''', "first"))
+v = e - s - .6
+d2, d3 = s + .2 + .36 * v, s + .2 + .62 * v
+LAB = ["Scan<br>documents", "Scan QR &amp;<br>barcodes", "Make<br>QR codes"]
+phones = ""
+for k, (x, d) in enumerate(zip([40, 350, 660], [s, d2, d3])):
+    phones += (f'<div class="mnum" style="left:{x}px;--d:{d:.2f}s{";animation-duration:1ms" if k == 0 else ""}">APP {k + 1}</div>'
+               f'<div class="mp" style="left:{x}px;--d:{d:.2f}s{";animation-duration:1ms" if k == 0 else ""}"><div class="ph mini">{app_screen(k)}</div></div>'
+               f'<div class="mlab" style="left:{x}px;--d:{d:.2f}s{";animation-duration:1ms" if k == 0 else ""}">{LAB[k]}</div>')
+cnt = (f'<div class="cnt" style="--d:{s:.2f}s;--o:{d2:.2f}s;animation-duration:1ms,1ms">1 app…</div><div class="cnt" style="--d:{d2:.2f}s;--o:{d3:.2f}s">2 apps…</div>'
+       f'<div class="cnt red" style="--d:{d3:.2f}s;--o:99s">3 apps 😩</div>')
+parts.append(scene(ST, 0, cap('<em>3 different apps</em><br>just to scan? 🤯', s, None, "f0")
+                   + f'<div class="shake2" style="position:absolute;inset:0;--d:{d3 + .5:.2f}s">{phones}</div>{cnt}', "first"))
 
-# 2 PROBLEM: download, switch, repeat; everything collapses into one light
+# 2 PROBLEM: install 3 apps, open one, back, open the next... then it all collapses into one light
 s, e = ST[1], ST[2]
-cards = "".join(f'<div class="rcard {c}">{ic}</div>' for _ in range(3) for c, ic, _n in GEN)
-words = [("Download.", 0.15), ("Switch.", 1.15), ("Repeat. 🔁", 2.15)]
-parts.append(scene(ST, 1, f'''{"".join(cap(w, s + d, s + d + 1.0 if i < 2 else None, "" if i < 2 else "keep") for i, (w, d) in enumerate(words))}
-<div class="suck" style="position:absolute;inset:0;transform-origin:540px 900px;--d:{e - 1.0:.2f}s"><div class="rec" style="--d:{s:.2f}s">{cards}</div></div>
-<div class="burst" style="top:900px;--d:{e - .6:.2f}s"></div>'''))
+t1, t2 = s + 1.5, s + 3.5
+seq, tapz, t = "", "", t1
+for k in range(3):
+    x = 26 + k * 96 + 38 + 14
+    tapz += f'<div class="tap" style="left:{x}px;top:{430 + 38 + 14}px;--d:{t - .15:.2f}s"></div>'
+    seq += f'<div class="win" style="--d:{t:.2f}s;--o:{t + .5:.2f}s">{app_screen(k)}</div>'
+    t += .68
+rep = "".join(f'<div class="win cyc" style="--d:{t2 + k * .2 - .6:.2f}s">{app_screen(k)}</div>' for k in range(3))
+body = (cap('Download.', s + .1, t1) + cap('Switch.', t1, t2) + cap('Repeat. 🔁', t2, None, "keep")
+        + f'<div class="suck" style="position:absolute;inset:0;transform-origin:540px 970px;--d:{e - 1.0:.2f}s">'
+        + f'<div class="shake2" style="position:absolute;inset:0;--d:{t2:.2f}s"><div class="ph">{home_screen()}{tapz}{seq}'
+        + f'<div class="repw" style="--d:{t2:.2f}s">{rep}</div></div></div>'
+        + f'<div class="ftag" style="--d:{s + .2:.2f}s;--o:{t1:.2f}s">⬇️ Install 3 apps</div>'
+        + f'<div class="ftag" style="--d:{t1:.2f}s;--o:{t2:.2f}s">Open · close · open the next…</div>'
+        + f'<div class="ftag red" style="--d:{t2:.2f}s;--o:99s">⏳ Time wasted</div></div>'
+        + f'<div class="burst" style="top:970px;--d:{e - .6:.2f}s"></div>')
+parts.append(scene(ST, 1, body))
 
 # 3 REVEAL: meet Scannera
 s, e = ST[2], ST[3]

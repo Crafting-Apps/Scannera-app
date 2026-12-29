@@ -8,8 +8,8 @@ Platforms: YouTube Shorts, Instagram Reels, Facebook Reels. Cover: `out/short-on
 
 | Time | Scene | Visual | Caption (animated, bold) | Voiceover |
 |---|---|---|---|---|
-| 0:00–0:05 | Hook | Phone flicking between 3 generic apps ("Opening…"), shaking; 3 numbered app tiles bob around it | 3 DIFFERENT APPS JUST TO SCAN? 🤯 | "Still using one app for documents, another for QR codes, and another to make them?" |
-| 0:05–0:11 | Problem | App-switcher cards racing sideways, then sucked into one white burst | DOWNLOAD. → SWITCH. → REPEAT. 🔁 | "Why make it complicated? Switching between apps wastes your time." |
+| 0:00–0:05 | Hook | Three phones side by side, each a generic app (APP 1 doc scanner, APP 2 QR & barcode scanner, APP 3 QR maker), lit one by one as the voice names them; counter "1 app… 2 apps… 3 apps 😩" | 3 DIFFERENT APPS JUST TO SCAN? 🤯 | "One app to scan documents, another for QR codes, and a third to make QR codes?" |
+| 0:05–0:11 | Problem | One phone: home screen installs the 3 apps, then opens each in turn (tap, open, back), then cycles fast and shakes; collapses into a white burst | DOWNLOAD. → SWITCH. → REPEAT. 🔁 | "Why make it complicated? Switching between apps wastes your time." |
 | 0:11–0:16 | Reveal | Light rays, official Scannera icon + wordmark | MEET SCANNERA → YOUR ALL-IN-ONE SCANNING APP | "Meet Scannera. Your all-in-one scanning app." |
 | 0:16–0:22 | Documents | Real screens: Adjust crop (tap Apply) → Pages (tap Save) → finished scan | SCAN DOCUMENTS → CREATE PDFs → ENHANCE YOUR PAGES | "Scan documents, enhance your pages, and create PDFs in seconds." |
 | 0:22–0:29 | QR + barcode | Real Scan result (QR) → barcode illustration with laser + result → real Recent scans | SCAN QR CODES → SCAN BARCODES → EVERY SCAN SAVED | "Scan QR codes and barcodes, all in the same app. And every scan is saved." |
