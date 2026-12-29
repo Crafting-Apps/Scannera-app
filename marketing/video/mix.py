@@ -33,6 +33,27 @@ def music(total, seed=1):
     out = np.convolve(out, np.ones(6) / 6, 'same')
     f = np.minimum(1, np.minimum(t / 1.5, (total - t) / 2.5)); return out * np.clip(f, 0, 1)
 
+
+# Energetic bed for ad-style videos: four-on-the-floor kick, off-beat hats, and a whoosh on every cut.
+ENERGETIC = {'short-one-app'}
+
+def beat(total, cuts, bpm=124, seed=3):
+    n = int(total * SR); out = np.zeros(n); rng = np.random.default_rng(seed); b = 60 / bpm
+    def put(at, sig):
+        s0 = int(at * SR)
+        if 0 <= s0 < n: L = min(len(sig), n - s0); out[s0:s0 + L] += sig[:L]
+    tk = np.arange(int(.35 * SR)) / SR
+    kick = np.sin(2 * np.pi * (45 + 110 * np.exp(-tk / .03)) * tk) * np.exp(-tk / .12)
+    th = np.arange(int(.06 * SR)) / SR
+    hat = rng.standard_normal(len(th)) * np.exp(-th / .012); hat = np.diff(hat, prepend=0)
+    for k in range(int(total / b) + 1):
+        if k * b > total - 1.2: break
+        put(k * b, .9 * kick); put(k * b + b / 2, .25 * hat)
+    tw = np.arange(int(.45 * SR)) / SR
+    wh = rng.standard_normal(len(tw)); wh = np.convolve(wh, np.ones(40) / 40, 'same') * np.sin(np.pi * tw / tw[-1]) ** 2
+    for c in cuts[1:]: put(c - .2, 1.6 * wh)
+    return out
+
 def srt_time(x):
     h, r = divmod(x, 3600); m, s = divmod(r, 60); return f"{int(h):02}:{int(m):02}:{int(s):02},{int(round((s % 1) * 1000)):03}"
 
@@ -48,8 +69,10 @@ for vid, segs in narr.items():
             e = c + d * len(p) / tot; cues.append((c, e, p.replace(' dot in', '.in').replace('scannera.in, slash blog', 'scannera.in/blog'))); c = e
     voice /= max(1e-6, np.abs(voice).max()) / 0.85
     mus = music(total); mus /= np.abs(mus).max()
+    if vid in ENERGETIC:
+        bt = beat(total, [x - 0.2 for x in starts]); bt /= np.abs(bt).max(); mus = 0.6 * mus + 0.9 * bt
     env = np.convolve(np.abs(voice) > 0.02, np.ones(int(.35 * SR)) / int(.35 * SR), 'same'); duck = 1 - 0.55 * np.clip(env * 3, 0, 1)
-    mix = voice + 0.22 * mus * duck
+    mix = voice + (0.32 if vid in ENERGETIC else 0.22) * mus * duck
     mix /= max(1, np.abs(mix).max() / 0.95)
     sf.write(f'vo/{vid}-mix.wav', np.stack([mix, mix], 1), SR)
     with open(f'out/{vid if vid != "main" else "scannera-main"}.srt', 'w') as fh:

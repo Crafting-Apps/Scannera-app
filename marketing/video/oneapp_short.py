@@ -1,0 +1,185 @@
+# "Why use 3 apps when one app does it all?" 40 s ad (Shorts / Reels / Facebook Reels): python3 oneapp_short.py
+# Slogan: SCANNERA — ONE APP. EVERYTHING SCANNED.
+# The three "other apps" are generic, unbranded drawn tiles. Every Scannera feature is shown on the
+# app's real screens (src/real, private details already blurred): crop, pages, scanned page, QR scan
+# result, recent scans, QR generator. The barcode scan is an illustration (no barcode screenshot yet).
+# Claims: document scan, crop, enhance, multi-page PDF, QR + barcode scanning, scan history, QR
+# generator, works offline on the device. Pricing: "Free to start", Pro is a one-time purchase.
+import random
+from shortkit import scene, end_card, timeline, write, ICON
+
+NAME = "short-one-app"
+ST, TOTAL = timeline(NAME, [5.0, 5.4, 5.0, 6.0, 7.0, 6.0, 5.4])
+rnd = random.Random(7)
+PLANE = '<svg viewBox="0 0 24 24" width="{s}" height="{s}"><path fill="currentColor" d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg>'
+
+
+def bars(w=440, h=170):
+    xs, x = [], 0
+    while x < w - 8:
+        bw = rnd.choice([4, 4, 6, 9, 12]); xs.append(f'<rect x="{x}" y="0" width="{bw}" height="{h}"/>'); x += bw + rnd.choice([4, 5, 8])
+    return f'<svg viewBox="0 0 {w} {h}" width="{w}" height="{h}" fill="#0A1022">{"".join(xs)}</svg>'
+
+
+CSS = """
+/* big bold animated captions, swapped in place */
+.cap{position:absolute;left:50px;right:110px;top:220px;text-align:center;font:900 82px/1.05 Inter;letter-spacing:-.01em;text-transform:uppercase;color:#fff;
+ text-shadow:0 8px 0 rgba(0,0,0,.45);opacity:0;animation:capin .35s cubic-bezier(.3,1.5,.6,1) var(--a) forwards,off 1ms linear var(--b) forwards}
+.cap em{font-style:normal;color:var(--orange2)}
+.cap.keep{animation:capin .35s cubic-bezier(.3,1.5,.6,1) var(--a) forwards}
+.cap.f0{opacity:1;animation:off 1ms linear var(--b) forwards}
+@keyframes capin{from{opacity:0;transform:scale(1.6)}to{opacity:1;transform:none}}
+.small{font-size:58px}
+/* phone */
+.ph{position:absolute;left:320px;top:540px;width:440px;height:857px;background:#0A1022;border-radius:60px;padding:14px;box-shadow:0 50px 90px rgba(0,0,0,.55),0 0 0 3px rgba(255,255,255,.1);overflow:hidden}
+.ph>img{width:412px;height:803px;object-fit:cover;object-position:top;border-radius:46px;display:block}
+.sw{position:absolute;left:14px;top:14px;width:412px;height:803px;border-radius:46px;overflow:hidden;opacity:0;animation:on 1ms linear var(--d) forwards}
+.sw img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.sw img.fit{object-fit:contain;background:#F1E9DE}
+/* generic other apps */
+.gen{position:absolute;inset:14px;border-radius:46px;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;font:800 34px Inter;color:#fff}
+.gen i{font-style:normal;font-size:150px}
+.g1{background:linear-gradient(160deg,#2563EB,#1E3A8A)}.g2{background:linear-gradient(160deg,#7C3AED,#3B0764)}.g3{background:linear-gradient(160deg,#059669,#064E3B)}
+.cyc{opacity:0;animation:cyc 1.5s steps(1,end) var(--d) infinite}
+@keyframes cyc{0%{opacity:1}33.33%,100%{opacity:0}}
+.loading{position:absolute;left:0;right:0;bottom:120px;text-align:center;font:700 26px Inter;color:rgba(255,255,255,.8)}
+.tile{position:absolute;width:190px;height:190px;border-radius:46px;display:grid;place-items:center;font-size:96px;box-shadow:0 24px 50px rgba(0,0,0,.5);z-index:4}
+.tile b{position:absolute;right:-14px;top:-14px;width:64px;height:64px;border-radius:50%;background:#EF4444;color:#fff;font:900 36px/64px Inter;text-align:center}
+.tile small{position:absolute;left:-20px;right:-20px;bottom:-54px;text-align:center;font:800 26px Inter;color:var(--cream)}
+.bob{animation:bob 1.1s ease-in-out var(--d) infinite alternate}
+@keyframes bob{to{transform:translateY(-22px) rotate(4deg)}}
+.shake{animation:shake .4s linear var(--d) infinite}
+@keyframes shake{0%,100%{transform:none}25%{transform:translate(-8px,4px) rotate(-1deg)}50%{transform:translate(6px,-6px) rotate(1deg)}75%{transform:translate(-4px,6px)}}
+/* app switcher */
+.rec{position:absolute;top:620px;left:0;width:2400px;display:flex;gap:40px;animation:slide 1.6s linear var(--d) infinite}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-1020px)}}
+.rcard{width:300px;height:560px;border-radius:40px;flex:none;box-shadow:0 30px 60px rgba(0,0,0,.5);display:grid;place-items:center;font-size:120px;transform:rotate(-3deg)}
+.suck{animation:suck .6s cubic-bezier(.6,0,.4,1) var(--d) both}
+@keyframes suck{to{transform:scale(.05);opacity:0;filter:brightness(3)}}
+.burst{position:absolute;left:540px;top:1000px;width:40px;height:40px;margin:-20px;border-radius:50%;background:#fff;box-shadow:0 0 120px 60px #fff,0 0 300px 160px rgba(255,190,140,.8);opacity:0;animation:burst .7s ease-out var(--d) both}
+@keyframes burst{0%{opacity:0;transform:scale(.2)}30%{opacity:1;transform:scale(1.4)}100%{opacity:0;transform:scale(5)}}
+/* reveal */
+.rays{position:absolute;left:540px;top:900px;width:1600px;height:1600px;margin:-800px;background:conic-gradient(from 0deg,rgba(255,122,51,.0),rgba(255,122,51,.18),rgba(255,122,51,0) 20%,rgba(96,165,250,.14) 35%,rgba(255,122,51,0) 50%,rgba(255,122,51,.18) 70%,rgba(255,122,51,0) 85%);animation:spin 8s linear infinite;border-radius:50%}
+@keyframes spin{to{transform:rotate(360deg)}}
+.bigicon{position:absolute;left:0;right:0;margin:0 auto;top:640px;width:400px;height:400px;border-radius:96px;box-shadow:0 0 160px rgba(255,122,51,.6),0 40px 80px rgba(0,0,0,.5);animation:rev .7s cubic-bezier(.2,.8,.2,1) var(--d) both}
+@keyframes rev{from{transform:scale(.3) rotate(-20deg);opacity:0;filter:brightness(3)}to{transform:none;opacity:1;filter:none}}
+.wordmark{position:absolute;left:0;right:0;top:1110px;text-align:center;font:800 150px "Playfair Display";color:var(--cream);animation:up .5s cubic-bezier(.2,.8,.2,1) var(--d) both}
+/* feature tags under the phone */
+.ftag{position:absolute;left:0;right:0;margin:0 auto;width:max-content;top:1430px;font:800 42px Inter;padding:18px 34px;border-radius:999px;background:var(--orange);color:#fff;white-space:nowrap;opacity:0;animation:on 1ms linear var(--d) forwards,off 1ms linear var(--o) forwards}
+.ftag.g{background:#10301E;color:#6EE7A0}
+.tap{position:absolute;width:20px;height:20px;margin:-10px;border-radius:50%;border:8px solid #FF7A33;opacity:0;animation:ring .6s ease-out var(--d) forwards}
+@keyframes ring{0%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(6)}}
+.glowbox{position:absolute;left:22px;right:22px;border:6px solid #FF7A33;border-radius:18px;box-shadow:0 0 30px rgba(255,122,51,.6);opacity:0;animation:lockb .45s ease-out var(--d) forwards}
+@keyframes lockb{from{opacity:0;transform:scale(1.15)}to{opacity:1;transform:none}}
+.cover{position:absolute;background:#F1E9DE;transform-origin:right;animation:typecov .8s steps(var(--n),end) var(--d) both}
+.cover::before{content:"";position:absolute;left:0;top:10%;width:4px;height:80%;background:#E8500F}
+@keyframes typecov{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+.qrcover{position:absolute;left:38px;top:360px;width:364px;height:363px;background:#F1E9DE;animation:unveil .7s cubic-bezier(.6,0,.4,1) var(--d) both}
+.qrcover::after{content:"";position:absolute;left:-10px;right:-10px;bottom:-6px;height:8px;border-radius:4px;background:#FF7A33;box-shadow:0 0 24px 8px rgba(255,122,51,.6)}
+@keyframes unveil{from{clip-path:inset(0 0 0 0)}to{clip-path:inset(100% 0 0 0)}}
+/* barcode illustration */
+.bview{position:absolute;inset:14px;border-radius:46px;overflow:hidden;background:radial-gradient(circle at 40% 30%,#4b5063,#161925 75%);opacity:0;animation:on 1ms linear var(--d) forwards,off 1ms linear var(--o) forwards}
+.carton{position:absolute;left:30px;top:150px;width:352px;height:380px;border-radius:14px;background:linear-gradient(160deg,#D9A066,#B97B42);transform:rotate(-4deg)}
+.sticker{position:absolute;left:28px;top:110px;width:296px;height:190px;background:#fff;border-radius:10px;padding:18px 14px 0;text-align:center}
+.sticker svg{width:268px;height:110px}
+.sticker .num{font:800 22px Inter;letter-spacing:.12em;color:#0A1022;margin-top:4px}
+.rlaser{position:absolute;top:122px;height:120px;width:6px;border-radius:3px;background:#EF4444;box-shadow:0 0 24px 10px rgba(239,68,68,.55);animation:rl .5s ease-in-out var(--d) 2 alternate both}
+@keyframes rl{from{left:40px}to{left:310px}}
+.bres{position:absolute;left:0;right:0;bottom:0;background:#F1E9DE;border-radius:34px 34px 0 0;padding:28px 30px 36px;font-family:Inter;color:#0A1022;animation:sheet .4s cubic-bezier(.2,.8,.2,1) var(--d) both}
+@keyframes sheet{from{transform:translateY(100%)}to{transform:none}}
+.bres .h{display:flex;justify-content:space-between;font:500 26px Inter}.bres .v{font:500 34px Inter;letter-spacing:.04em;margin-top:14px}
+.air{position:absolute;left:0;right:0;margin:0 auto;width:max-content;top:440px;display:flex;align-items:center;gap:14px;font:800 36px Inter;color:#fff;background:#1D2642;border:3px solid #FF7A33;border-radius:999px;padding:12px 28px;opacity:0;animation:pop .45s cubic-bezier(.34,1.56,.64,1) var(--d) forwards}
+.air b{color:#FF7A33;display:grid}
+/* final */
+.feat{position:absolute;width:200px;text-align:center;font:800 26px Inter;color:var(--cream);animation:pop .45s cubic-bezier(.34,1.56,.64,1) var(--d) both}
+.feat i{display:grid;place-items:center;width:130px;height:130px;margin:0 auto 12px;border-radius:36px;background:#141C33;border:3px solid #FF7A33;font-style:normal;font-size:66px;box-shadow:0 0 40px rgba(255,122,51,.35)}
+.ficon{position:absolute;left:0;right:0;margin:0 auto;top:590px;width:260px;height:260px;border-radius:56px;box-shadow:0 0 120px rgba(255,122,51,.55);animation:pop .5s cubic-bezier(.34,1.56,.64,1) var(--d) both}
+.slogan{position:absolute;left:40px;right:100px;top:1090px;text-align:center;font:900 60px/1.1 Inter;color:#fff;animation:up .45s ease var(--d) both}
+.slogan em{font-style:normal;color:var(--orange2)}
+.gpb{position:absolute;left:0;right:0;margin:0 auto;top:1250px;width:520px;animation:pop .45s cubic-bezier(.34,1.56,.64,1) var(--d) both}
+.free{position:absolute;left:0;right:0;top:1180px;text-align:center;font:900 44px Inter;color:#6EE7A0;letter-spacing:.06em;animation:up .45s ease var(--d) both}
+.fine2{position:absolute;left:60px;right:60px;top:1420px;text-align:center;font:600 28px Inter;color:var(--muted)}
+.tm2{position:absolute;left:60px;right:60px;top:1470px;text-align:center;font:600 22px Inter;color:rgba(138,145,165,.8)}
+"""
+
+
+def cap(text, a, b=None, cls=""):
+    st = f"--a:{a:.2f}s" + (f";--b:{b:.2f}s" if b else "")
+    return f'<div class="cap {cls}" style="{st}">{text}</div>'
+
+
+def sw(img, d, extra="", fit=False):
+    return f'<div class="sw" style="--d:{d:.2f}s"><img{" class=fit" if fit else ""} src="{img}">{extra}</div>'
+
+
+GEN = [("g1", "📄", "Doc Scanner app"), ("g2", "🔳", "QR &amp; Barcode app"), ("g3", "✏️", "QR Maker app")]
+parts = []
+
+# 1 HOOK: three different apps just to scan (frame 0 fully visible)
+s, e = ST[0], ST[1]
+screens = "".join(f'<div class="gen {c} cyc" style="--d:{s + k * .5 - 1.5:.2f}s"><i>{ic}</i>{n}<div class="loading">Opening…</div></div>' for k, (c, ic, n) in enumerate(GEN))
+tiles = "".join(f'<div class="tile bob {c}" style="left:{x}px;top:{y}px;--d:{s + k * .2:.2f}s"><b>{k + 1}</b>{ic}<small>{n}</small></div>'
+                for k, ((c, ic, n), (x, y)) in enumerate(zip(GEN, [(90, 720), (790, 880), (100, 1150)])))
+parts.append(scene(ST, 0, f'''{cap('<em>3 different apps</em><br>just to scan? 🤯', s, None, "f0")}
+<div class="shake" style="position:absolute;inset:0;--d:{s:.2f}s"><div class="ph" style="left:320px">{screens}</div></div>{tiles}''', "first"))
+
+# 2 PROBLEM: download, switch, repeat; everything collapses into one light
+s, e = ST[1], ST[2]
+cards = "".join(f'<div class="rcard {c}">{ic}</div>' for _ in range(3) for c, ic, _n in GEN)
+words = [("Download.", 0.15), ("Switch.", 1.15), ("Repeat. 🔁", 2.15)]
+parts.append(scene(ST, 1, f'''{"".join(cap(w, s + d, s + d + 1.0 if i < 2 else None, "" if i < 2 else "keep") for i, (w, d) in enumerate(words))}
+<div class="suck" style="position:absolute;inset:0;transform-origin:540px 900px;--d:{e - 1.0:.2f}s"><div class="rec" style="--d:{s:.2f}s">{cards}</div></div>
+<div class="burst" style="top:900px;--d:{e - .6:.2f}s"></div>'''))
+
+# 3 REVEAL: meet Scannera
+s, e = ST[2], ST[3]
+parts.append(scene(ST, 2, f'''<div class="rays"></div>{cap('Meet <em>Scannera</em>', s + .1, s + 2.4)}{cap('Your <em>all-in-one</em><br>scanning app', s + 2.4, None, "keep small")}
+<img class="bigicon" style="--d:{s:.2f}s" src="{ICON}"><div class="wordmark" style="--d:{s + .5:.2f}s">Scannera</div>'''))
+
+# 4 DOCUMENT SCANNER: real crop -> pages -> finished scan
+s, e = ST[3], ST[4]
+t1, t2 = s + 2.0, s + 4.0
+parts.append(scene(ST, 3, f'''{cap('Scan <em>documents</em>', s + .05, t1)}{cap('Create <em>PDFs</em>', t1, t2)}{cap('<em>Enhance</em> your pages', t2, None, "keep small")}
+<div class="ph swing" style="--d:{s + .05:.2f}s"><img src="src/real/crop.png"><div class="tap" style="left:220px;top:782px;--d:{s + 1.4:.2f}s"></div>
+{sw("src/real/pages.png", t1, f'<div class="tap" style="left:300px;top:768px;--d:{t1 + .8:.2f}s"></div>')}{sw("src/real/ocr-copy.png", t2)}</div>
+<div class="ftag g" style="--d:{s + .8:.2f}s;--o:{t1:.2f}s">✂️ Edges found &amp; cropped</div>
+<div class="ftag" style="--d:{t1 + .3:.2f}s;--o:{t2:.2f}s">📄 Pages → 1 PDF</div>
+<div class="ftag g" style="--d:{t2 + .2:.2f}s;--o:{e:.2f}s">✨ Clean, sharp scan</div>'''))
+
+# 5 QR + BARCODE: real QR result, barcode illustration, real history
+s, e = ST[4], ST[5]
+t1, t2 = s + 2.6, s + 5.0
+bview = f'''<div class="bview" style="--d:{t1:.2f}s;--o:{t2:.2f}s"><div class="carton"><div class="sticker">{bars()}<div class="num">8 901234 567890</div>
+<div class="rlaser" style="--d:{t1 + .1:.2f}s"></div></div></div>
+<div class="bres" style="--d:{t1 + 1.2:.2f}s"><div class="h"><span>Scan result</span><span>✕</span></div><div class="v">8901234567890</div></div></div>'''
+parts.append(scene(ST, 4, f'''{cap('Scan <em>QR codes</em>', s + .05, t1)}{cap('Scan <em>barcodes</em>', t1, t2)}{cap('Every scan <em>saved</em>', t2, None, "keep small")}
+<div class="ph swing" style="--d:{s + .05:.2f}s"><img src="src/real/qr-scan-result.png"><div class="glowbox" style="top:590px;height:66px;--d:{s + 1.0:.2f}s"></div>
+{bview}{sw("src/real/recent-scans.png", t2, f'<div class="glowbox" style="top:686px;height:84px;left:4px;right:4px;--d:{t2 + .3:.2f}s"></div>')}</div>
+<div class="ftag" style="--d:{s + 1.2:.2f}s;--o:{t1:.2f}s">🔳 QR read instantly</div>
+<div class="ftag" style="--d:{t1 + 1.3:.2f}s;--o:{t2:.2f}s">▮▮▮ Barcode read</div>
+<div class="ftag g" style="--d:{t2 + .3:.2f}s;--o:{e:.2f}s">🕘 Saved in your history</div>'''))
+
+# 6 QR GENERATOR + OFFLINE: real generator, then airplane mode
+s, e = ST[5], ST[6]
+t1 = s + 3.2
+parts.append(scene(ST, 5, f'''{cap('Create your own<br><em>QR codes</em>', s + .05, t1, "small")}{cap('Works <em>offline</em> ✈️', t1, None, "keep")}
+<div class="air" style="--d:{t1:.2f}s"><b>{PLANE.format(s=36)}</b>Airplane mode ON</div>
+<div class="ph swing" style="--d:{s + .05:.2f}s"><img src="src/real/qr-generator.png">
+<div class="cover" style="left:57px;top:131px;width:340px;height:27px;--d:{s + .4:.2f}s;--n:36"></div>
+<div class="cover" style="left:57px;top:157px;width:120px;height:28px;--d:{s + 1.25:.2f}s;--n:11"></div>
+<div class="tap" style="left:220px;top:240px;--d:{s + 2.1:.2f}s"></div><div class="qrcover" style="--d:{s + 2.3:.2f}s"></div></div>
+<div class="ftag g" style="--d:{t1 + .3:.2f}s;--o:{e:.2f}s">📴 On your phone · nothing uploaded</div>'''))
+
+# 7 CTA: four features around the icon, slogan, badge
+s = ST[6]
+feats = [("📄", "Document<br>Scanner", 70, 470), ("🔳", "QR<br>Scanner", 770, 470), ("▮▮▮", "Barcode<br>Scanner", 70, 760), ("✏️", "QR<br>Generator", 770, 760)]
+fh = "".join(f'<div class="feat" style="left:{x}px;top:{y}px;--d:{s + .1 + j * .15:.2f}s"><i style="{"font-size:44px;letter-spacing:-4px" if ic.startswith("▮") else ""}">{ic}</i>{n}</div>' for j, (ic, n, x, y) in enumerate(feats))
+parts.append(scene(ST, 6, f'''{cap('Stop <em>switching</em> apps', s + .05, s + 2.2)}{cap('<em>One app.</em><br>Everything scanned.', s + 2.2, None, "keep small")}
+{fh}<img class="ficon" style="--d:{s:.2f}s" src="{ICON}">
+<div class="slogan" style="--d:{s + .6:.2f}s">Download <em>Scannera</em> today</div>
+<div class="free" style="--d:{s + 1.0:.2f}s;top:1170px">FREE TO START</div>
+<img class="gpb" style="--d:{s + 1.3:.2f}s" src="src/google-play-badge.png" alt="Get it on Google Play">
+<div class="fine2">Pro unlocks more · one-time purchase</div>
+<div class="tm2">Google Play and the Google Play logo are trademarks of Google LLC.</div>''', "last"))
+
+write(NAME, CSS, parts, ST, TOTAL)
