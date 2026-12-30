@@ -81,7 +81,7 @@ How many scanner apps are on your phone? 👇
 
 ---
 
-# Studio cut (`video/oneapp_studio.py` → `out/short-one-app-studio.mp4`, 38 s)
+# Studio cut (`video/oneapp_studio.py` → `out/short-one-app-studio.mp4`, 47 s)
 
 A premium, minimal version of the same ad, directed like a flagship product film.
 
@@ -100,8 +100,10 @@ A premium, minimal version of the same ad, directed like a flagship product film
 ## Structure
 | Time | Shot | Words on screen | Voice |
 |---|---|---|---|
-| 0:00 | Three line-icon tiles (Scan · Read · Make) | Three apps. / Just to scan? | "Three apps. Just to scan?" |
-| 0:04 | Tiles merge into the Scannera icon | Or just one. / Scannera | "Or just one. Scannera." |
+| 0:00 | Three app tiles: Document scanning · QR & barcode scanning · QR code generator | Three apps / for three jobs? | "Are you using three different apps, for three different jobs?" |
+| 0:04 | Each tile lights up as it is named; the job is written under the tiles | Scanning documents → Scanning QR codes & barcodes → Making QR codes | "One to scan documents. One for QR codes and barcodes. And one to make QR codes." |
+| 0:10 | The three tiles fall away | Stop using / three apps. | "Stop using three apps." |
+| 0:13 | The Scannera icon appears in a warm glow | Use just one. / Scannera | "Use just one. Scannera." |
 | 0:08 | Real crop screen → real Pages screen | Scan. / Any document, into a clean PDF. | "Scan any document, into a clean PDF." |
 | 0:14 | Real QR scan result, result outlined | Read. / QR codes and barcodes. Instantly. | "Read QR codes and barcodes. Instantly." |
 | 0:19 | Real generator: text types in, the code wipes in | Make. / Your own QR codes. | "Make your own QR codes." |

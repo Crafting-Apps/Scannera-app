@@ -8,7 +8,7 @@ import json, os
 from shortkit import timeline, ICON
 
 NAME = "short-one-app-studio"
-ST, TOTAL = timeline(NAME, [4.0, 4.2, 5.6, 5.0, 5.4, 4.2, 4.6, 5.4])
+ST, TOTAL = timeline(NAME, [3.6, 5.0, 2.8, 3.6, 5.6, 5.0, 5.4, 4.2, 4.6, 5.4])
 SC = 592 / 1080                       # real screenshot -> phone screen scale
 X = lambda v: round(14 + v * SC)      # full-res screenshot coordinate -> phone coordinate
 
@@ -63,6 +63,15 @@ body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family:Inte
 .plane{position:absolute;left:0;right:60px;margin:0 auto;top:760px;width:230px;opacity:0;animation:iconin 1.1s cubic-bezier(.2,.8,.2,1) var(--d) forwards}
 .line{position:absolute;left:220px;right:280px;top:1100px;height:2px;background:linear-gradient(90deg,transparent,#3A3A3C,transparent)}
 .badge{position:absolute;left:0;right:60px;margin:0 auto;top:1300px;width:470px;opacity:0;animation:fin .8s ease var(--d) forwards}
+.tl2{width:236px;text-align:center;font:600 30px/1.2 Inter;color:#86868B}
+.tl2 i{display:grid;place-items:center;width:236px;height:236px;margin-bottom:24px;border-radius:58px;background:linear-gradient(160deg,#2C2C2E,#1C1C1E);box-shadow:inset 0 1px 0 rgba(255,255,255,.08);transition:none}
+.tl2.lit{opacity:.35;animation:lit .5s cubic-bezier(.2,.8,.2,1) var(--d) forwards}
+@keyframes lit{to{opacity:1;color:#F5F5F7}}
+.tl2.lit i{animation:liti .5s cubic-bezier(.2,.8,.2,1) var(--d) forwards}
+@keyframes liti{to{box-shadow:inset 0 0 0 3px #FF7A33,0 0 60px rgba(255,122,51,.35);transform:translateY(-10px)}}
+.tl2.scat{animation:scat .9s cubic-bezier(.5,0,.75,0) var(--m) forwards}
+@keyframes scat{to{transform:translate(var(--x),360px) rotate(var(--r)) scale(.7);opacity:0;filter:blur(10px)}}
+.job{top:1230px;font:600 56px Inter;letter-spacing:-.02em;color:#F5F5F7;animation:blurin .6s cubic-bezier(.2,.8,.2,1) var(--d) forwards,off 1ms linear var(--o) forwards}
 .small{position:absolute;left:60px;right:120px;text-align:center;font:500 30px Inter;color:#86868B;opacity:0;animation:fin .8s ease var(--d) forwards}
 """
 
@@ -71,58 +80,81 @@ def scene(i, body, cls=""):
     s, e = ST[i], (ST[i + 1] if i + 1 < len(ST) else None)
     st = f"--s:{s}s" + (f";--e:{e}s" if e is not None else "")
     parts.append(f'<section class="scene {cls}" style="{st}">{body}</section>')
-def t(cls, txt, d, now=False):
-    return f'<div class="t {cls}{" now" if now else ""}" style="--d:{d:.2f}s">{txt}</div>'
+def t(cls, txt, d, now=False, top=None):
+    return f'<div class="t {cls}{" now" if now else ""}" style="--d:{d:.2f}s{f';top:{top}px' if top else ''}">{txt}</div>'
 def phone(i, inner):
     s, e = ST[i], ST[i + 1]
     return f'<div class="ph" style="--d:{s + .1:.2f}s;--p:{e - s + .5:.2f}s">{inner}</div>'
 
-# 0 hook: three apps, just to scan? (fully on screen at frame 0)
-s = ST[0]; m = ST[1] + .3
-tiles = "".join(f'<div class="tl" style="--m:{m:.2f}s;--x:{x}px"><i>{svg(k, 120)}</i>{lab}</div>'
-                for k, lab, x in [("doc", "Scan", 280), ("qr", "Read", 0), ("make", "Make", -280)])
-scene(0, t("h", "Three apps.", s, True).replace('class="t h now"', 'class="t h now" style="top:400px"') + t("h2", "Just to scan?", s + 1.1) + f'<div class="tiles">{tiles}</div>', "first")
+# 0-3 intro (~11 s before the reveal): three apps for three jobs -> each job named -> stop -> use one
+JOBS = [("doc", "Document<br>scanning", "Scanning documents"), ("qr", "QR &amp; barcode<br>scanning", "Scanning QR codes &amp; barcodes"),
+        ("make", "QR code<br>generator", "Making QR codes")]
+def tiles(cls="", lit=None, scat=None):
+    out = ""
+    for j, (k, lab, _) in enumerate(JOBS):
+        st = ""
+        if lit is not None: st += f"--d:{lit[j]:.2f}s;"
+        if scat is not None: st += f"--m:{scat + j * .08:.2f}s;--x:{(j - 1) * 260}px;--r:{(j - 1) * 14}deg;"
+        out += f'<div class="tl2 {cls}" style="{st}"><i>{svg(k, 120)}</i>{lab}</div>'
+    return f'<div class="tiles">{out}</div>'
 
-# 1 or one: the tiles merge into the Scannera icon
-s = ST[1]
-scene(1, f'<div class="tiles" style="opacity:1">{tiles}</div><div class="glow" style="--d:{s + .7:.2f}s"></div>'
-      f'<img class="icon" style="--d:{s + .8:.2f}s" src="{ICON}">'
-      + t("h", "Or just <span class=grad>one.</span>", s + .15) + t("sub", "", 0)
-      + f'<div class="t" style="top:1130px;font:700 96px Inter;letter-spacing:-.04em;--d:{s + 1.5:.2f}s">Scannera</div>')
+# 0 hook (fully on screen at frame 0)
+s = ST[0]
+scene(0, t("h", "Three apps", s, True, top=330)
+      + t("h2", "for three jobs?", s + .9, top=470) + tiles(), "first")
 
-# 2 scan: crop -> pages
+# 1 each job lit as the voice names it
+s, e = ST[1], ST[2]; v = e - s - .6
+lit = [s + .2, s + .2 + .30 * v, s + .2 + .62 * v]
+jobs = "".join(f'<div class="t job" style="--d:{lit[j]:.2f}s;--o:{(lit[j + 1] if j < 2 else 99):.2f}s">{JOBS[j][2]}</div>' for j in range(3))
+scene(1, t("h", "Three apps", s, True, top=330)
+      + t("h2", "for three jobs?", s, True, top=470)
+      + tiles("lit", lit=lit) + jobs)
+
+# 2 stop: the three apps fall away
 s = ST[2]
-scene(2, t("h", "Scan.", s + .1) + t("sub", "Any document, into a clean PDF.", s + .5)
-      + phone(2, f'<img src="src/real/crop.png"><div class="dot" style="left:{X(540)}px;top:{X(2000)}px;--d:{s + 1.9:.2f}s"></div>'
+scene(2, tiles("scat", scat=s + 1.1) + t("h", "Stop using", s + .1, top=400)
+      + t("h2", "three apps.", s + .4, top=540))
+
+# 3 use one: Scannera
+s = ST[3]
+scene(3, f'<div class="glow" style="--d:{s + .2:.2f}s"></div><img class="icon" style="--d:{s + .3:.2f}s" src="{ICON}">'
+      + t("h", "Use just <span class=grad>one.</span>", s + .1)
+      + f'<div class="t" style="top:1130px;font:700 96px Inter;letter-spacing:-.04em;--d:{s + 1.1:.2f}s">Scannera</div>')
+
+# 4 scan: crop -> pages
+s = ST[4]
+scene(4, t("h", "Scan.", s + .1) + t("sub", "Any document, into a clean PDF.", s + .5)
+      + phone(4, f'<img src="src/real/crop.png"><div class="dot" style="left:{X(540)}px;top:{X(2000)}px;--d:{s + 1.9:.2f}s"></div>'
                  f'<div class="sc" style="--d:{s + 2.3:.2f}s"><img src="src/real/pages.png"></div>'))
 
-# 3 read: real QR scan result
-s = ST[3]
-scene(3, t("h", "Read.", s + .1) + t("sub", "QR codes and barcodes. Instantly.", s + .5)
-      + phone(3, f'<img src="src/real/qr-scan-result.png"><div class="ring" style="left:{X(30)}px;top:{X(1510)}px;width:{round(1000 * SC)}px;height:{round(170 * SC)}px;--d:{s + 1.6:.2f}s"></div>'))
+# 5 read: real QR scan result
+s = ST[5]
+scene(5, t("h", "Read.", s + .1) + t("sub", "QR codes and barcodes. Instantly.", s + .5)
+      + phone(5, f'<img src="src/real/qr-scan-result.png"><div class="ring" style="left:{X(30)}px;top:{X(1510)}px;width:{round(1000 * SC)}px;height:{round(170 * SC)}px;--d:{s + 1.6:.2f}s"></div>'))
 
-# 4 make: real QR generator, text types in, code appears
-s = ST[4]
-scene(4, t("h", "Make.", s + .1) + t("sub", "Your own QR codes.", s + .5)
-      + phone(4, f'<img src="src/real/qr-generator.png">'
+# 6 make: real QR generator, text types in, code appears
+s = ST[6]
+scene(6, t("h", "Make.", s + .1) + t("sub", "Your own QR codes.", s + .5)
+      + phone(6, f'<img src="src/real/qr-generator.png">'
                  f'<div class="cover" style="left:{X(105)}px;top:{X(300)}px;width:{X(1000) - X(105)}px;height:{round(76 * SC)}px;--d:{s + 1.0:.2f}s;--n:36"></div>'
                  f'<div class="cover" style="left:{X(105)}px;top:{X(376)}px;width:{round(320 * SC)}px;height:{round(76 * SC)}px;--d:{s + 1.9:.2f}s;--n:11"></div>'
                  f'<div class="dot" style="left:{X(540)}px;top:{X(590)}px;--d:{s + 2.6:.2f}s"></div>'
                  f'<div class="qrcover" style="left:{X(63)}px;top:{X(907)}px;width:{round(954 * SC)}px;height:{round(951 * SC)}px;--d:{s + 2.9:.2f}s"></div>'))
 
-# 5 keep: real recent scans
-s = ST[5]
-scene(5, t("h", "Keep.", s + .1) + t("sub", "Every scan, saved.", s + .5)
-      + phone(5, f'<img src="src/real/recent-scans.png"><div class="ring" style="left:{X(20)}px;top:{X(1750)}px;width:{round(1040 * SC)}px;height:{round(240 * SC)}px;--d:{s + 1.5:.2f}s"></div>'))
+# 7 keep: real recent scans
+s = ST[7]
+scene(7, t("h", "Keep.", s + .1) + t("sub", "Every scan, saved.", s + .5)
+      + phone(7, f'<img src="src/real/recent-scans.png"><div class="ring" style="left:{X(20)}px;top:{X(1750)}px;width:{round(1040 * SC)}px;height:{round(240 * SC)}px;--d:{s + 1.5:.2f}s"></div>'))
 
-# 6 offline
-s = ST[6]
-scene(6, t("h", "Offline.", s + .1) + t("sub", "No internet needed.<br>It all stays on your phone.", s + .6)
+# 8 offline
+s = ST[8]
+scene(8, t("h", "Offline.", s + .1) + t("sub", "No internet needed.<br>It all stays on your phone.", s + .6)
       + f'<div class="plane" style="--d:{s + .3:.2f}s">{PLANE}</div>')
 
-# 7 end
-s = ST[7]
-scene(7, f'<div class="glow" style="--d:{s:.2f}s;top:820px"></div><img class="icon" style="--d:{s + .1:.2f}s;top:560px;width:300px;height:300px;border-radius:70px" src="{ICON}">'
+# 9 end
+s = ST[9]
+scene(9, f'<div class="glow" style="--d:{s:.2f}s;top:820px"></div><img class="icon" style="--d:{s + .1:.2f}s;top:560px;width:300px;height:300px;border-radius:70px" src="{ICON}">'
       + f'<div class="t" style="top:900px;font:700 110px Inter;letter-spacing:-.045em;--d:{s + .4:.2f}s">Scannera</div>'
       + f'<div class="t" style="top:1050px;font:600 54px Inter;letter-spacing:-.02em;color:#86868B;--d:{s + .9:.2f}s">One app. <span class=grad>Everything scanned.</span></div>'
       + f'<div class="small" style="top:1190px;--d:{s + 1.4:.2f}s;color:#F5F5F7;font-weight:600;font-size:36px">Free to start</div>'
