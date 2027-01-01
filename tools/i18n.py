@@ -421,7 +421,8 @@ def translate_page(src, path, lang, d, missing):
 
 
 def all_html():
-    langs = {c for c, *_ in LANGS if c != "en"}
+    # /hi/ holds hand-written Hindi posts, so the build leaves it alone
+    langs = {c for c, *_ in LANGS if c != "en"} | {"hi"}
     for f in sorted(DOCS.rglob("*.html")):
         rel = f.relative_to(DOCS)
         if rel.parts[0] in langs:

@@ -18,7 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 SITE = "https://scannera.in"
-LANG_DIRS = ("ja", "ko", "zh", "es", "it", "de", "fr")
+LANG_DIRS = ("ja", "ko", "zh", "es", "it", "de", "fr", "hi")
 
 # Elements whose content never belongs in the text version.
 DROP_TAGS = {"script", "style", "svg", "header", "footer", "nav", "noscript", "template", "picture", "img", "button"}

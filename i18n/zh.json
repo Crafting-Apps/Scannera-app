@@ -716,5 +716,11 @@
  "Natural, Original, Grayscale, Black &amp; White, Magic Color and Auto Enhance clean up contrast and readability before the page is exported.": "自然、原图、灰度、黑白、魔法色彩和自动增强，在页面导出前优化对比度和可读性。",
  "Natural": "自然",
  "The default. Evens out the lighting, whitens the paper and sharpens the text, so the page looks like a scan rather than a photo.": "默认滤镜。让光线更均匀、纸张更白、文字更清晰，使页面看起来像扫描件而不是照片。",
- "Lifts the page towards a clean white background with crisp dark text, the way a flatbed scanner would render it. A good choice for everyday paperwork.": "把页面提亮成干净的白色背景和清晰的深色文字，就像平板扫描仪的效果。日常文件的理想选择。"
+ "Lifts the page towards a clean white background with crisp dark text, the way a flatbed scanner would render it. A good choice for everyday paperwork.": "把页面提亮成干净的白色背景和清晰的深色文字，就像平板扫描仪的效果。日常文件的理想选择。",
+ "QR scanner": "二维码扫描",
+ "CamScanner, Adobe Scan and Genius Scan are capable apps with real engineering behind them. CamScanner and Adobe Scan use their own cloud to read text, and all three charge every year for their advanced features. Scannera does the work on your phone, needs no account, and asks for one payment or none at all.": "CamScanner、Adobe Scan 和 Genius Scan 都是有扎实技术支撑的好应用。但 CamScanner 和 Adobe Scan 使用自己的云端识别文字，三款应用的高级功能都按年收费。Scannera 在你的手机上完成处理，无需账号，只需付一次钱，甚至完全不用付。",
+ "Signing through Genius Sign, a separate app, on iPhone": "签名需在 iPhone 上使用另一款应用 Genius Sign",
+ "Can Scannera make a searchable PDF?": "Scannera 能生成可搜索的 PDF 吗？",
+ "Yes. When you export a scan, the recognised text goes into the PDF as an invisible layer, so you can search, select and copy it in other PDF apps. This works for English and most Western European languages. Text in Hindi, Marathi, Chinese, Japanese and Korean is searchable inside Scannera, but is not added to the exported PDF.": "可以。导出扫描件时，识别出的文字会作为不可见图层写入 PDF，因此可以在其他 PDF 应用中搜索、选择和复制。支持英语和大多数西欧语言。印地语、马拉地语、中文、日语和韩语的文字可以在 Scannera 内搜索，但不会写入导出的 PDF。",
+ "Searchable PDF export for English and most Western European languages": "导出可搜索的 PDF（英语和大多数西欧语言）"
 }

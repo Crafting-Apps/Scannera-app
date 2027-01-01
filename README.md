@@ -84,6 +84,8 @@ in `docs/` stay the source; the translated copies are generated and committed.
   missing, add them to the `i18n/<lang>.json` files, then run `build`. A
   missing string falls back to English rather than breaking the page.
 - Do not edit files under `docs/<lang>/` by hand; the next build overwrites them.
+- Hindi posts live at `docs/hi/blog/<slug>/` and are written by hand; the build
+  skips them. Link each one to its English original with `hreflang` both ways.
 - The blog and privacy policy are English only; their switcher links go to
   each language's home page.
 - On English pages, `site.js` offers (never forces) a translation when the

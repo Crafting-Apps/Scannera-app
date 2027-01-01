@@ -2,7 +2,7 @@
 
 > The text of every English page on scannera.in, generated from the site. For a short index with one line per page, see https://scannera.in/llms.txt
 
-Pages: 22. The home page and the five main pages are also published in Japanese, Korean, Simplified Chinese, Spanish, Italian, German and French; this file has the English versions only.
+Pages: 25. The home page and the five main pages are also published in Japanese, Korean, Simplified Chinese, Spanish, Italian, German and French; this file has the English versions only.
 
 # Scannera: Private Document Scanner, PDF & OCR for Android
 
@@ -254,7 +254,7 @@ URL: https://scannera.in/compare/
 
 ## Scannera vs the subscription scanners
 
-CamScanner, Adobe Scan and Genius Scan are capable apps with real engineering behind them. They also process your pages on their servers, ask you to sign in, and charge you again every year. Scannera does the work on your phone, needs no account, and asks for one payment or none at all.
+CamScanner, Adobe Scan and Genius Scan are capable apps with real engineering behind them. CamScanner and Adobe Scan use their own cloud to read text, and all three charge every year for their advanced features. Scannera does the work on your phone, needs no account, and asks for one payment or none at all.
 
 Android 8.0 and later · Free to use · Optional one-time Pro upgrade
 
@@ -296,7 +296,7 @@ How the main Android document scanners differ on the things that decide where yo
 | Works fully offline | Yes, in airplane mode | Core capture yes; server-side features no | Capture yes; OCR and cloud features no | Largely yes for capture and export | No; the scan is a OneDrive upload |
 | Text recognition (OCR) | On-device, bundled model: Latin scripts plus Hindi, Marathi, Chinese, Japanese, Korean | Cloud OCR, many languages, page quotas on paid plans | Cloud OCR, page limits by plan | OCR included in the paid plans | Cloud OCR through Microsoft 365 |
 | Watermark on free exports | Small Scannera mark on free; gone on Pro | Watermark on the free tier | No watermark | Free tier is limited rather than watermarked | No watermark |
-| Annotate, fill and sign | Draw, highlight, text, shapes, arrows, dates, notes, forms and signatures (Pro) | Annotation and signing on paid plans | Signing via Adobe Acrobat sign-in | Annotation and signing on paid plans | Handled in other Microsoft apps, not the scanner |
+| Annotate, fill and sign | Draw, highlight, text, shapes, arrows, dates, notes, forms and signatures (Pro) | Annotation and signing on paid plans | Signing via Adobe Acrobat sign-in | Signing through Genius Sign, a separate app, on iPhone | Handled in other Microsoft apps, not the scanner |
 | Custom watermarks | Your own text, reusable (Pro) | On paid plans | Not a focus of the app | Not a focus of the app | Not included |
 | QR and barcode tools | Scanner for standard formats, plus a generator (3 free codes, unlimited with Pro) | Separate feature set, plan dependent | Not included | Not included | Not included |
 | Backup | Optional, off by default, to your Google Drive | Provider's own cloud, central to the product | Adobe Document Cloud, central to the product | Exports to your own cloud services | OneDrive, and only OneDrive |
@@ -772,6 +772,10 @@ Yes. Existing PDFs and images can be imported from your device, edited in the sa
 
 Six filters are available before export: Natural, Original, Grayscale, Black and White, Magic Color and Auto Enhance. Edge detection, perspective correction and shadow removal are applied first, so the filter works on a flat, square page rather than an angled photograph of one.
 
+### Can Scannera make a searchable PDF?
+
+Yes. When you export a scan, the recognised text goes into the PDF as an invisible layer, so you can search, select and copy it in other PDF apps. This works for English and most Western European languages. Text in Hindi, Marathi, Chinese, Japanese and Korean is searchable inside Scannera, but is not added to the exported PDF.
+
 ### Can I add a watermark to an exported PDF?
 
 Yes. Custom text watermarks can be applied to exported PDFs and shared images, which is useful for marking a document as a copy or as confidential before sending it.
@@ -918,6 +922,10 @@ The extracted text can be copied, shared and searched as plain text, so it can g
 ### Can I search inside my scanned documents?
 
 Yes. The in-app search runs across the text recognised inside your scans as well as document and folder names, so you can find a page by something written on it.
+
+### Can Scannera make a searchable PDF?
+
+Yes. When you export a scan, the recognised text goes into the PDF as an invisible layer, so you can search, select and copy it in other PDF apps. This works for English and most Western European languages. Text in Hindi, Marathi, Chinese, Japanese and Korean is searchable inside Scannera, but is not added to the exported PDF.
 
 ### Can I run OCR on a PDF I already have?
 
@@ -1092,6 +1100,96 @@ No. Scannera does not sell, rent or trade personal data or document content. The
 ### Can I use Scannera completely offline?
 
 Yes. With Drive backup left off, the entire scanning workflow (capture, correction, filtering, OCR, annotation, signing, watermarking and PDF export) runs in airplane mode.
+
+---
+
+# QR Code and Barcode Scanner for Android | Scannera
+
+URL: https://scannera.in/qr-barcode-scanner-android/
+
+> Scan QR codes and barcodes offline on Android and see what a code says before you open it. No account, no ads, and a QR code generator built in.
+
+## QR Code and Barcode Scanner for Android
+
+Scannera reads QR codes and barcodes on your phone, with no internet, account or ads. It shows you what a code says before anything opens, keeps your recent scans on the device, and can turn your own text or link into a QR code.
+
+Android 8.0 and later · 5 free code scans · Optional one-time Pro upgrade
+
+**Offline** – Decoded on your phone
+
+**13 formats** – QR codes and barcodes
+
+**Look first** – Nothing opens on its own
+
+**History** – Recent scans stay on the device
+
+How it works
+
+### Scan a QR code or barcode
+
+1. **Open the QR tab** and point the camera at the code. There is a torch button for dark places.
+2. **Read the result.** Scannera shows the full text, number or link on the screen.
+3. **Choose what to do.** Copy it, share it, or open it if it is a link.
+
+A QR code can hide where it leads, so seeing the full link first matters. Our guide to [scanning QR codes offline and spotting fake ones](https://scannera.in/blog/scan-qr-code-offline-android/) explains what to check before you open a link or pay.
+
+Formats
+
+### QR code and barcode formats it reads
+
+| Type | Formats | Where you see them |
+| --- | --- | --- |
+| 2D codes | QR Code, Data Matrix, PDF417, Aztec | Links, tickets, boarding passes, small parts |
+| Product barcodes | EAN-13, EAN-8, UPC-A, UPC-E | Groceries, books and packaged goods |
+| Shipping and stock | Code 128, Code 39, Code 93, ITF, Codabar | Parcels, warehouses, libraries |
+
+Generator
+
+### Make your own QR code
+
+Under Tools, type any text or paste a link, and Scannera builds the QR code inside the app. Nothing you type is sent to a server. Use it for a shop's web address, a short note or a link you want someone to scan from your screen.
+
+The free version makes 3 QR codes. Pro removes the limit and lets you share a code as an image, for a poster or a message.
+
+Being straight with you
+
+### When you do not need this
+
+If you only scan a QR code now and then, the camera on most Android phones already does it, free and without limits.
+
+Scannera makes more sense when you also scan paper: documents, text recognition and codes are in one app, and it reads the older barcode types that some phone cameras skip. It does not scan UPI codes to pay. Use your payment app for that.
+
+FAQ
+
+### QR codes and barcodes, answered
+
+### Can Scannera scan QR codes without internet?
+
+Yes. Codes are decoded on your phone, so reading one needs no connection. You only need internet to open a link that the code contains.
+
+### Which barcode formats can it read?
+
+QR Code, Data Matrix, PDF417 and Aztec, plus the product and shipping barcodes EAN-13, EAN-8, UPC-A, UPC-E, Code 128, Code 39, Code 93, Codabar and ITF.
+
+### Does it open links automatically?
+
+No. Scannera shows the full text or link first. Nothing opens until you tap Open.
+
+### Is the QR scanner free?
+
+The free version includes 5 code scans and 3 generated QR codes in total. Pro, a one-time US$9.99 purchase, removes both limits and lets you share the QR codes you make.
+
+### Can it look up a product or price from a barcode?
+
+No. Scannera shows the number stored in the barcode, which you can copy or share. It does not look up products or prices.
+
+### Can I make a Wi-Fi or contact card QR code?
+
+There is no form for these. The generator turns any text or link into a QR code.
+
+### Who can see the codes I scan?
+
+Only you. Up to 50 recent scans are kept on your phone, and you can delete them one by one or clear the list. Anonymous analytics record the type of code, such as link or text, but never its contents.
 
 ---
 
@@ -1334,7 +1432,7 @@ Scannera is free to use. The free version adds a small Scannera mark to exported
 
 Based on each app's own help pages, checked December 2026.
 
-For a closer look at Scannera against Genius Scan, the OneDrive scanner and others, see our [scanner comparison](https://scannera.in/compare/), or read [Scannera vs Adobe Scan](https://scannera.in/compare/scannera-vs-adobe-scan/) and [Scannera vs CamScanner](https://scannera.in/compare/scannera-vs-camscanner/).
+For a closer look, see [Scannera vs Microsoft Lens](https://scannera.in/compare/scannera-vs-microsoft-lens/), [Scannera vs Genius Scan](https://scannera.in/compare/scannera-vs-genius-scan/), [Scannera vs Adobe Scan](https://scannera.in/compare/scannera-vs-adobe-scan/), or the full [scanner comparison](https://scannera.in/compare/).
 
 ### Moving from Lens to Scannera
 
@@ -2074,7 +2172,7 @@ To be clear about the free version: it **does** add a small Scannera mark to exp
 
 Based on each app's own pages and listings, checked December 2026.
 
-For a closer look, see [Scannera vs CamScanner](https://scannera.in/compare/scannera-vs-camscanner/), [Scannera vs Adobe Scan](https://scannera.in/compare/scannera-vs-adobe-scan/), or the full [scanner comparison](https://scannera.in/compare/).
+For a closer look, see [Scannera vs CamScanner](https://scannera.in/compare/scannera-vs-camscanner/), [Scannera vs Adobe Scan](https://scannera.in/compare/scannera-vs-adobe-scan/), [Scannera vs Genius Scan](https://scannera.in/compare/scannera-vs-genius-scan/), or the full [scanner comparison](https://scannera.in/compare/).
 
 ### How to switch from CamScanner without losing scans
 
@@ -2347,7 +2445,7 @@ Most shop receipts are printed on thermal paper, which uses heat-sensitive chemi
 
 ### What is the best free receipt scanner app for Android?
 
-Google Drive's scanner saves searchable PDFs to your Drive. Files by Google saves PDFs on your phone. Scannera keeps receipts in folders on your phone and searches the text inside them, offline and without an account; its free version allows up to 3 pages per scan and 3 saved documents.
+Google Drive's scanner saves searchable PDFs to your Drive. Files by Google saves PDFs on your phone. Scannera keeps receipts in folders on your phone and searches the text inside them, offline and without an account, and receipts in English export as searchable PDFs too; its free version allows up to 3 pages per scan and 3 saved documents.
 
 ### Can I make a faded receipt readable again?
 
@@ -2425,7 +2523,7 @@ Google Lens recognises QR codes when you point it at them. On phones with Circle
 
 #### Scannera: offline scanning with a history
 
-**Scannera**, our app, has a QR tab that reads QR codes and barcodes on your phone, with no account and no internet needed. When it reads a code, it shows the result first: you see the full text or link and choose what to do with it, so nothing opens on its own. You can copy or share the result, and recent scans are kept in a list on your phone, where you can copy, share or delete them, or clear the list. It can also create a QR code from any link or text, which is handy for sharing a website, a phone number or a note with family.
+**Scannera**, our app, has a QR tab that reads [QR codes and barcodes](https://scannera.in/qr-barcode-scanner-android/) on your phone, with no account and no internet needed. When it reads a code, it shows the result first: you see the full text or link and choose what to do with it, so nothing opens on its own. You can copy or share the result, and recent scans are kept in a list on your phone, where you can copy, share or delete them, or clear the list. It can also create a QR code from any link or text, which is handy for sharing a website, a phone number or a note with family.
 
 The result appears first, with Copy and Share. Nothing opens until you choose to.
 
@@ -2479,6 +2577,7 @@ Yes. Scannera reads QR codes and barcodes on your phone without internet, shows 
 
 - [Are document scanner apps safe? – Where your scans go, and how to check any app.](https://scannera.in/blog/do-scanner-apps-upload-documents/)
 - [How to copy text from a photo on Android – Pull text out of images, signs and screenshots.](https://scannera.in/blog/copy-text-from-photo-android/)
+- [QR code and barcode scanner – The formats Scannera reads, and its QR code generator.](https://scannera.in/qr-barcode-scanner-android/)
 - [An offline scanner for Android – Scan documents, read text and QR codes with no internet.](https://scannera.in/offline-document-scanner-android/)
 
 **About the author.** The Scannera Team builds Scannera, a privacy-first document scanner for Android that scans, reads and signs documents on your phone, with no account and no uploads. Questions or corrections: scannera.support@gmail.com.
@@ -2845,7 +2944,7 @@ In Adobe cloud storage, according to Adobe's help pages, and you can save a copy
 
 It is a monthly or yearly subscription, and the price depends on your country; the app shows it before you buy. Scannera Pro is a one-time US$9.99 purchase, with your local price shown in the app.
 
-See also: [Scannera vs CamScanner](https://scannera.in/compare/scannera-vs-camscanner/), the [full comparison](https://scannera.in/compare/) with Genius Scan and the OneDrive scanner, and [Are document scanner apps safe?](https://scannera.in/blog/do-scanner-apps-upload-documents/)
+See also: [Scannera vs CamScanner](https://scannera.in/compare/scannera-vs-camscanner/), [Scannera vs Genius Scan](https://scannera.in/compare/scannera-vs-genius-scan/), the [full comparison](https://scannera.in/compare/) with the OneDrive scanner, and [Are document scanner apps safe?](https://scannera.in/blog/do-scanner-apps-upload-documents/)
 
 ### Sources
 
@@ -2853,3 +2952,167 @@ See also: [Scannera vs CamScanner](https://scannera.in/compare/scannera-vs-camsc
 2. [Troubleshooting: Adobe Scan for Android (OCR requirements, Android version)](https://www.adobe.com/devnet-docs/adobescan/android/en/troubleshooting.html), Adobe. Checked 22 December 2026.
 3. [Upload and export scans: Adobe Scan for Android](https://www.adobe.com/devnet-docs/adobescan/android/en/export.html), Adobe. Checked 22 December 2026.
 4. [Manage subscriptions: Adobe Scan (Premium features, OCR limit, storage)](https://www.adobe.com/devnet-docs/adobescan/ios/en/managingsubscriptions.html), Adobe. Checked 22 December 2026.
+
+---
+
+# Scannera vs Genius Scan: Price, OCR and Free Limits
+
+URL: https://scannera.in/compare/scannera-vs-genius-scan/
+
+> Scannera vs Genius Scan on Android: two scanners that keep pages on your phone, compared on free limits, OCR, price and sync.
+
+## Scannera vs Genius Scan
+
+The short answer: both apps scan on your phone and need no account to start. **Genius Scan** has the more generous free plan, with unlimited scanning and no watermark, and it runs on iPhone too. Its text recognition is part of a yearly subscription. **Scannera** includes offline text recognition for free, and its Pro upgrade is a single US$9.99 payment, but the free version limits how much you can scan and save.
+
+Scannera is our app. The Genius Scan column summarises what its maker publishes, with sources at the end.
+
+Side by side
+
+### Scannera and Genius Scan compared
+
+|  | Scannera | Genius Scan |
+| --- | --- | --- |
+| Platforms | Android 8.0 and later | Android, iPhone and iPad |
+| Account | None. A Google sign-in only if you turn on Drive backup | None for the free Basic plan |
+| Where scans are stored | On your phone; optional backup to your own Google Drive | On your device by default; optional Genius Cloud backup and sync on Ultra |
+| Free version | Scanning, OCR, QR scanning, basic drawing and App Lock; up to 3 pages per scan, 3 saved documents, 5 code scans and 3 generated QR codes; small mark on exports | Unlimited scanning, batch mode and multi-page PDFs, with no watermark |
+| Text recognition (OCR) | On the phone, included free | On the phone, in the paid Ultra plan |
+| Searchable PDF export | Included free, for English and most Western European languages | In the paid Ultra plan |
+| QR codes and barcodes | Scanner for both, plus a QR code generator | Not listed among the app's features |
+| Paid plan | Pro: US$9.99 once, no subscription | Ultra: US$39.99 a year |
+| What paying adds | Unlimited pages, documents and codes, no export mark, signatures, form filling, custom watermarks, automatic Drive backup | OCR, searchable PDFs, automatic export, app and PDF protection, cloud backup, sync and web access |
+
+Based on each app's own pages, checked 1 January 2027. Prices vary by country; the price in your store is the one that counts.
+
+Being fair about it
+
+### When Genius Scan is the better choice
+
+**You scan a lot and do not want to pay.** Genius Scan's free plan has no page or document limit and adds no watermark. Scannera's free version has both limits and a mark.
+
+**You use an iPhone, or several devices.** Genius Scan runs on iPhone, iPad and Android, and its Ultra plan keeps them in sync. Scannera is Android only.
+
+**You want scans sent to cloud services automatically.** That is part of Genius Scan Ultra. Scannera backs up to your own Google Drive and nowhere else.
+
+Switching
+
+### Moving your scans from Genius Scan to Scannera
+
+1. In Genius Scan, export the documents you want to keep to your phone as PDFs.
+2. Install [Scannera](https://play.google.com/store/apps/details?id=com.craftingapps.scannera) and import the PDFs into a folder. The free version keeps up to 3 documents; Pro has no limit.
+3. Your originals stay in Genius Scan until you delete them there.
+
+FAQ
+
+### Scannera vs Genius Scan, answered
+
+### Is Scannera better than Genius Scan?
+
+It depends on what you need. Genius Scan is better for unlimited free scanning, iPhone use and sync. Scannera is better if you want free offline text recognition, QR and barcode tools, or one payment instead of a yearly plan.
+
+### Is Genius Scan free?
+
+Yes, the Basic plan is free, with unlimited scanning and no watermark. Text recognition, cloud backup and sync are in the Ultra plan, listed at US$39.99 a year.
+
+### Does Genius Scan upload my documents?
+
+Not by default. Its maker says scans are stored on your device and that text recognition runs there. Its optional cloud backup stores copies online, and an optional feature that suggests document names sends the text of the first page to OpenAI.
+
+### Which one has free OCR?
+
+Scannera. Text recognition runs on the phone and is part of the free version. In Genius Scan it is part of the paid Ultra plan.
+
+### How much does each one cost?
+
+Scannera Pro is a one-time US$9.99 purchase. Genius Scan Ultra is listed at US$39.99 a year. Your local price may differ.
+
+See also: [Scannera vs CamScanner](https://scannera.in/compare/scannera-vs-camscanner/), [Scannera vs Adobe Scan](https://scannera.in/compare/scannera-vs-adobe-scan/), [Scannera vs Microsoft Lens](https://scannera.in/compare/scannera-vs-microsoft-lens/), and the [full comparison](https://scannera.in/compare/).
+
+### Sources
+
+1. [About Genius Scan for AI assistants (plans, storage, OCR)](https://thegrizzlylabs.com/genius-scan/ai-info/), The Grizzly Labs. Checked 1 January 2027.
+2. [Genius Scan pricing](https://thegrizzlylabs.com/genius-scan/pricing/), The Grizzly Labs. Checked 1 January 2027.
+3. [Genius Scan privacy policy](https://help.thegrizzlylabs.com/article/369-privacy-policy), The Grizzly Labs. Checked 1 January 2027.
+
+---
+
+# Scannera vs Microsoft Lens: Replacing Lens on Android
+
+URL: https://scannera.in/compare/scannera-vs-microsoft-lens/
+
+> Microsoft Lens stopped scanning in March 2026. How Scannera compares with Lens and the OneDrive scanner on storage, OCR, sign-in and price.
+
+## Scannera vs Microsoft Lens
+
+The short answer: **Microsoft Lens** can no longer make new scans. Microsoft retired it in early 2026 and points people to the scanner in OneDrive, which saves to the cloud. **Scannera** still works the way many people used Lens: scan, clean up the page, read the text and keep the PDF on your phone. It is Android only, and the free version has limits that Lens did not.
+
+Scannera is our app. The Lens column describes the app as it was before it was retired, from Microsoft's own support pages.
+
+Side by side
+
+### Scannera and Microsoft Lens compared
+
+|  | Scannera | Microsoft Lens |
+| --- | --- | --- |
+| Can you scan with it today? | Yes | No. New scans stopped on 9 March 2026 |
+| Available to download | Yes, on Google Play | No. Removed from Google Play and the App Store on 9 February 2026 |
+| Platforms | Android 8.0 and later | Was on Android and iPhone |
+| Where scans were saved | In the app on your phone; optional backup to your own Google Drive | Phone gallery or a PDF on the device, or OneNote, OneDrive, Word and PowerPoint |
+| Sign-in | None. A Google sign-in only if you turn on Drive backup | A Microsoft account for saving to OneNote, OneDrive, Word or PowerPoint |
+| Text from a page (OCR) | On the phone and offline: Latin-script languages, Hindi, Marathi, Chinese, Japanese and Korean | Text mode in 30 languages, plus tables in 21 and English handwriting |
+| QR codes | QR codes and barcodes, plus a QR code generator | QR code scanning |
+| Whiteboards | No whiteboard mode | A dedicated whiteboard mode |
+| Price | Free with limits; Pro is US$9.99 once | Was free |
+
+Based on Microsoft's support pages, checked 1 January 2027, and Scannera 1.1.0.
+
+Being fair about it
+
+### When something else is the better choice
+
+**You live in Microsoft 365.** The OneDrive scanner puts each scan straight into the storage your other Microsoft apps use. Microsoft notes that it cannot save scans to the phone itself.
+
+**You relied on whiteboard, table or handwriting capture.** Scannera has none of these. It is built for printed documents.
+
+**You want unlimited free scanning.** Lens was free. Scannera's free version allows 3 pages per scan and 3 saved documents. Files by Google is a free scanner that also saves on the phone; our [guide to Lens alternatives](https://scannera.in/blog/microsoft-lens-alternative-android/) covers it.
+
+Switching
+
+### Moving your old Lens scans to Scannera
+
+1. Do not uninstall Lens yet. Microsoft says past scans stay available only while the app is installed and you are signed in to the last account you used in it.
+2. Open Lens and save the scans you want to keep to your phone as PDFs or images.
+3. Install [Scannera](https://play.google.com/store/apps/details?id=com.craftingapps.scannera) and import those files. The free version keeps up to 3 documents; Pro has no limit.
+4. Once you have checked that everything is there, you can uninstall Lens.
+
+FAQ
+
+### Scannera vs Microsoft Lens, answered
+
+### Is Microsoft Lens still available?
+
+No. Microsoft removed it from Google Play and the App Store on 9 February 2026, and the app stopped making new scans on 9 March 2026. You can still see old scans if the app is installed and you are signed in.
+
+### Is Scannera a good replacement for Microsoft Lens?
+
+For scanning paper to PDF and reading the text on an Android phone, yes, especially if you want scans kept on the phone. It does not replace Lens's whiteboard, table or handwriting features, and its free version has limits.
+
+### What did Microsoft replace Lens with?
+
+Microsoft recommends the scanner in its OneDrive app. It saves scans to OneDrive and does not support saving them on your device.
+
+### Does Scannera need a Microsoft account?
+
+No. Scannera has no account at all. A Google sign-in appears only if you turn on backup to your own Google Drive.
+
+### Can Scannera save to Word or PowerPoint?
+
+No. Scannera exports PDFs and images. You can copy the recognised text and paste it into Word or any other app.
+
+See also: [all the Microsoft Lens alternatives for Android](https://scannera.in/blog/microsoft-lens-alternative-android/), [Scannera vs Genius Scan](https://scannera.in/compare/scannera-vs-genius-scan/), and the [full comparison](https://scannera.in/compare/) with CamScanner, Adobe Scan and the OneDrive scanner.
+
+### Sources
+
+1. [Retirement of Microsoft Lens](https://support.microsoft.com/en-us/lens/retirement-of-microsoft-lens), Microsoft Support. Checked 1 January 2027.
+2. [Microsoft Lens for Android (modes, languages, saving)](https://support.microsoft.com/en-us/lens/microsoft-lens-for-android), Microsoft Support. Checked 1 January 2027.

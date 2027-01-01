@@ -720,6 +720,12 @@ html:lang(ja),html:lang(zh-Hans){line-break:strict}
 html:lang(ja) :is(h1,h2,h3){word-break:auto-phrase}
 html:lang(ko){word-break:keep-all}
 
+/* Hindi pages: Devanagari needs more line height, and no tracking or italics. */
+html:lang(hi) body{font-family:Inter,"Noto Sans Devanagari",sans-serif;line-height:1.8}
+html:lang(hi){--display:"Playfair Display","Noto Sans Devanagari",sans-serif}
+html:lang(hi) :is(h1,h2,h3,.brand,.menu a){letter-spacing:0;line-height:1.4}
+html:lang(hi) em{font-style:normal}
+
 /* Home page video: a thumbnail link until clicked, then a youtube-nocookie player. */
 .video .yt{position:relative;display:block;max-width:880px;margin:0 auto;aspect-ratio:16/9;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--border);background:#0A1022}
 .video .yt img,.video .yt iframe{display:block;width:100%;height:100%;object-fit:cover;border:0}
