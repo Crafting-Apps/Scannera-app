@@ -42,11 +42,11 @@ Page borders are found instantly and the skew is corrected, so a photo taken at 
 
 ### Shadow removal and enhancement
 
-Uneven lighting and hand shadows are removed. Five filters sharpen contrast and readability: Original, Grayscale, B&W, Magic Color and Auto Enhance.
+Uneven lighting and hand shadows are removed. Six filters sharpen contrast and readability: Natural, Original, Grayscale, B&W, Magic Color and Auto Enhance.
 
 ### Multi-page batch scanning
 
-Capture page after page in one session, review them together at the end, and export the lot as a single PDF. There is no page limit on either plan.
+Capture page after page in one session, review them together at the end, and export the lot as a single PDF. Free scans hold up to 3 pages each; Pro has no page limit.
 
 ### Dedicated capture modes
 
@@ -184,8 +184,8 @@ Everything you need to scan a document today
 - Basic drawing
 - App Lock
 - PDF export carries a small Scannera watermark
-- Up to 3 saved documents, with unlimited pages in each
-- Up to 3 code scans
+- Up to 3 pages per scan and 3 saved documents
+- Up to 5 code scans and 3 generated QR codes
 
 Start free
 
@@ -195,10 +195,10 @@ LIFETIME
 
 US$9.99, one-time · Your local price is shown in the app
 
-- Unlimited documents and code scans
+- Unlimited pages, documents and code scans
 - Watermark-free export, plus your own custom watermarks
 - Signatures, highlights, notes and form filling
-- QR code generator
+- Unlimited QR code generator, with sharing
 - Automatic Google Drive backup
 - Restorable on any device on the same Play account
 
@@ -238,7 +238,7 @@ No. Scannera is free to use, and Pro is a single one-time purchase of US$9.99 wi
 
 ### What does the free version include?
 
-Scanning, cropping and enhancement, on-device OCR, QR and barcode scanning, basic drawing and App Lock. You can keep up to 3 saved documents, with unlimited pages in each, and make up to 3 code scans. Exported PDFs carry a small Scannera watermark. Pro removes the watermark and these limits.
+Scanning, cropping and enhancement, on-device OCR, QR and barcode scanning, basic drawing and App Lock. It allows up to 3 pages per scan, 3 saved documents, 5 code scans and 3 generated QR codes. Exported PDFs carry a small Scannera watermark. Pro removes the watermark and these limits.
 
 ### What can it scan?
 
@@ -298,7 +298,7 @@ How the main Android document scanners differ on the things that decide where yo
 | Watermark on free exports | Small Scannera mark on free; gone on Pro | Watermark on the free tier | No watermark | Free tier is limited rather than watermarked | No watermark |
 | Annotate, fill and sign | Draw, highlight, text, shapes, arrows, dates, notes, forms and signatures (Pro) | Annotation and signing on paid plans | Signing via Adobe Acrobat sign-in | Annotation and signing on paid plans | Handled in other Microsoft apps, not the scanner |
 | Custom watermarks | Your own text, reusable (Pro) | On paid plans | Not a focus of the app | Not a focus of the app | Not included |
-| QR and barcode tools | Scanner for standard formats, plus a generator (Pro) | Separate feature set, plan dependent | Not included | Not included | Not included |
+| QR and barcode tools | Scanner for standard formats, plus a generator (3 free codes, unlimited with Pro) | Separate feature set, plan dependent | Not included | Not included | Not included |
 | Backup | Optional, off by default, to your Google Drive | Provider's own cloud, central to the product | Adobe Document Cloud, central to the product | Exports to your own cloud services | OneDrive, and only OneDrive |
 | App lock | Uses your device screen lock | Available on paid plans | Not a separate feature | Available | Not a separate feature |
 | Cost over five years | US$9.99, paid once, then nothing | Roughly US$300 | Roughly US$350 | Roughly US$200 | Free, at the price of cloud-only storage |
@@ -340,8 +340,8 @@ Everything you need to scan a document today
 - Basic drawing
 - App Lock
 - PDF export carries a small Scannera watermark
-- Up to 3 saved documents, with unlimited pages in each
-- Up to 3 code scans
+- Up to 3 pages per scan and 3 saved documents
+- Up to 5 code scans and 3 generated QR codes
 
 Start free
 
@@ -351,10 +351,10 @@ LIFETIME
 
 US$9.99, one-time · Your local price is shown in the app
 
-- Unlimited documents and code scans
+- Unlimited pages, documents and code scans
 - Watermark-free export, plus your own custom watermarks
 - Signatures, highlights, notes and form filling
-- QR code generator
+- Unlimited QR code generator, with sharing
 - Automatic Google Drive backup
 - Restorable on any device on the same Play account
 
@@ -420,7 +420,7 @@ Every step of a normal scanning session runs on your Android device, using the p
 
 - **Document capture.** The camera preview and shutter, including the dedicated modes for documents, agreements, ID cards, licences, passports and business cards.
 - **Edge detection and perspective correction.** Page borders are found and the skew is straightened locally.
-- **Image filtering.** Original, Grayscale, Black & White, Magic Color and Auto Enhance are applied on the device.
+- **Image filtering.** Natural, Original, Grayscale, Black & White, Magic Color and Auto Enhance are applied on the device.
 - **OCR.** Text recognition uses a model bundled with the app, so no page is sent away to be read.
 - **Annotation and signatures.** Drawing, highlighting, text, shapes, notes and signature placement.
 - **Watermarking.** Your own text is stamped onto exports before they leave the app.
@@ -468,7 +468,7 @@ Page boundaries are found as you frame the shot, and perspective skew is correct
 
 #### Multi-page PDF scanning
 
-Batch mode captures page after page in one session, reviews them together, and exports the set as a single PDF. Free scans have a page limit per batch; Pro removes it. More on the [PDF scanner](https://scannera.in/pdf-scanner-android/).
+Batch mode captures page after page in one session, reviews them together, and exports the set as a single PDF. Free scans hold up to 3 pages each; Pro removes the limit. More on the [PDF scanner](https://scannera.in/pdf-scanner-android/).
 
 #### Offline OCR
 
@@ -496,7 +496,7 @@ Pull in PDFs and images already on your device, sort everything into colour-code
 
 #### Five capture filters
 
-Original, Grayscale, Black & White, Magic Color and Auto Enhance clean up contrast and readability before the page is exported.
+Natural, Original, Grayscale, Black & White, Magic Color and Auto Enhance clean up contrast and readability before the page is exported.
 
 Text recognition
 
@@ -562,7 +562,7 @@ Yes. Capture, edge detection, filtering, OCR, annotation, signing, watermarking 
 
 ### Can I create PDFs offline?
 
-Yes. Scanned pages are assembled and written into a PDF on your device, including multi-page documents captured in batch mode. Free scans are limited to a set number of pages per batch and Pro removes that limit, but neither the free nor the Pro export needs a connection.
+Yes. Scanned pages are assembled and written into a PDF on your device, including multi-page documents captured in batch mode. Free scans are limited to 3 pages each and Pro removes that limit, but neither the free nor the Pro export needs a connection.
 
 ### Does Scannera have offline OCR?
 
@@ -616,7 +616,7 @@ Scannera takes a sheet of paper through a complete production run, from the mome
 
 1. **Capture.** Frame the page in the camera. There are dedicated modes for documents, agreements, ID cards, driving licences, passports and business cards, so the app knows roughly what shape it is looking for.
 2. **Detect and correct.** Page borders are found automatically, perspective skew is straightened, and shadows are removed, so a page photographed at an angle comes out square and evenly lit.
-3. **Enhance.** Five filters clean up contrast and legibility before anything is written to a file.
+3. **Enhance.** Six filters clean up contrast and legibility before anything is written to a file.
 4. **Review and organise.** Batch mode gathers the pages you captured and lets you look at them together at the end. Finished documents drop into colour-coded folders, searchable by name or by the text inside them.
 5. **Edit.** Annotate, mark up and sign the document, on scans you just took, or on PDFs you imported from elsewhere.
 6. **Watermark.** Optionally stamp your own text across the export before it leaves the app.
@@ -634,7 +634,7 @@ Most real documents are not one page. A contract runs to eight, a set of expense
 
 Batch mode is built for that. You capture page after page in a single session without stopping to save between shots, and the app holds them together as one document. At the end of the session you review the captured pages as a set, then export the whole thing as a single multi-page PDF rather than a folder of loose images.
 
-One limit worth knowing before you start a long document: free scans are capped at a set number of pages per batch. The one-time [Pro upgrade](https://scannera.in/#pricing) removes that cap. Neither the free nor the Pro export needs a connection; the page limit is the only difference to the workflow.
+One limit worth knowing before you start a long document: free scans are capped at 3 pages each. The one-time [Pro upgrade](https://scannera.in/#pricing) removes that cap. Neither the free nor the Pro export needs a connection; the page limit is the only difference to the workflow.
 
 For a step-by-step guide that also covers the free scanners built into Android, see [how to scan multiple pages into one PDF on Android](https://scannera.in/blog/scan-multiple-pages-one-pdf/).
 
@@ -642,7 +642,11 @@ Image quality
 
 ### Create clear, readable PDFs
 
-A scan is only useful if the person receiving it can read it. Five filters, each suited to a different kind of page.
+A scan is only useful if the person receiving it can read it. Six filters, each suited to a different kind of page.
+
+#### Natural
+
+The default. Evens out the lighting, whitens the paper and sharpens the text, so the page looks like a scan rather than a photo.
 
 #### Original
 
@@ -658,13 +662,11 @@ Pushes everything to two tones for maximum text contrast, and produces the small
 
 #### Magic Color
 
-Lifts the page towards a clean white background with crisp dark text, the way a flatbed scanner would render it. A good default for everyday paperwork.
+Lifts the page towards a clean white background with crisp dark text, the way a flatbed scanner would render it. A good choice for everyday paperwork.
 
 #### Auto Enhance
 
 Lets the app judge the page and adjust for it. The quickest route when you are scanning a stack of mixed documents and do not want to choose per page.
-
-#### Before the filter runs
 
 Edge detection, perspective correction and shadow removal are applied first, so the filter works on a flat, square page rather than a skewed photograph of one.
 
@@ -752,7 +754,7 @@ Yes. Scanned pages are written out as a PDF on your device, either one page at a
 
 ### Can I scan several pages into a single PDF?
 
-Yes. Batch mode captures page after page in one session without stopping to save between shots, reviews them together at the end, and exports the set as one multi-page PDF. Free scans are capped at a set number of pages per batch, and the one-time Pro upgrade removes that cap.
+Yes. Batch mode captures page after page in one session without stopping to save between shots, reviews them together at the end, and exports the set as one multi-page PDF. Free scans are capped at 3 pages each, and the one-time Pro upgrade removes that cap.
 
 ### Does the PDF scanner work without internet?
 
@@ -768,7 +770,7 @@ Yes. Existing PDFs and images can be imported from your device, edited in the sa
 
 ### How do I make a scan easier to read?
 
-Five filters are available before export: Original, Grayscale, Black and White, Magic Color and Auto Enhance. Edge detection, perspective correction and shadow removal are applied first, so the filter works on a flat, square page rather than an angled photograph of one.
+Six filters are available before export: Natural, Original, Grayscale, Black and White, Magic Color and Auto Enhance. Edge detection, perspective correction and shadow removal are applied first, so the filter works on a flat, square page rather than an angled photograph of one.
 
 ### Can I add a watermark to an exported PDF?
 
@@ -1170,13 +1172,13 @@ A dedicated scanner app is worth it when you scan regularly, deal with multi-pag
 3. **Frame the page.** Point the camera at the paper. Scannera detects the edges automatically and corrects the perspective, so a page shot at a slight angle comes out square.
 4. **Check the crop.** If the edges are off, for example on a page with a white background, drag the corners to adjust them.
 5. **Choose a filter.** Pick how the page should look: Original keeps the colours, Grayscale suits pages with photos, Black & White gives the sharpest text and the smallest file, Magic Color cleans the page to a bright white background, and Auto Enhance decides for you.
-6. **Add more pages.** For a multi-page document, keep scanning in batch mode. Each page joins the same document instead of becoming a separate file, and you can reorder the pages before you save.
+6. **Add more pages.** For a multi-page document, keep scanning in batch mode. Each page (up to 3 per scan in the free version) joins the same document instead of becoming a separate file, and you can reorder the pages before you save.
 7. **Save as PDF.** Export the pages as a single PDF and, if you like, put it into a folder such as Work, Receipts or Study.
 8. **Share it.** Send the PDF by email, WhatsApp or any other app on your phone.
 
 A multi-page agreement after edge detection, perspective correction and a filter.
 
-One thing to know before you start: in the free version, exported PDFs carry a small Scannera mark and you can keep up to 3 saved documents, with unlimited pages in each. The one-time Pro upgrade removes both.
+One thing to know before you start: in the free version, exported PDFs carry a small Scannera mark, each scan can have up to 3 pages, and you can keep up to 3 saved documents. The one-time Pro upgrade removes the mark and these limits.
 
 Scanning, text recognition and PDF export all happen on your phone, so you can do all of the above with no internet connection. The [PDF scanner for Android](https://scannera.in/pdf-scanner-android/) page goes through the whole workflow in more detail.
 
@@ -1220,7 +1222,7 @@ Scan the first page, then add the next pages in the same session before saving. 
 
 ### Is it free to scan documents on an Android phone?
 
-Yes. Google Drive, Files by Google and the Samsung camera scanner are free. Scannera is also free to use; the free version adds a small Scannera mark to exported PDFs and keeps up to 3 saved documents, and a one-time Pro purchase of US$9.99 removes both.
+Yes. Google Drive, Files by Google and the Samsung camera scanner are free. Scannera is also free to use; the free version adds a small Scannera mark to exported PDFs and allows up to 3 pages per scan and 3 saved documents, and a one-time Pro purchase of US$9.99 removes these limits.
 
 ### Can I scan documents without an internet connection?
 
@@ -1311,7 +1313,7 @@ Google Drive's scanner saves straight to Drive as a PDF (see [Google's Drive hel
 Scannera is our Android scanner, built around the same idea Lens users valued: scan quickly, keep the files yourself. Scanning, OCR and PDF export run on your phone, there is no account to create, and nothing is uploaded unless you turn on the optional Google Drive backup to your own Drive.
 
 - **Capture modes** for documents, agreements, ID cards, driving licences, passports and business cards, with automatic edge detection and perspective correction.
-- **Multi-page scanning** into a single PDF, with five filters, from full colour to crisp black and white.
+- **Multi-page scanning** into a single PDF, with six filters, from full colour to crisp black and white.
 - **On-device OCR** in English and other Latin-script languages, Hindi, Marathi, Chinese, Japanese and Korean. Copy the text out, or search across every scan.
 - **Folders and full-text search**, so scans don't pile up in your gallery.
 - **Import** your old Lens PDFs and images and keep them in the same library.
@@ -1319,7 +1321,7 @@ Scannera is our Android scanner, built around the same idea Lens users valued: s
 
 On-device OCR: select the recognised text and copy it out.
 
-Scannera is free to use. The free version adds a small Scannera mark to exported PDFs and keeps up to 3 saved documents, with unlimited pages in each; Pro removes the mark and the document limit, and adds signing, form filling and custom watermarks, for a one-time US$9.99. There is no subscription.
+Scannera is free to use. The free version adds a small Scannera mark to exported PDFs and allows up to 3 pages per scan and 3 saved documents; Pro removes the mark and both limits, and adds signing, form filling and custom watermarks, for a one-time US$9.99. There is no subscription.
 
 ### Lens alternatives at a glance
 
@@ -1332,7 +1334,7 @@ Scannera is free to use. The free version adds a small Scannera mark to exported
 
 Based on each app's own help pages, checked December 2026.
 
-For a closer look at Scannera against CamScanner, Adobe Scan, Genius Scan and the OneDrive scanner, see our [scanner comparison](https://scannera.in/compare/).
+For a closer look at Scannera against Genius Scan, the OneDrive scanner and others, see our [scanner comparison](https://scannera.in/compare/), or read [Scannera vs Adobe Scan](https://scannera.in/compare/scannera-vs-adobe-scan/) and [Scannera vs CamScanner](https://scannera.in/compare/scannera-vs-camscanner/).
 
 ### Moving from Lens to Scannera
 
@@ -1511,6 +1513,8 @@ No. Scannera processes and stores your documents on your phone. Google Drive bac
 - [Microsoft Lens alternatives for Android – Replacements that keep scans on your phone.](https://scannera.in/blog/microsoft-lens-alternative-android/)
 - [How to scan documents on an Android phone – Free built-in options and a step-by-step guide.](https://scannera.in/blog/scan-documents-android-phone/)
 - [The Best CamScanner Alternatives for Android, Without Ads – Free scanner apps with no ads, where each one saves your scans, and the honest trade-offs: Files by Google, Google Drive, Genius Scan, FairScan and Scannera.](https://scannera.in/blog/camscanner-alternatives-android/)
+- [Scannera vs CamScanner – Where scans go, ads, OCR and price, and when CamScanner is the better pick.](https://scannera.in/compare/scannera-vs-camscanner/)
+- [Scannera vs Adobe Scan – Sign-in, cloud storage, offline OCR and price side by side.](https://scannera.in/compare/scannera-vs-adobe-scan/)
 - [How to Scan a QR Code Offline on Android, and Spot a Fake One – QR codes can be read without internet, and five checks that stop a fake code costing you money.](https://scannera.in/blog/scan-qr-code-offline-android/)
 
 **About the author.** The Scannera Team builds Scannera, a privacy-first document scanner for Android that scans, reads and signs documents on your phone, with no account and no uploads. Questions or corrections: scannera.support@gmail.com.
@@ -1578,7 +1582,7 @@ If you regularly scan long documents, a dedicated scanner saves time. Scannera's
 
 Every page of an agreement, captured in one batch and saved as one PDF.
 
-Everything happens on your phone, with no account and no upload, so a long contract never leaves your device. On-device OCR also reads the text on every page, so later you can search for a word and find the right document. One limit to know: the free version keeps up to 3 saved documents and adds a small Scannera mark to exported PDFs. There is no cap on pages, so a long document still fits in one PDF. The one-time Pro upgrade removes both. The [multi-page PDF scanner](https://scannera.in/pdf-scanner-android/) page has more detail.
+Everything happens on your phone, with no account and no upload, so a long contract never leaves your device. On-device OCR also reads the text on every page, so later you can search for a word and find the right document. Limits to know: the free version allows up to 3 pages per scan and 3 saved documents, and adds a small Scannera mark to exported PDFs. You can add more pages to a saved document with another scan, but for long documents the one-time Pro upgrade removes all of these limits. The [multi-page PDF scanner](https://scannera.in/pdf-scanner-android/) page has more detail.
 
 ### Already have the pages as photos or PDFs?
 
@@ -1613,7 +1617,7 @@ On recent Galaxy models, use the Camera app's document scanner with Multi-Scan, 
 
 ### Can I scan multiple pages into one PDF for free?
 
-Yes. Google Drive, Files by Google and Samsung's camera are free. Scannera is free to use too; the free version keeps up to 3 saved documents (with no page limit) and adds a small mark to exported PDFs, and a one-time Pro purchase removes both.
+Yes. Google Drive, Files by Google and Samsung's camera are free. Scannera is free to use too; the free version allows up to 3 pages per scan and 3 saved documents and adds a small mark to exported PDFs, and a one-time Pro purchase removes these limits.
 
 ### How do I change the order of pages in a scanned PDF?
 
@@ -1690,7 +1694,7 @@ When you have several photos, or want a cleaner result, a scanner app is the eas
 3. **Add more if you need to.** Scan a missing page with the camera, or import an existing PDF, and it joins the same document.
 4. **Export one PDF** and save it to a folder, or share it straight to email or WhatsApp.
 
-Everything happens on your phone, with no account and no upload. The free version adds a small Scannera mark to exported PDFs and keeps up to 3 saved documents; the one-time Pro upgrade removes both. If the photo will be submitted somewhere official, you can also [annotate, sign and watermark the PDF](https://scannera.in/pdf-scanner-android/) before you send it.
+Everything happens on your phone, with no account and no upload. The free version adds a small Scannera mark to exported PDFs and allows up to 3 saved documents; the one-time Pro upgrade removes both. If the photo will be submitted somewhere official, you can also [annotate, sign and watermark the PDF](https://scannera.in/pdf-scanner-android/) before you send it.
 
 Imported photos and scans live in the same folders, searchable by name or by the text inside them.
 
@@ -2047,14 +2051,14 @@ Both are small projects with fewer features than the big apps, but they do exact
 Scannera is our Android scanner, so weigh this section with that in mind. It shows no ads, needs no account, and runs scanning, OCR and PDF export on your phone. Nothing is uploaded unless you turn on the optional Google Drive backup, which is off by default.
 
 - Capture modes for documents, agreements, ID cards, driving licences, passports and business cards, with automatic edge detection and straightening.
-- Many pages into one PDF, with five filters from full colour to black and white.
+- Many pages into one PDF, with six filters from full colour to black and white.
 - On-device OCR in English and other Latin-script languages, Hindi, Marathi, Chinese, Japanese and Korean, plus search inside every scan.
 - Folders, a QR and barcode scanner, and App Lock using your phone's screen lock.
 - Import of the PDFs and images you already have, including old CamScanner exports.
 
 Folders keep scans out of your photo gallery.
 
-To be clear about the free version: it **does** add a small Scannera mark to exported PDFs and keeps up to 3 saved documents, though pages per document are unlimited. Pro removes both and adds signing, form filling and custom watermarks, for a one-time US$9.99. There is no subscription.
+To be clear about the free version: it **does** add a small Scannera mark to exported PDFs and allows up to 3 pages per scan and 3 saved documents. Pro removes the mark and both limits, and adds signing, form filling and custom watermarks, for a one-time US$9.99. There is no subscription.
 
 ### CamScanner alternatives at a glance
 
@@ -2070,7 +2074,7 @@ To be clear about the free version: it **does** add a small Scannera mark to exp
 
 Based on each app's own pages and listings, checked December 2026.
 
-For a feature-by-feature look at Scannera, CamScanner, Adobe Scan and Genius Scan, see our [scanner comparison](https://scannera.in/compare/).
+For a closer look, see [Scannera vs CamScanner](https://scannera.in/compare/scannera-vs-camscanner/), [Scannera vs Adobe Scan](https://scannera.in/compare/scannera-vs-adobe-scan/), or the full [scanner comparison](https://scannera.in/compare/).
 
 ### How to switch from CamScanner without losing scans
 
@@ -2247,17 +2251,13 @@ Lock your Aadhaar biometrics, contact UIDAI on 1947 or help@uidai.gov.in, and if
 
 ### Sources
 
-1. [What is Masked Aadhaar? (FAQ, including the e-Aadhaar password)](https://uidai.gov.in/283-faqs/aadhaar-online-services/e-aadhaar/1887-what-is-masked-aadhaar.html), UIDAI. Checked 19 December 2026.
-2. [Virtual ID (VID) FAQs](https://uidai.gov.in/en/284-faqs/aadhaar-online-services/virtual-id-vid.html), UIDAI. Checked 19 December 2026.
-3. [Biometric lock and unlock FAQs](https://uidai.gov.in/en/925-faqs/aadhaar-online-services/biometric-lock-unlock/11685-how-to-unlock-locked-biometrics.html), UIDAI. Checked 19 December 2026.
-4. [Aadhaar services on SMS](https://uidai.gov.in/my-aadhaar/avail-aadhaar-services/aadhaar-services-on-sms.html), UIDAI. Checked 19 December 2026.
-5. [Aadhaar usage: dos and don'ts](https://www.uidai.gov.in/images/Aadhaar_Usage-Dos_and_Donts.pdf), UIDAI. Checked 19 December 2026.
-6. [Press release on verifying Aadhaar with its QR code, 10 January 2023](https://www.uidai.gov.in//images/pressrelease/Press_Release_10.1.23.pdf), UIDAI. Checked 19 December 2026.
-7. [Letter to state governments on Rule 9A and DigiLocker documents](https://cdn.digilocker.gov.in/assets/img/circulars/Letter-to-All-State-Governments-UTs.pdf), DigiLocker, MeitY. Checked 19 December 2026.
-8. [Protect your files with Safe folder](https://support.google.com/files/answer/9935264?hl=en), Files by Google Help. Checked 19 December 2026.
-9. [Hide sensitive photos and videos in Locked Folder](https://support.google.com/photos/answer/10694388?hl=en), Google Photos Help. Checked 19 December 2026.
-10. [How to set up private space](https://www.android.com/articles/how-to-set-up-private-space/), Android. Checked 19 December 2026.
-11. [Rajya Sabha reply on the 1930 helpline and cybercrime.gov.in](https://www.mha.gov.in/MHA1/Par2017/pdfs/par2022-pdfs/RS06042022/3908.pdf), Ministry of Home Affairs. Checked 19 December 2026.
+1. [Aadhaar online services FAQs: masked Aadhaar, Virtual ID, biometric lock and SMS service](https://uidai.gov.in/en/aadhaar-online-services), UIDAI. Checked 1 January 2027.
+2. [Press release on verifying Aadhaar with its QR code, 10 January 2023](https://www.uidai.gov.in//images/pressrelease/Press_Release_10.1.23.pdf), UIDAI. Checked 19 December 2026.
+3. [Letter to state governments on Rule 9A and DigiLocker documents](https://cdn.digilocker.gov.in/assets/img/circulars/Letter-to-All-State-Governments-UTs.pdf), DigiLocker, MeitY. Checked 19 December 2026.
+4. [Protect your files with Safe folder](https://support.google.com/files/answer/9935264?hl=en), Files by Google Help. Checked 19 December 2026.
+5. [Hide sensitive photos and videos in Locked Folder](https://support.google.com/photos/answer/10694388?hl=en), Google Photos Help. Checked 19 December 2026.
+6. [How to set up private space](https://www.android.com/articles/how-to-set-up-private-space/), Android. Checked 19 December 2026.
+7. [Rajya Sabha reply on the 1930 helpline and cybercrime.gov.in, 6 April 2022](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1814120), Press Information Bureau. Checked 1 January 2027.
 
 ---
 
@@ -2312,7 +2312,7 @@ Your receipts stay on your phone, but they all land in one folder, so you'll nee
 
 A Receipts folder sits next to your other documents, and search reads the text inside them.
 
-To be clear about the free version: it keeps up to 3 saved documents, each with unlimited pages, and adds a small Scannera mark to exported PDFs. For receipts, that means one growing document per purpose, such as "Warranties", with a page for each bill. The one-time US$9.99 Pro upgrade removes the document limit and the mark.
+To be clear about the free version: it allows up to 3 pages per scan and 3 saved documents, and adds a small Scannera mark to exported PDFs. You can add pages to a saved document later, so for receipts, keep one growing document per purpose, such as "Warranties", with a page for each bill. The one-time US$9.99 Pro upgrade removes the limits and the mark.
 
 ### 3. Organise them so you can find them
 
@@ -2347,7 +2347,7 @@ Most shop receipts are printed on thermal paper, which uses heat-sensitive chemi
 
 ### What is the best free receipt scanner app for Android?
 
-Google Drive's scanner saves searchable PDFs to your Drive. Files by Google saves PDFs on your phone. Scannera keeps receipts in folders on your phone and searches the text inside them, offline and without an account; its free version keeps up to 3 documents with unlimited pages each.
+Google Drive's scanner saves searchable PDFs to your Drive. Files by Google saves PDFs on your phone. Scannera keeps receipts in folders on your phone and searches the text inside them, offline and without an account; its free version allows up to 3 pages per scan and 3 saved documents.
 
 ### Can I make a faded receipt readable again?
 
@@ -2429,7 +2429,7 @@ Google Lens recognises QR codes when you point it at them. On phones with Circle
 
 The result appears first, with Copy and Share. Nothing opens until you choose to.
 
-To be honest about the limits: the free version of Scannera allows up to 3 code scans, and the one-time US$9.99 Pro upgrade makes them unlimited. If you only scan codes now and then, your phone's built-in camera is free and unlimited.
+To be honest about the limits: the free version of Scannera allows up to 5 code scans, and the one-time US$9.99 Pro upgrade makes them unlimited. If you only scan codes now and then, your phone's built-in camera is free and unlimited.
 
 ### Is it safe to scan a QR code? Common QR code scams
 
@@ -2473,7 +2473,7 @@ Read the full link before opening it and check the website name, look for sticke
 
 ### Can Scannera scan barcodes as well as QR codes?
 
-Yes. Scannera reads QR codes and barcodes on your phone without internet, shows the result before anything opens, and keeps a list of recent scans. The free version allows up to 3 code scans; Pro makes them unlimited.
+Yes. Scannera reads QR codes and barcodes on your phone without internet, shows the result before anything opens, and keeps a list of recent scans. The free version allows up to 5 code scans; Pro makes them unlimited.
 
 ### Keep reading
 
@@ -2716,7 +2716,7 @@ Side by side
 | Ads | None | The App Store listing says it contains advertising |
 | Free exports | Small Scannera mark, removed by Pro | Watermark, removed by upgrading |
 | Paid plan | Pro: US$9.99 once, no subscription | Premium subscription: US$59.99 a year or US$9.99 a month in the US App Store |
-| Free version | Free: scanning, OCR, QR scanning, basic drawing and App Lock; up to 3 saved documents and 3 code scans; small mark on exports | Scanning with ads, a watermark and limited OCR |
+| Free version | Free: scanning, OCR, QR scanning, basic drawing and App Lock; up to 3 pages per scan, 3 saved documents, 5 code scans and 3 generated QR codes; small mark on exports | Scanning with ads, a watermark and limited OCR |
 
 Based on each app's own pages and listings, checked 22 December 2026. Prices vary by country; the price in your store is the one that counts.
 
@@ -2761,7 +2761,7 @@ The free version adds a small Scannera mark to exported PDFs. Scannera Pro, a on
 
 ### Can I move my CamScanner files to Scannera?
 
-Yes. Export them from CamScanner as PDFs, then import them into Scannera. The free version keeps up to 3 documents, with unlimited pages in each.
+Yes. Export them from CamScanner as PDFs, then import them into Scannera. The free version keeps up to 3 documents.
 
 See also: [Scannera vs Adobe Scan](https://scannera.in/compare/scannera-vs-adobe-scan/), the [full comparison](https://scannera.in/compare/) with Genius Scan and the OneDrive scanner, and [Are document scanner apps safe?](https://scannera.in/blog/do-scanner-apps-upload-documents/)
 
@@ -2798,8 +2798,8 @@ Side by side
 | Where scans are stored | On your phone; optional backup to your own Google Drive, off by default | Adobe cloud storage, with an option to save a copy to the device |
 | Text recognition (OCR) | On the device, works offline | Needs a network connection and Adobe cloud storage |
 | Paid plan | Pro: US$9.99 once, no subscription | Adobe Scan Premium, a monthly or yearly subscription; the yearly plan has a 7-day trial |
-| What paying adds | Unlimited documents and code scans, no export mark, signatures, form filling, custom watermarks, QR generator, automatic Drive backup | Combine files, export to other formats, password protection, compression, a higher OCR limit and more cloud storage |
-| Free version | Free: scanning, OCR, QR scanning, basic drawing and App Lock; up to 3 saved documents and 3 code scans; small mark on exports | Free scanning to PDF with text recognition and 5 GB of Adobe cloud storage |
+| What paying adds | Unlimited pages, documents, code scans and generated QR codes, no export mark, signatures, form filling, custom watermarks, automatic Drive backup | Combine files, export to other formats, password protection, compression, a higher OCR limit and more cloud storage |
+| Free version | Free: scanning, OCR, QR scanning, basic drawing and App Lock; up to 3 pages per scan, 3 saved documents, 5 code scans and 3 generated QR codes; small mark on exports | Free scanning to PDF with text recognition and 5 GB of Adobe cloud storage |
 
 Based on each app's own pages and listings, checked 22 December 2026. Prices vary by country; the price in your store is the one that counts.
 

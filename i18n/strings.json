@@ -1,5 +1,5 @@
 {
- "Scannera – PDF Scanner, OCR &amp; QR Scanner": [
+ "Scannera: Private Document Scanner, PDF &amp; OCR for Android": [
   "/"
  ],
  "Scannera is a privacy-focused Android scanner for documents, PDFs, OCR and QR codes. Scan, edit, sign and export documents with fast on-device processing.": [
@@ -33,7 +33,7 @@
  "PDF creation and export": [
   "/"
  ],
- "Image filters: Original, Grayscale, Black &amp; White, Magic Color, Auto Enhance": [
+ "Image filters: Natural, Original, Grayscale, Black &amp; White, Magic Color, Auto Enhance": [
   "/"
  ],
  "On-device OCR text extraction": [
@@ -83,7 +83,11 @@
  ],
  "Scannera Pro, one-time purchase": [
   "/",
-  "/compare/"
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
  ],
  "Are my scans uploaded anywhere?": [
   "/"
@@ -125,6 +129,12 @@
   "/"
  ],
  "No. Scannera is free to use, and Pro is a single one-time purchase of US$9.99 with lifetime access, restorable on any device signed in to the same Google Play account.": [
+  "/"
+ ],
+ "What does the free version include?": [
+  "/"
+ ],
+ "Scanning, cropping and enhancement, on-device OCR, QR and barcode scanning, basic drawing and App Lock. It allows up to 3 pages per scan, 3 saved documents, 5 code scans and 3 generated QR codes. Exported PDFs carry a small Scannera watermark. Pro removes the watermark and these limits.": [
   "/"
  ],
  "What can it scan?": [
@@ -276,10 +286,10 @@
  "Shadow removal and enhancement": [
   "/"
  ],
- "Uneven lighting and hand shadows are removed. Five filters sharpen contrast and readability: Original, Grayscale, B&amp;W, Magic Color and Auto Enhance.": [
+ "Uneven lighting and hand shadows are removed. Six filters sharpen contrast and readability: Natural, Original, Grayscale, B&amp;W, Magic Color and Auto Enhance.": [
   "/"
  ],
- "Capture page after page in one session, review them together at the end, and export the lot as a single PDF. Pages per scan are capped on the free tier and unlimited on Pro.": [
+ "Capture page after page in one session, review them together at the end, and export the lot as a single PDF. Free scans hold up to 3 pages each; Pro has no page limit.": [
   "/"
  ],
  "Dedicated capture modes": [
@@ -439,6 +449,7 @@
  ],
  "App Lock": [
   "/",
+  "/compare/",
   "/private-document-scanner/",
   "/offline-document-scanner-android/"
  ],
@@ -534,7 +545,11 @@
   "/",
   "/compare/"
  ],
- "Limits on pages per scan, saved documents and code scans": [
+ "Up to 3 pages per scan and 3 saved documents": [
+  "/",
+  "/compare/"
+ ],
+ "Up to 5 code scans and 3 generated QR codes": [
   "/",
   "/compare/"
  ],
@@ -554,7 +569,7 @@
   "/",
   "/compare/"
  ],
- "Unlimited pages, documents and scans": [
+ "Unlimited pages, documents and code scans": [
   "/",
   "/compare/"
  ],
@@ -566,7 +581,7 @@
   "/",
   "/compare/"
  ],
- "QR code generator": [
+ "Unlimited QR code generator, with sharing": [
   "/",
   "/compare/"
  ],
@@ -610,6 +625,14 @@
   "/offline-document-scanner-android/"
  ],
  "Home": [
+  "/",
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "About": [
   "/",
   "/compare/",
   "/pdf-scanner-android/",
@@ -666,6 +689,14 @@
   "/offline-document-scanner-android/"
  ],
  "YouTube": [
+  "/",
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
+ "Instagram": [
   "/",
   "/compare/",
   "/pdf-scanner-android/",
@@ -930,7 +961,7 @@
  "Not included": [
   "/compare/"
  ],
- "Scanner for standard formats, plus a generator (Pro)": [
+ "Scanner for standard formats, plus a generator (3 free codes, unlimited with Pro)": [
   "/compare/"
  ],
  "Separate feature set, plan dependent": [
@@ -991,7 +1022,7 @@
  "What the free tier gives you": [
   "/compare/"
  ],
- "Scan, crop, enhance, on-device OCR, QR scanning and basic drawing, with page and document limits and a small export watermark": [
+ "Scan, crop, enhance, on-device OCR, QR scanning, basic drawing and App Lock, with up to 3 saved documents and a small export watermark": [
   "/compare/"
  ],
  "Scanning with a watermark on exports and feature limits": [
@@ -1160,7 +1191,7 @@
  "<strong>Detect and correct.</strong> Page borders are found automatically, perspective skew is straightened, and shadows are removed, so a page photographed at an angle comes out square and evenly lit.": [
   "/pdf-scanner-android/"
  ],
- "<strong>Enhance.</strong> Five filters clean up contrast and legibility before anything is written to a file.": [
+ "<strong>Enhance.</strong> Six filters clean up contrast and legibility before anything is written to a file.": [
   "/pdf-scanner-android/"
  ],
  "<strong>Review and organise.</strong> Batch mode gathers the pages you captured and lets you look at them together at the end. Finished documents drop into colour-coded folders, searchable by name or by the text inside them.": [
@@ -1190,7 +1221,7 @@
  "Batch mode is built for that. You capture page after page in a single session without stopping to save between shots, and the app holds them together as one document. At the end of the session you review the captured pages as a set, then export the whole thing as a single multi-page PDF rather than a folder of loose images.": [
   "/pdf-scanner-android/"
  ],
- "One limit worth knowing before you start a long document: free scans are capped at a set number of pages per batch. The one-time <a href=\"/#pricing\">Pro upgrade</a> removes that cap. Neither the free nor the Pro export needs a connection; the page limit is the only difference to the workflow.": [
+ "One limit worth knowing before you start a long document: free scans are capped at 3 pages each. The one-time <a href=\"/#pricing\">Pro upgrade</a> removes that cap. Neither the free nor the Pro export needs a connection; the page limit is the only difference to the workflow.": [
   "/pdf-scanner-android/"
  ],
  "For a step-by-step guide that also covers the free scanners built into Android, see <a href=\"/blog/scan-multiple-pages-one-pdf/\">how to scan multiple pages into one PDF on Android</a>.": [
@@ -1202,7 +1233,13 @@
  "Create clear, readable PDFs": [
   "/pdf-scanner-android/"
  ],
- "A scan is only useful if the person receiving it can read it. Five filters, each suited to a different kind of page.": [
+ "A scan is only useful if the person receiving it can read it. Six filters, each suited to a different kind of page.": [
+  "/pdf-scanner-android/"
+ ],
+ "Natural": [
+  "/pdf-scanner-android/"
+ ],
+ "The default. Evens out the lighting, whitens the paper and sharpens the text, so the page looks like a scan rather than a photo.": [
   "/pdf-scanner-android/"
  ],
  "Original": [
@@ -1226,16 +1263,13 @@
  "Magic Color": [
   "/pdf-scanner-android/"
  ],
- "Lifts the page towards a clean white background with crisp dark text, the way a flatbed scanner would render it. A good default for everyday paperwork.": [
+ "Lifts the page towards a clean white background with crisp dark text, the way a flatbed scanner would render it. A good choice for everyday paperwork.": [
   "/pdf-scanner-android/"
  ],
  "Auto Enhance": [
   "/pdf-scanner-android/"
  ],
  "Lets the app judge the page and adjust for it. The quickest route when you are scanning a stack of mixed documents and do not want to choose per page.": [
-  "/pdf-scanner-android/"
- ],
- "Before the filter runs": [
   "/pdf-scanner-android/"
  ],
  "Edge detection, perspective correction and shadow removal are applied first, so the filter works on a flat, square page rather than a skewed photograph of one.": [
@@ -1402,7 +1436,7 @@
  "Can I scan several pages into a single PDF?": [
   "/pdf-scanner-android/"
  ],
- "Yes. Batch mode captures page after page in one session without stopping to save between shots, reviews them together at the end, and exports the set as one multi-page PDF. Free scans are capped at a set number of pages per batch, and the one-time Pro upgrade removes that cap.": [
+ "Yes. Batch mode captures page after page in one session without stopping to save between shots, reviews them together at the end, and exports the set as one multi-page PDF. Free scans are capped at 3 pages each, and the one-time Pro upgrade removes that cap.": [
   "/pdf-scanner-android/"
  ],
  "Does the PDF scanner work without internet?": [
@@ -1426,7 +1460,7 @@
  "How do I make a scan easier to read?": [
   "/pdf-scanner-android/"
  ],
- "Five filters are available before export: Original, Grayscale, Black and White, Magic Color and Auto Enhance. Edge detection, perspective correction and shadow removal are applied first, so the filter works on a flat, square page rather than an angled photograph of one.": [
+ "Six filters are available before export: Natural, Original, Grayscale, Black and White, Magic Color and Auto Enhance. Edge detection, perspective correction and shadow removal are applied first, so the filter works on a flat, square page rather than an angled photograph of one.": [
   "/pdf-scanner-android/"
  ],
  "Can I add a watermark to an exported PDF?": [
@@ -1980,7 +2014,7 @@
  "<strong>Edge detection and perspective correction.</strong> Page borders are found and the skew is straightened locally.": [
   "/offline-document-scanner-android/"
  ],
- "<strong>Image filtering.</strong> Original, Grayscale, Black &amp; White, Magic Color and Auto Enhance are applied on the device.": [
+ "<strong>Image filtering.</strong> Natural, Original, Grayscale, Black &amp; White, Magic Color and Auto Enhance are applied on the device.": [
   "/offline-document-scanner-android/"
  ],
  "<strong>OCR.</strong> Text recognition uses a model bundled with the app, so no page is sent away to be read.": [
@@ -2052,7 +2086,7 @@
  "Multi-page PDF scanning": [
   "/offline-document-scanner-android/"
  ],
- "Batch mode captures page after page in one session, reviews them together, and exports the set as a single PDF. Free scans have a page limit per batch; Pro removes it. More on the <a href=\"/pdf-scanner-android/\">PDF scanner</a>.": [
+ "Batch mode captures page after page in one session, reviews them together, and exports the set as a single PDF. Free scans hold up to 3 pages each; Pro removes the limit. More on the <a href=\"/pdf-scanner-android/\">PDF scanner</a>.": [
   "/offline-document-scanner-android/"
  ],
  "Offline OCR": [
@@ -2085,7 +2119,7 @@
  "Five capture filters": [
   "/offline-document-scanner-android/"
  ],
- "Original, Grayscale, Black &amp; White, Magic Color and Auto Enhance clean up contrast and readability before the page is exported.": [
+ "Natural, Original, Grayscale, Black &amp; White, Magic Color and Auto Enhance clean up contrast and readability before the page is exported.": [
   "/offline-document-scanner-android/"
  ],
  "Offline OCR on Android": [
@@ -2208,7 +2242,7 @@
  "Can I create PDFs offline?": [
   "/offline-document-scanner-android/"
  ],
- "Yes. Scanned pages are assembled and written into a PDF on your device, including multi-page documents captured in batch mode. Free scans are limited to a set number of pages per batch and Pro removes that limit, but neither the free nor the Pro export needs a connection.": [
+ "Yes. Scanned pages are assembled and written into a PDF on your device, including multi-page documents captured in batch mode. Free scans are limited to 3 pages each and Pro removes that limit, but neither the free nor the Pro export needs a connection.": [
   "/offline-document-scanner-android/"
  ],
  "Does Scannera have offline OCR?": [

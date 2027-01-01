@@ -14,6 +14,13 @@ Get the app: https://play.google.com/store/apps/details?id=com.craftingapps.scan
 - Quora: https://www.quora.com/profile/Crafting-Apps
 - Video introduction: https://www.youtube.com/watch?v=6HLZXnPo1FQ
 
+## Who it is for
+
+- People who scan IDs, contracts, bills or medical papers and do not want them uploaded to a company's cloud
+- People who need to scan, read text or export PDFs without an internet connection
+- People who want a one-time purchase rather than a scanner subscription
+- Not a fit for: iPhone or desktop users (Android only), or anyone who wants built-in sync across devices or shared team folders
+
 ## Pages
 
 - [Scannera home](https://scannera.in/): features, pricing and FAQ
@@ -34,9 +41,9 @@ Get the app: https://play.google.com/store/apps/details?id=com.craftingapps.scan
   - [How to sign a PDF on your Android phone, and when you need a DSC](https://scannera.in/blog/sign-pdf-android/): free ways to sign a PDF on Android with Adobe Acrobat Reader, Google Drive and Scannera, the difference between a signature image and a DSC or Aadhaar eSign, and tips to keep your signature safe
   - [CamScanner alternatives for Android without ads](https://scannera.in/blog/camscanner-alternatives-android/): free, ad-free options (Files by Google, Google Drive, Genius Scan, Adobe Scan, FairScan, MakeACopy, Scannera), where each saves scans, and how to switch without losing documents
   - [How to keep Aadhaar, PAN and passport copies safe on your phone](https://scannera.in/blog/keep-aadhaar-pan-passport-safe-phone/): DigiLocker, masked Aadhaar, a biometric lock, locked folders and watermarked copies
-- [About](https://scannera.in/about/): who makes Scannera, where the company is based, and how to get in touch
   - [How to scan and organise receipts on your Android phone](https://scannera.in/blog/scan-organise-receipts-android/): free ways to scan receipts on Android (Google Drive, Files by Google, Scannera), why thermal receipts fade, a simple folder system and file naming, and keeping the originals
   - [How to scan a QR code offline on Android](https://scannera.in/blog/scan-qr-code-offline-android/): how QR codes are read without internet, free ways to scan QR codes and barcodes on Android (Camera, Quick Settings, Google Lens, Scannera), UPI QR scams such as scan-to-receive and stickered-over codes, and how to check a code
+- [About](https://scannera.in/about/): who makes Scannera, where the company is based, and how to get in touch
 - [Privacy policy](https://scannera.in/privacy/)
 
 ## Features
@@ -44,11 +51,11 @@ Get the app: https://play.google.com/store/apps/details?id=com.craftingapps.scan
 - Document scanning with automatic edge detection, perspective correction and shadow removal
 - Capture modes for documents, agreements, ID cards, driving licences, passports and business cards
 - Multi-page batch scanning into one PDF; import of existing PDFs and images
-- Filters: Original, Grayscale, Black & White, Magic Color, Auto Enhance
+- Filters: Natural (the default), Original, Grayscale, Black & White, Magic Color, Auto Enhance
 - On-device OCR text extraction
 - PDF annotation (drawing, highlighting, text, shapes, arrows, dates, notes), form filling, and drawn, typed or imported signatures
 - Custom text watermarks on exports
-- QR code and barcode scanning; QR code generation for links and text
+- QR code and barcode scanning (including EAN, UPC, Code 128, Data Matrix and PDF417), decoded on the device; QR code generation for links and text
 - Folders with full-text search across recognised text, not just file names
 - App Lock using the device screen lock
 - Optional Google Drive backup to the user's own account
@@ -56,8 +63,17 @@ Get the app: https://play.google.com/store/apps/details?id=com.craftingapps.scan
 
 ## Pricing
 
-- Free: scan, crop and enhance; on-device OCR and text extraction; QR and barcode scanning; basic drawing; App Lock. Up to 3 saved documents, with unlimited pages in each, and up to 3 code scans. Exported PDFs carry a small Scannera watermark
-- Scannera Pro: US$9.99 one-time through Google Play, with lifetime access (the local price is shown in the app). Adds unlimited documents and code scans; watermark-free export and custom watermarks; signatures, highlights, notes and form filling; the QR code generator; automatic Google Drive backup. Restorable on any device signed in to the same Google Play account
+- Free: scan, crop and enhance; on-device OCR and text extraction; QR and barcode scanning; basic drawing; App Lock. Limits: up to 3 pages per scan, 3 saved documents, 5 code scans and 3 generated QR codes. Exported PDFs carry a small Scannera watermark
+- Scannera Pro: US$9.99 one-time through Google Play, with lifetime access (the local price is shown in the app). Removes the limits on pages, documents, code scans and generated QR codes; adds watermark-free export and custom watermarks; signatures, highlights, notes and form filling; QR code sharing; automatic Google Drive backup. Restorable on any device signed in to the same Google Play account
+
+## Common questions
+
+- Does Scannera upload documents? No. Scans stay on the phone unless the user turns on Google Drive backup, which goes to their own account.
+- Does it work offline? Yes. Scanning, OCR, editing, signing and PDF export work in airplane mode. A connection is needed only to buy Pro or sync a Drive backup; anonymous crash reports and analytics are also sent when online.
+- Does OCR work offline? Yes. The recognition models ship inside the app.
+- Can it search the text inside scans? Yes, across recognised text as well as document and folder names.
+- Is it a CamScanner, Adobe Scan or Microsoft Lens alternative? Yes, on Android, for people who want scans kept on the phone. The comparison pages above say when the other app is the better choice.
+- Is it free? Yes, with the limits listed under Pricing and a small watermark on exported PDFs. Pro is a one-time purchase.
 
 ## Other languages
 
