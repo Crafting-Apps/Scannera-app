@@ -716,5 +716,11 @@
  "Natural, Original, Grayscale, Black &amp; White, Magic Color and Auto Enhance clean up contrast and readability before the page is exported.": "ナチュラル、オリジナル、グレースケール、白黒、マジックカラー、自動補正で、書き出す前にコントラストと読みやすさを整えます。",
  "Natural": "ナチュラル",
  "The default. Evens out the lighting, whitens the paper and sharpens the text, so the page looks like a scan rather than a photo.": "標準のフィルターです。明るさのムラを整え、紙を白く、文字をくっきりさせて、写真ではなくスキャンらしく仕上げます。",
- "Lifts the page towards a clean white background with crisp dark text, the way a flatbed scanner would render it. A good choice for everyday paperwork.": "フラットベッドスキャナーのように、背景をきれいな白に、文字をくっきり濃くします。日常の書類の定番設定におすすめです。"
+ "Lifts the page towards a clean white background with crisp dark text, the way a flatbed scanner would render it. A good choice for everyday paperwork.": "フラットベッドスキャナーのように、背景をきれいな白に、文字をくっきり濃くします。日常の書類の定番設定におすすめです。",
+ "QR scanner": "QRスキャナー",
+ "CamScanner, Adobe Scan and Genius Scan are capable apps with real engineering behind them. CamScanner and Adobe Scan use their own cloud to read text, and all three charge every year for their advanced features. Scannera does the work on your phone, needs no account, and asks for one payment or none at all.": "CamScanner、Adobe Scan、Genius Scan は、確かな技術に支えられた優れたアプリです。ただし、CamScanner と Adobe Scan は文字の読み取りに自社のクラウドを使い、3つとも高度な機能には毎年料金がかかります。Scannera は処理をスマートフォン上で行い、アカウントは不要、支払いは一度きりか、まったく必要ありません。",
+ "Signing through Genius Sign, a separate app, on iPhone": "署名は iPhone の別アプリ Genius Sign で対応",
+ "Can Scannera make a searchable PDF?": "検索できるPDFを作れますか？",
+ "Yes. When you export a scan, the recognised text goes into the PDF as an invisible layer, so you can search, select and copy it in other PDF apps. This works for English and most Western European languages. Text in Hindi, Marathi, Chinese, Japanese and Korean is searchable inside Scannera, but is not added to the exported PDF.": "はい。スキャンを書き出すと、認識した文字が見えないレイヤーとしてPDFに入るので、ほかのPDFアプリでも検索、選択、コピーができます。英語と西ヨーロッパのほとんどの言語に対応しています。ヒンディー語、マラーティー語、中国語、日本語、韓国語の文字は Scannera の中では検索できますが、書き出したPDFには入りません。",
+ "Searchable PDF export for English and most Western European languages": "検索できるPDFの書き出し（英語と西ヨーロッパのほとんどの言語）"
 }

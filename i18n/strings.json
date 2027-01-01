@@ -48,6 +48,9 @@
  "Electronic signatures: drawn, typed or imported": [
   "/"
  ],
+ "Searchable PDF export for English and most Western European languages": [
+  "/"
+ ],
  "QR code and barcode scanning": [
   "/"
  ],
@@ -672,6 +675,14 @@
   "/private-document-scanner/",
   "/offline-document-scanner-android/"
  ],
+ "QR scanner": [
+  "/",
+  "/compare/",
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/",
+  "/private-document-scanner/",
+  "/offline-document-scanner-android/"
+ ],
  "Privacy Policy": [
   "/",
   "/compare/",
@@ -750,7 +761,7 @@
  "Scannera vs <em>the subscription scanners</em>": [
   "/compare/"
  ],
- "CamScanner, Adobe Scan and Genius Scan are capable apps with real engineering behind them. They also process your pages on their servers, ask you to sign in, and charge you again every year. Scannera does the work on your phone, needs no account, and asks for one payment or none at all.": [
+ "CamScanner, Adobe Scan and Genius Scan are capable apps with real engineering behind them. CamScanner and Adobe Scan use their own cloud to read text, and all three charge every year for their advanced features. Scannera does the work on your phone, needs no account, and asks for one payment or none at all.": [
   "/compare/"
  ],
  "Download Scannera": [
@@ -944,6 +955,9 @@
   "/compare/"
  ],
  "Signing via Adobe Acrobat sign-in": [
+  "/compare/"
+ ],
+ "Signing through Genius Sign, a separate app, on iPhone": [
   "/compare/"
  ],
  "Handled in other Microsoft apps, not the scanner": [
@@ -1462,6 +1476,14 @@
  ],
  "Six filters are available before export: Natural, Original, Grayscale, Black and White, Magic Color and Auto Enhance. Edge detection, perspective correction and shadow removal are applied first, so the filter works on a flat, square page rather than an angled photograph of one.": [
   "/pdf-scanner-android/"
+ ],
+ "Can Scannera make a searchable PDF?": [
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/"
+ ],
+ "Yes. When you export a scan, the recognised text goes into the PDF as an invisible layer, so you can search, select and copy it in other PDF apps. This works for English and most Western European languages. Text in Hindi, Marathi, Chinese, Japanese and Korean is searchable inside Scannera, but is not added to the exported PDF.": [
+  "/pdf-scanner-android/",
+  "/ocr-scanner-android/"
  ],
  "Can I add a watermark to an exported PDF?": [
   "/pdf-scanner-android/"

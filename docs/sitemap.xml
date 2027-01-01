@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://scannera.in/ocr-scanner-android/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/ocr-scanner-android/"/>
@@ -89,6 +89,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://scannera.in/de/private-document-scanner/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://scannera.in/fr/private-document-scanner/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scannera.in/private-document-scanner/"/>
+  </url>
+  <url>
+    <loc>https://scannera.in/qr-barcode-scanner-android/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://scannera.in/blog/</loc>
@@ -128,8 +133,13 @@
   </url>
   <url>
     <loc>https://scannera.in/blog/copy-text-from-photo-android/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://scannera.in/hi/blog/copy-text-from-photo-android/</loc>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -184,6 +194,16 @@
     <loc>https://scannera.in/compare/scannera-vs-adobe-scan/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scannera.in/compare/scannera-vs-genius-scan/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scannera.in/compare/scannera-vs-microsoft-lens/</loc>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -503,7 +523,7 @@
   </url>
   <url>
     <loc>https://scannera.in/ja/ocr-scanner-android/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/ocr-scanner-android/"/>
@@ -518,7 +538,7 @@
   </url>
   <url>
     <loc>https://scannera.in/ko/ocr-scanner-android/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/ocr-scanner-android/"/>
@@ -533,7 +553,7 @@
   </url>
   <url>
     <loc>https://scannera.in/zh/ocr-scanner-android/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/ocr-scanner-android/"/>
@@ -548,7 +568,7 @@
   </url>
   <url>
     <loc>https://scannera.in/es/ocr-scanner-android/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/ocr-scanner-android/"/>
@@ -563,7 +583,7 @@
   </url>
   <url>
     <loc>https://scannera.in/it/ocr-scanner-android/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/ocr-scanner-android/"/>
@@ -578,7 +598,7 @@
   </url>
   <url>
     <loc>https://scannera.in/de/ocr-scanner-android/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/ocr-scanner-android/"/>
@@ -593,7 +613,7 @@
   </url>
   <url>
     <loc>https://scannera.in/fr/ocr-scanner-android/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://scannera.in/ocr-scanner-android/"/>

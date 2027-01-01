@@ -716,5 +716,11 @@
  "Natural, Original, Grayscale, Black &amp; White, Magic Color and Auto Enhance clean up contrast and readability before the page is exported.": "내추럴, 원본, 회색조, 흑백, 매직 컬러, 자동 보정이 페이지를 내보내기 전에 대비와 가독성을 정리합니다.",
  "Natural": "내추럴",
  "The default. Evens out the lighting, whitens the paper and sharpens the text, so the page looks like a scan rather than a photo.": "기본 필터입니다. 조명을 고르게 하고 종이를 하얗게, 글자를 또렷하게 만들어 사진이 아니라 스캔한 것처럼 보이게 합니다.",
- "Lifts the page towards a clean white background with crisp dark text, the way a flatbed scanner would render it. A good choice for everyday paperwork.": "평판 스캐너처럼 배경은 깨끗한 흰색으로, 텍스트는 또렷하고 진하게 만듭니다. 일상 서류에 잘 어울립니다."
+ "Lifts the page towards a clean white background with crisp dark text, the way a flatbed scanner would render it. A good choice for everyday paperwork.": "평판 스캐너처럼 배경은 깨끗한 흰색으로, 텍스트는 또렷하고 진하게 만듭니다. 일상 서류에 잘 어울립니다.",
+ "QR scanner": "QR 스캐너",
+ "CamScanner, Adobe Scan and Genius Scan are capable apps with real engineering behind them. CamScanner and Adobe Scan use their own cloud to read text, and all three charge every year for their advanced features. Scannera does the work on your phone, needs no account, and asks for one payment or none at all.": "CamScanner, Adobe Scan, Genius Scan은 탄탄한 기술을 갖춘 훌륭한 앱입니다. 하지만 CamScanner와 Adobe Scan은 텍스트 인식에 자사 클라우드를 사용하고, 세 앱 모두 고급 기능에 매년 요금을 청구합니다. Scannera는 휴대폰에서 작업하고, 계정이 필요 없으며, 한 번 결제하거나 아예 결제하지 않아도 됩니다.",
+ "Signing through Genius Sign, a separate app, on iPhone": "서명은 iPhone의 별도 앱 Genius Sign으로",
+ "Can Scannera make a searchable PDF?": "검색 가능한 PDF를 만들 수 있나요?",
+ "Yes. When you export a scan, the recognised text goes into the PDF as an invisible layer, so you can search, select and copy it in other PDF apps. This works for English and most Western European languages. Text in Hindi, Marathi, Chinese, Japanese and Korean is searchable inside Scannera, but is not added to the exported PDF.": "네. 스캔을 내보내면 인식된 텍스트가 보이지 않는 레이어로 PDF에 들어가므로, 다른 PDF 앱에서 검색하고 선택하고 복사할 수 있습니다. 영어와 대부분의 서유럽 언어에서 작동합니다. 힌디어, 마라티어, 중국어, 일본어, 한국어 텍스트는 Scannera 안에서는 검색할 수 있지만 내보낸 PDF에는 추가되지 않습니다.",
+ "Searchable PDF export for English and most Western European languages": "검색 가능한 PDF 내보내기(영어 및 대부분의 서유럽 언어)"
 }
